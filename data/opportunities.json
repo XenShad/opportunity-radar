@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-11-28T07:53:27+00:00",
-  "total": 359,
+  "last_updated": "2026-11-28T20:07:47+00:00",
+  "total": 354,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 100
+    "count": 97
    },
    "hackerearth": {
     "status": "ok",
@@ -51,7 +51,7 @@
    },
    "embl": {
     "status": "ok",
-    "count": 63
+    "count": 64
    },
    "ofy": {
     "status": "ok",
@@ -167,176 +167,6 @@
   ]
  },
  "items": [
-  {
-   "id": "dbc2f450d827",
-   "title": "A Free Hands-on Data Science Workshop",
-   "organiser": "RaiseTech",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-11-28",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/a-free-hands-on-data-science-workshop-raisetech-1826465",
-   "source": "unstop",
-   "date_added": "2026-11-26",
-   "verified": true
-  },
-  {
-   "id": "8d56e79ef6ff",
-   "title": "AI for CRM: From Customer Data to Business Decisions",
-   "organiser": "Centre for Innovation and Entrepreneurship Development",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Bangalore, Karnataka, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-11-28",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/ai-for-crm-from-customer-data-to-business-decisions-innowave26-centre-for-innovation-and-entrepreneur-1825369",
-   "source": "unstop",
-   "date_added": "2026-11-26",
-   "verified": true
-  },
-  {
-   "id": "7e285cb55549",
-   "title": "AI-Powered Career Development Hackathon",
-   "organiser": "UnsaidTalks Education",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-29",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "₹40,497 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/ai-powered-career-development-hackathon-unsaidtalks-education-1821954",
-   "source": "unstop",
-   "date_added": "2026-11-22",
-   "verified": true
-  },
-  {
-   "id": "096508024a2b",
-   "title": "CodeHive Coding Night",
-   "organiser": "Code Hive",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-28",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429",
-   "source": "unstop",
-   "date_added": "2026-11-28",
-   "verified": true
-  },
-  {
-   "id": "3cf27779f8e8",
-   "title": "HackEPS",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Lleida, Lleida, Spain",
-   "region": "International",
-   "start_date": "2026-11-28",
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://hackeps.dev/",
-   "source": "mlh",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "4ace64f667e7",
-   "title": "HackSheffield11",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Sheffield, South Yorkshire",
-   "region": "International",
-   "start_date": "2026-11-28",
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://hacksheffield.uk",
-   "source": "mlh",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "8bdc8b0e03d1",
-   "title": "Imagine the Impossible: The Game Design Challenge",
-   "organiser": "Kalindi College (KC), University of Delhi (DU), Delhi",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-28",
-   "deadline": "2026-11-28",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953",
-   "source": "unstop",
-   "date_added": "2026-11-26",
-   "verified": true
-  },
-  {
-   "id": "67afe63c91a2",
-   "title": "Bioinformatics Internship",
-   "organiser": "Xenoibiotech Pvt. Ltd.",
-   "type": "internship",
-   "fields": [
-    "bioinformatics",
-    "genomics",
-    "biotech"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-29",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/internships/bioinformatics-internship-xenoibiotech-pvt-ltd-1811934",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
   {
    "id": "367a2d6e09e4",
    "title": "Clash of Commits",
@@ -699,6 +529,28 @@
    "date_added": "2026-11-20",
    "verified": true,
    "notes": "Info page: https://www.ias.ac.in/Science_Education/Summer_Research_Fellowship_Programme/"
+  },
+  {
+   "id": "b3d9a2f82df5",
+   "title": "VIT Bhopal University to Host Health Hackathon 3.0 in January 2027",
+   "organiser": "VIT BHOPAL",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Bhopal, Madhya Pradesh, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-11-30",
+   "deadline": "2026-11-30",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/vit-bhopal-university-to-host-health-hackathon-30-in-january-2027-vit-bhopal-1781454",
+   "source": "unstop",
+   "date_added": "2026-11-29",
+   "verified": true
   },
   {
    "id": "fb9d28b24186",
@@ -1159,27 +1011,6 @@
    "verified": false
   },
   {
-   "id": "44cdaa0ba601",
-   "title": "PromptWars x Quad Patna",
-   "organiser": "Quad AI School of Technology & Management",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Patna, Bihar, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-04",
-   "deadline": "2026-12-04",
-   "stipend_or_prize": "₹20,000 in prizes",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/promptwars-x-quad-patna-quad-ai-school-of-technology-management-1821984",
-   "source": "unstop",
-   "date_added": "2026-11-22",
-   "verified": true
-  },
-  {
    "id": "26e30281c13b",
    "title": "ActTrident AI Hackathon 2026",
    "organiser": "ActTrident",
@@ -1324,6 +1155,27 @@
    "url": "https://unstop.com/hackathons/elucode-9-edulinkup-1822884",
    "source": "unstop",
    "date_added": "2026-11-22",
+   "verified": true
+  },
+  {
+   "id": "b6dccc9108c9",
+   "title": "Spectrum 1.0 – 24 Hour National Level Hackathon",
+   "organiser": "Guru Nanak Dev Engineering College Bidar",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Bidar, Karnataka, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-06",
+   "deadline": "2026-12-06",
+   "stipend_or_prize": "₹40,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/spectrum-10-24-hour-national-level-hackathon-guru-nanak-dev-engineering-college-bidar-1812368",
+   "source": "unstop",
+   "date_added": "2026-11-29",
    "verified": true
   },
   {
@@ -1670,6 +1522,27 @@
    "notes": "Speakers: Robert Finn, Lisa Maier, Kiran Patil, Nassos Typas,"
   },
   {
+   "id": "991cd5c5a207",
+   "title": "Data Analyst Internship",
+   "organiser": "TalentCV",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-09",
+   "deadline": "2026-12-09",
+   "stipend_or_prize": "₹5,000–₹8,000/month stipend",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/data-analyst-internship-talentcv-1827101",
+   "source": "unstop",
+   "date_added": "2026-11-29",
+   "verified": true
+  },
+  {
    "id": "5008ab0b91c0",
    "title": "ETHChiangmai & Longevity Hackathon 2026",
    "organiser": "",
@@ -1817,27 +1690,6 @@
    "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
    "source": "unstop",
    "date_added": "2026-11-28",
-   "verified": true
-  },
-  {
-   "id": "fef3dfa4cf38",
-   "title": "Mogoj Dholai (CP contest)",
-   "organiser": "Department of Information Technology, Jadavpur University",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Kolkata, West Bengal, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-19",
-   "deadline": "2026-12-10",
-   "stipend_or_prize": "₹6,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/mogoj-dholai-kernel-10-department-of-information-technology-jadavpur-university-1822588",
-   "source": "unstop",
-   "date_added": "2026-11-24",
    "verified": true
   },
   {
@@ -2012,27 +1864,6 @@
    "url": "https://unstop.com/hackathons/hackday-dec-trishulx-1828678",
    "source": "unstop",
    "date_added": "2026-11-26",
-   "verified": true
-  },
-  {
-   "id": "4940b37253b9",
-   "title": "Hojohborolo (Dev Event)",
-   "organiser": "Department of Information Technology, Jadavpur University",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Kolkata, West Bengal, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-19",
-   "deadline": "2026-12-11",
-   "stipend_or_prize": "₹6,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/hojohborolo-kernel-10-department-of-information-technology-jadavpur-university-1822587",
-   "source": "unstop",
-   "date_added": "2026-11-25",
    "verified": true
   },
   {
@@ -2715,6 +2546,27 @@
    "verified": true
   },
   {
+   "id": "bf5009cd334a",
+   "title": "Mantrastra",
+   "organiser": "Madan Mohan Malaviya University of Technology",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Gorakhpur, Uttar Pradesh, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-26",
+   "deadline": "2026-12-20",
+   "stipend_or_prize": "₹12,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554",
+   "source": "unstop",
+   "date_added": "2026-11-29",
+   "verified": true
+  },
+  {
    "id": "c40bab6a36e2",
    "title": "Free Live Webinar on Full Stack Python with Gen AI | 24 November 2026",
    "organiser": "Quality Thought Info Systems",
@@ -3280,6 +3132,27 @@
    "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
    "source": "zindi",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "6cf4de169774",
+   "title": "Craft N Code (Odisha)",
+   "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Bhubaneswar, Odisha, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-06",
+   "deadline": "2027-01-08",
+   "stipend_or_prize": "₹50,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246",
+   "source": "unstop",
+   "date_added": "2026-11-29",
    "verified": true
   },
   {
@@ -3873,7 +3746,8 @@
    "type": "webinar",
    "fields": [
     "multi-omics",
-    "protein"
+    "protein",
+    "biotech"
    ],
    "mode": "online",
    "location": "Online",
@@ -4122,6 +3996,27 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "a16ed455adb7",
+   "title": "NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027",
+   "organiser": "Cyber HX",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-31",
+   "deadline": "2027-01-31",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
+   "source": "unstop",
+   "date_added": "2026-11-29",
+   "verified": true
   },
   {
    "id": "c0e9471d3f4b",
