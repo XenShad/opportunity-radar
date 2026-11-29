@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-11-28T20:07:47+00:00",
+  "last_updated": "2026-11-29T07:31:43+00:00",
   "total": 354,
   "sources": {
    "mlh": {
@@ -906,8 +906,8 @@
    "verified": true
   },
   {
-   "id": "4305d9eab83a",
-   "title": "Novatrix 2026",
+   "id": "01e0dc355499",
+   "title": "NOVATRIX 2026 | Open Innovation Hackathon",
    "organiser": "AltairX Tech",
    "type": "hackathon",
    "fields": [
@@ -923,7 +923,7 @@
    "eligibility": "Engineering Students, Postgraduate, Undergraduate",
    "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639",
    "source": "unstop",
-   "date_added": "2026-11-27",
+   "date_added": "2026-11-29",
    "verified": true
   },
   {
@@ -1134,27 +1134,6 @@
    "url": "https://unstop.com/workshops-webinars/deep-learning-workshop-iit-bombay-1749108",
    "source": "unstop",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "03e2982c3430",
-   "title": "ELUCode - 9",
-   "organiser": "EduLinkUp",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-06",
-   "deadline": "2026-12-06",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/elucode-9-edulinkup-1822884",
-   "source": "unstop",
-   "date_added": "2026-11-22",
    "verified": true
   },
   {
@@ -1385,7 +1364,7 @@
    "start_date": null,
    "end_date": "2026-12-24",
    "deadline": "2026-12-08",
-   "stipend_or_prize": "",
+   "stipend_or_prize": "₹37,000 in prizes",
    "eligibility": "All",
    "url": "https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-challenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414",
    "source": "unstop",
@@ -2753,6 +2732,27 @@
    "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
    "source": "unstop",
    "date_added": "2026-11-28",
+   "verified": true
+  },
+  {
+   "id": "dd8c553da45e",
+   "title": "BuildWithBold India 2026 - National Hackathon",
+   "organiser": "BuildX",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-07",
+   "deadline": "2026-12-28",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+   "source": "unstop",
+   "date_added": "2026-11-29",
    "verified": true
   },
   {
