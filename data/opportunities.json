@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-11-29T07:31:43+00:00",
-  "total": 354,
+  "last_updated": "2026-11-29T20:35:25+00:00",
+  "total": 351,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 97
+    "count": 95
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 23
+    "count": 22
    },
    "kaggle": {
     "status": "skipped",
@@ -59,7 +59,7 @@
    },
    "opportunitydesk": {
     "status": "ok",
-    "count": 1
+    "count": 0
    },
    "zindi": {
     "status": "ok",
@@ -168,27 +168,6 @@
  },
  "items": [
   {
-   "id": "367a2d6e09e4",
-   "title": "Clash of Commits",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-05",
-   "deadline": "2026-11-29",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 3–5",
-   "url": "https://clash-of-commits.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "d3f8cd989891",
    "title": "ABHYUDAYA 2026",
    "organiser": "",
@@ -207,27 +186,6 @@
    "url": "https://abhyudaya.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-24",
-   "verified": true
-  },
-  {
-   "id": "aaf65aefec4d",
-   "title": "APJ Research Quest 1: Scientific Thinking & Research Basics",
-   "organiser": "APJ Raise",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "All",
-   "url": "https://unstop.com/quiz/apj-research-quest-1-scientific-thinking-research-basics-apj-raise-1803518",
-   "source": "unstop",
-   "date_added": "2026-11-20",
    "verified": true
   },
   {
@@ -460,27 +418,6 @@
    "url": "https://unstop.com/hackathons/logithon-2026-softlink-global-ltd-1827287",
    "source": "unstop",
    "date_added": "2026-11-25",
-   "verified": true
-  },
-  {
-   "id": "3b95803f3ee9",
-   "title": "Machine Learning Engineer Internship",
-   "organiser": "Vortizo AI",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "₹30,000–₹40,000/month stipend",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/internships/machine-learning-engineer-vortizo-ai-1791403",
-   "source": "unstop",
-   "date_added": "2026-11-20",
    "verified": true
   },
   {
@@ -1116,6 +1053,27 @@
    "verified": true
   },
   {
+   "id": "07525ceca945",
+   "title": "Infriqa Design. Build. Operate. Challenge",
+   "organiser": "Infriqa",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-20",
+   "deadline": "2026-12-05",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+   "source": "unstop",
+   "date_added": "2026-11-28",
+   "verified": true
+  },
+  {
    "id": "313d49b556d6",
    "title": "Deep Learning Workshop",
    "organiser": "Indian Institute of Technology (IIT), Bombay",
@@ -1134,6 +1092,27 @@
    "url": "https://unstop.com/workshops-webinars/deep-learning-workshop-iit-bombay-1749108",
    "source": "unstop",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "2b34e2c16515",
+   "title": "Hack 2027",
+   "organiser": "Saveetha University",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-20",
+   "deadline": "2026-12-06",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379",
+   "source": "unstop",
+   "date_added": "2026-11-23",
    "verified": true
   },
   {
@@ -1648,27 +1627,6 @@
    "url": "https://haxfinity.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "07525ceca945",
-   "title": "Infriqa Design. Build. Operate. Challenge",
-   "organiser": "Infriqa",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-11",
-   "deadline": "2026-12-10",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-   "source": "unstop",
-   "date_added": "2026-11-28",
    "verified": true
   },
   {
@@ -2331,6 +2289,28 @@
    "verified": true
   },
   {
+   "id": "c05feba9e329",
+   "title": "Unscripted '26",
+   "organiser": "Vellore Institute of Technology (VIT), Chennai",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-15",
+   "deadline": "2026-12-15",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/fourth-wall27-vellore-institute-of-technology-vit-chennai-1823779",
+   "source": "unstop",
+   "date_added": "2026-11-30",
+   "verified": true
+  },
+  {
    "id": "76ed5e1a7e86",
    "title": "Dental Hackers 2026",
    "organiser": "Academically Global Healthcare Academy",
@@ -2483,27 +2463,6 @@
    "verified": true
   },
   {
-   "id": "8746921cfa12",
-   "title": "AWS Winter League 2026",
-   "organiser": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-25",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/aws-winter-league-2026-rajiv-gandhi-university-of-knowledge-technologies-rgukt-nuzvid-1820870",
-   "source": "unstop",
-   "date_added": "2026-11-23",
-   "verified": true
-  },
-  {
    "id": "9c6fdf6d7aed",
    "title": "Data Science and ML Internship",
    "organiser": "Seemons Technologies",
@@ -2627,27 +2586,6 @@
    "url": "https://unstop.com/workshops-webinars/advanced-computing-for-the-future-supercomputing-artificial-intelligence-and-data-science-httpsmitmys-1791395",
    "source": "unstop",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "95c91b2e5772",
-   "title": "Claude Build Challenge 2026",
-   "organiser": "SAGE University Bhopal",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-25",
-   "deadline": "2026-12-25",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912",
-   "source": "unstop",
-   "date_added": "2026-11-23",
    "verified": true
   },
   {
@@ -3069,6 +3007,27 @@
    "url": "https://hack2027.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-23",
+   "verified": true
+  },
+  {
+   "id": "bd3d39795ac1",
+   "title": "NOC Zero: Learn. Build. Fix.",
+   "organiser": "IITM",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-04",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785",
+   "source": "unstop",
+   "date_added": "2026-11-30",
    "verified": true
   },
   {
@@ -3694,27 +3653,6 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
-  },
-  {
-   "id": "2b34e2c16515",
-   "title": "Hack 2027",
-   "organiser": "Saveetha University",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-20",
-   "deadline": "2027-01-20",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379",
-   "source": "unstop",
-   "date_added": "2026-11-23",
-   "verified": true
   },
   {
    "id": "custom-weizmann-kupcinet-getz-2027",
