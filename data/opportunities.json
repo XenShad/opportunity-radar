@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-11-29T20:35:25+00:00",
-  "total": 351,
+  "last_updated": "2026-11-30T08:28:37+00:00",
+  "total": 349,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 95
+    "count": 91
    },
    "hackerearth": {
     "status": "ok",
@@ -168,48 +168,6 @@
  },
  "items": [
   {
-   "id": "d3f8cd989891",
-   "title": "ABHYUDAYA 2026",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Govt Engineering College, Challakere Rural, Karnataka, India",
-   "region": "India",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-05",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 3–4",
-   "url": "https://abhyudaya.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-24",
-   "verified": true
-  },
-  {
-   "id": "aece720e9fa6",
-   "title": "Beyond the AI Hype: The Changing Landscape of Full Stack Development",
-   "organiser": "TechBairn Research",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/beyond-the-ai-hype-the-changing-landscape-of-full-stack-development-techbairn-research-1808038",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "62e567ed7970",
    "title": "Byte-sized green computing",
    "organiser": "European Bioinformatics Institute (EBI)",
@@ -228,27 +186,6 @@
    "eligibility": "",
    "url": "https://www.ebi.ac.uk/training/events/byte-sized-green-computing",
    "source": "embl_ebi",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "41db0cead809",
-   "title": "Career Guidance for Aspiring Developers: Exploring AI/ML Research & Higher Studies",
-   "organiser": "TechBairn Research",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/career-guidance-for-aspiring-developers-exploring-aiml-research-higher-studies-techbairn-research-1808023",
-   "source": "unstop",
    "date_added": "2026-11-20",
    "verified": true
   },
@@ -316,27 +253,6 @@
    "verified": true
   },
   {
-   "id": "308898102ac0",
-   "title": "From Web Applications to Intelligent Products: Building Skills for Tomorrow",
-   "organiser": "TechBairn Research",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/from-web-applications-to-intelligent-products-building-skills-for-tomorrow-techbairn-research-1808039",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "2d513a432a55",
    "title": "Health Hackathon 3.0",
    "organiser": "",
@@ -379,27 +295,6 @@
    "verified": true
   },
   {
-   "id": "1cef67ea2773",
-   "title": "Is Full Stack Development Still in Demand? Exploring the Future of Software Careers",
-   "organiser": "TechBairn Research",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/is-full-stack-development-still-in-demand-exploring-the-future-of-software-careers-techbairn-research-1808027",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "886d012dba7c",
    "title": "LogiTHON 2026",
    "organiser": "Softlink Global Ltd",
@@ -418,29 +313,6 @@
    "url": "https://unstop.com/hackathons/logithon-2026-softlink-global-ltd-1827287",
    "source": "unstop",
    "date_added": "2026-11-25",
-   "verified": true
-  },
-  {
-   "id": "c8bd40060e1a",
-   "title": "PharmaNova",
-   "organiser": "GM University Davanagere",
-   "type": "competition",
-   "fields": [
-    "drug-discovery",
-    "healthcare-ai",
-    "biotech"
-   ],
-   "mode": "offline",
-   "location": "Davanagere, Karnataka, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "₹9,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/competitions/pharmanova-ignitron-2k26-gm-university-davanagere-1795520",
-   "source": "unstop",
-   "date_added": "2026-11-20",
    "verified": true
   },
   {
@@ -487,27 +359,6 @@
    "url": "https://unstop.com/hackathons/vit-bhopal-university-to-host-health-hackathon-30-in-january-2027-vit-bhopal-1781454",
    "source": "unstop",
    "date_added": "2026-11-29",
-   "verified": true
-  },
-  {
-   "id": "fb9d28b24186",
-   "title": "Your Future in Tech: Exploring Careers in Data & AI",
-   "organiser": "TechBairn",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-11-30",
-   "deadline": "2026-11-30",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/your-future-in-tech-exploring-careers-in-data-ai-techbairn-1808006",
-   "source": "unstop",
-   "date_added": "2026-11-20",
    "verified": true
   },
   {
@@ -580,6 +431,27 @@
    "verified": true
   },
   {
+   "id": "d3f8cd989891",
+   "title": "ABHYUDAYA 2026",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Govt Engineering College, Challakere Rural, Karnataka, India",
+   "region": "India",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "deadline": "2026-12-02",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 3–4",
+   "url": "https://abhyudaya.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-11-24",
+   "verified": true
+  },
+  {
    "id": "d7c47fb24ae8",
    "title": "Computer Science Challenge 2026",
    "organiser": "Zeitgeist Retail Private Limited",
@@ -640,6 +512,29 @@
    "eligibility": "",
    "url": "https://galaxyproject.org/events/2026-12-02-ub-cl/",
    "source": "galaxy",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "c8bd40060e1a",
+   "title": "PharmaNova",
+   "organiser": "GM University Davanagere",
+   "type": "competition",
+   "fields": [
+    "drug-discovery",
+    "healthcare-ai",
+    "biotech"
+   ],
+   "mode": "offline",
+   "location": "Davanagere, Karnataka, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-02",
+   "deadline": "2026-12-02",
+   "stipend_or_prize": "₹9,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/competitions/pharmanova-ignitron-2k26-gm-university-davanagere-1795520",
+   "source": "unstop",
    "date_added": "2026-11-20",
    "verified": true
   },
@@ -1092,27 +987,6 @@
    "url": "https://unstop.com/workshops-webinars/deep-learning-workshop-iit-bombay-1749108",
    "source": "unstop",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "2b34e2c16515",
-   "title": "Hack 2027",
-   "organiser": "Saveetha University",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-20",
-   "deadline": "2026-12-06",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379",
-   "source": "unstop",
-   "date_added": "2026-11-23",
    "verified": true
   },
   {
@@ -2141,6 +2015,27 @@
    "verified": true
   },
   {
+   "id": "681f4ec783de",
+   "title": "Reasearch Internship",
+   "organiser": "Coneixement INDIA (OPC) Pvt. Ltd",
+   "type": "internship",
+   "fields": [
+    "healthcare-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-14",
+   "deadline": "2026-12-14",
+   "stipend_or_prize": "₹5,000–₹10,000/month stipend",
+   "eligibility": "Undergraduate, Medical",
+   "url": "https://unstop.com/internships/reasearch-internship-coneixement-india-opc-pvt-ltd-1835663",
+   "source": "unstop",
+   "date_added": "2026-11-30",
+   "verified": true
+  },
+  {
    "id": "cf3909783a8d",
    "title": "Starlight Arena - AI Red Teaming Competition",
    "organiser": "Parsewave AI",
@@ -2160,28 +2055,6 @@
    "source": "unstop",
    "date_added": "2026-11-24",
    "verified": true
-  },
-  {
-   "id": "e740e9120975",
-   "title": "University of York & NatWest Life Sciences Accelerator 2027 – Free 12-Week Programme in the UK for Global Life Sciences Businesses",
-   "organiser": "",
-   "type": "workshop",
-   "fields": [
-    "biotech"
-   ],
-   "mode": "offline",
-   "location": "",
-   "region": "International",
-   "start_date": null,
-   "end_date": null,
-   "deadline": "2026-12-14",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/university-of-york-natwest-life-sciences-accelerator-2027-free-12-week-programme-in-the-uk-for-global-life-sciences-businesses/",
-   "source": "ofy",
-   "date_added": "2026-11-26",
-   "verified": false,
-   "notes": "Posted 2026-11-26 on Opportunities For Youth"
   },
   {
    "id": "5b2bb04ecb53",
@@ -2989,27 +2862,6 @@
    "verified": true
   },
   {
-   "id": "0b2cfb0e4948",
-   "title": "HACK2027",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": "2027-02-18",
-   "end_date": "2027-02-19",
-   "deadline": "2027-01-01",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 2–4",
-   "url": "https://hack2027.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-23",
-   "verified": true
-  },
-  {
    "id": "bd3d39795ac1",
    "title": "NOC Zero: Learn. Build. Fix.",
    "organiser": "IITM",
@@ -3653,6 +3505,70 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "2b34e2c16515",
+   "title": "Hack 2027",
+   "organiser": "Saveetha University",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-20",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379",
+   "source": "unstop",
+   "date_added": "2026-11-23",
+   "verified": true
+  },
+  {
+   "id": "0b2cfb0e4948",
+   "title": "HACK2027",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": "2027-02-18",
+   "end_date": "2027-02-19",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 2–4",
+   "url": "https://hack2027.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-11-23",
+   "verified": true
+  },
+  {
+   "id": "355c3074cd03",
+   "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
+   "organiser": "",
+   "type": "fellowship",
+   "fields": [
+    "healthcare-ai"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": null,
+   "end_date": null,
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
+   "source": "ofy",
+   "date_added": "2026-11-30",
+   "verified": false,
+   "notes": "Posted 2026-11-30 on Opportunities For Youth"
   },
   {
    "id": "custom-weizmann-kupcinet-getz-2027",
@@ -4452,13 +4368,15 @@
    "verified": false
   },
   {
-   "id": "b797d1325a3b",
-   "title": "Protected: Spatial Omics Analysis – MGC/BioSB course – Application procedure – 2027",
+   "id": "335a57887348",
+   "title": "Spatial Omics Analysis – MGC/BioSB course – Application procedure (2027)",
    "organiser": "",
    "type": "workshop",
    "fields": [
+    "genomics",
     "single-cell",
-    "multi-omics"
+    "multi-omics",
+    "healthcare-ai"
    ],
    "mode": "offline",
    "location": "LUMC, LUMC",
@@ -4470,7 +4388,7 @@
    "eligibility": "",
    "url": "https://www.dtls.nl/?post_type=course&p=21320",
    "source": "tess",
-   "date_added": "2026-11-28",
+   "date_added": "2026-11-30",
    "verified": false
   },
   {
@@ -4565,6 +4483,48 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "165747af52be",
+   "title": "SF Hacks",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "San Francisco, CA",
+   "region": "International",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-22",
+   "deadline": "2027-02-19",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://sfhacks.io",
+   "source": "mlh",
+   "date_added": "2026-11-30",
+   "verified": true
+  },
+  {
+   "id": "60a70f6610d6",
+   "title": "CUhackit",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Clemson, SC",
+   "region": "International",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-22",
+   "deadline": "2027-02-20",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://cuhack.it/",
+   "source": "mlh",
+   "date_added": "2026-11-30",
+   "verified": true
   },
   {
    "id": "d306a1186cbf",
