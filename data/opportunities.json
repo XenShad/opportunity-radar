@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-04T07:59:40+00:00",
-  "total": 344,
+  "last_updated": "2026-12-04T20:54:45+00:00",
+  "total": 345,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 98
+    "count": 99
    },
    "hackerearth": {
     "status": "ok",
@@ -35,7 +35,7 @@
    },
    "tess": {
     "status": "ok",
-    "count": 134
+    "count": 131
    },
    "galaxy": {
     "status": "ok",
@@ -43,7 +43,7 @@
    },
    "nfcore": {
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    "ncbi": {
     "status": "ok",
@@ -51,11 +51,11 @@
    },
    "embl": {
     "status": "ok",
-    "count": 60
+    "count": 59
    },
    "ofy": {
     "status": "ok",
-    "count": 0
+    "count": 1
    },
    "opportunitydesk": {
     "status": "ok",
@@ -168,100 +168,6 @@
  },
  "items": [
   {
-   "id": "980cb8846769",
-   "title": "Data Science Internship",
-   "organiser": "Codeatrix",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-04",
-   "deadline": "2026-12-04",
-   "stipend_or_prize": "₹15,000–₹20,000/month stipend",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/internships/data-science-internship-codeatrix-1794473",
-   "source": "unstop",
-   "date_added": "2026-11-27",
-   "verified": true
-  },
-  {
-   "id": "634a97318f08",
-   "title": "Diving into Deep Learning - Theory and Applications with PyTorch",
-   "organiser": "SIB Swiss Institute of Bioinformatics",
-   "type": "workshop",
-   "fields": [
-    "multi-omics",
-    "neuroscience",
-    "healthcare-ai",
-    "biotech",
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Streamed, Switzerland",
-   "region": "Online",
-   "start_date": "2026-12-03",
-   "end_date": "2026-12-04",
-   "deadline": null,
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://www.sib.swiss/training/course/20261203_DEEPP",
-   "source": "tess",
-   "date_added": "2026-11-20",
-   "verified": false
-  },
-  {
-   "id": "b0e9ded9cfa5",
-   "title": "Linux avancé",
-   "organiser": "GenOuest, IRISA",
-   "type": "workshop",
-   "fields": [
-    "biotech"
-   ],
-   "mode": "offline",
-   "location": "RENNES, France",
-   "region": "International",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-04",
-   "deadline": "2026-12-04",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://framaforms.org/inscription-a-la-formation-genouest-linux-confirme-04122026-1788361737",
-   "source": "tess",
-   "date_added": "2026-11-21",
-   "verified": false
-  },
-  {
-   "id": "4d33c25291b3",
-   "title": "R for Data Science",
-   "organiser": "Computational Biology Facility, University of Liverpool:…",
-   "type": "workshop",
-   "fields": [
-    "bioinformatics",
-    "computational-biology",
-    "multi-omics",
-    "healthcare-ai",
-    "biotech",
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Liverpool, United Kingdom",
-   "region": "Online",
-   "start_date": "2026-12-01",
-   "end_date": "2026-12-04",
-   "deadline": null,
-   "stipend_or_prize": "",
-   "eligibility": "Students, Phd students, Masters students, Postdocs, Academics, Pi, Researchers, Industry, Clinicians, Programmers, Coders, Analysts, Data scientists",
-   "url": "https://www.liverpool.ac.uk/computational-biology-facility/events/r-data-science/",
-   "source": "tess",
-   "date_added": "2026-11-20",
-   "verified": false,
-   "notes": "Cost: Charge"
-  },
-  {
    "id": "26e30281c13b",
    "title": "ActTrident AI Hackathon 2026",
    "organiser": "ActTrident",
@@ -280,6 +186,27 @@
    "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
    "source": "unstop",
    "date_added": "2026-11-28",
+   "verified": true
+  },
+  {
+   "id": "6321dcb7a0df",
+   "title": "Data Science Internship",
+   "organiser": "FlatUIUX",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-05",
+   "deadline": "2026-12-05",
+   "stipend_or_prize": "₹13,000/month stipend",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/data-science-internship-flatuiux-1799142",
+   "source": "unstop",
+   "date_added": "2026-12-05",
    "verified": true
   },
   {
@@ -343,27 +270,6 @@
    "url": "https://hft2026.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "07525ceca945",
-   "title": "Infriqa Design. Build. Operate. Challenge",
-   "organiser": "Infriqa",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-05",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-   "source": "unstop",
-   "date_added": "2026-11-28",
    "verified": true
   },
   {
@@ -472,6 +378,48 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "9856b5cb22f5",
+   "title": "Full Stack Python with Generative AI: Live Demo & Hands-on Technology Workshop",
+   "organiser": "Quality Thought Info Systems",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Hyderabad, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-07",
+   "deadline": "2026-12-07",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/full-stack-python-with-generative-ai-live-demo-hands-on-technology-workshop-quality-thought-info-syst-1843288",
+   "source": "unstop",
+   "date_added": "2026-12-05",
+   "verified": true
+  },
+  {
+   "id": "1d070faa2ea1",
+   "title": "Gemini - Music/image Generation Competition",
+   "organiser": "Mumbai University (MU), Mumbai",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-07",
+   "deadline": "2026-12-07",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/competitions/ai-musicimage-generation-competition-mumbai-university-mu-mumbai-1822549",
+   "source": "unstop",
+   "date_added": "2026-12-05",
+   "verified": true
   },
   {
    "id": "f189230f7588",
@@ -688,28 +636,6 @@
    "verified": true
   },
   {
-   "id": "5008ab0b91c0",
-   "title": "ETHChiangmai & Longevity Hackathon 2026",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "healthcare-ai",
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
-   "region": "International",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
-   "deadline": "2026-12-09",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 1–4",
-   "url": "https://chiangmai.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "86a1c7232972",
    "title": "Smart experimental design",
    "organiser": "VIB",
@@ -792,6 +718,27 @@
    "url": "https://ctf-cicada26.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-03",
+   "verified": true
+  },
+  {
+   "id": "a51a11667e3d",
+   "title": "Dunesday",
+   "organiser": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "New Delhi, Delhi, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-11",
+   "deadline": "2026-12-10",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
+   "source": "unstop",
+   "date_added": "2026-12-05",
    "verified": true
   },
   {
@@ -1076,27 +1023,6 @@
    "verified": true
   },
   {
-   "id": "264ae2cf756c",
-   "title": "Snow Code",
-   "organiser": "STAMPERS",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-11",
-   "deadline": "2026-12-11",
-   "stipend_or_prize": "₹6,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/snow-code-stampers-1828497",
-   "source": "unstop",
-   "date_added": "2026-11-26",
-   "verified": true
-  },
-  {
    "id": "d8b3ab04c8e3",
    "title": "PromptWars x NEXORA",
    "organiser": "NEXORA Navyug",
@@ -1182,69 +1108,6 @@
    "verified": true
   },
   {
-   "id": "730078146559",
-   "title": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
-   "organiser": "IEEE Humanitarian Technologies x UNDP",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-11-05",
-   "end_date": "2026-12-13",
-   "deadline": "2026-12-13",
-   "stipend_or_prize": "$40 000 USD",
-   "eligibility": "",
-   "url": "https://zindi.africa/competitions/GenAI-for-Good-Challenge",
-   "source": "zindi",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "d67e5872fbae",
-   "title": "HOTOSM African Highway Segmentation Challenge",
-   "organiser": "Zindi",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-11-17",
-   "end_date": "2026-12-13",
-   "deadline": "2026-12-13",
-   "stipend_or_prize": "$2 500 USD",
-   "eligibility": "",
-   "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
-   "source": "zindi",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "185d99e73212",
-   "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
-   "organiser": "Zindi",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-10-16",
-   "end_date": "2026-12-13",
-   "deadline": "2026-12-13",
-   "stipend_or_prize": "$5 000 USD",
-   "eligibility": "",
-   "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
-   "source": "zindi",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "bbba9d624a48",
    "title": "BENIN Fongbe Tonal ASR Challenge",
    "organiser": "Zindi",
@@ -1308,6 +1171,27 @@
    "verified": true
   },
   {
+   "id": "730078146559",
+   "title": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
+   "organiser": "IEEE Humanitarian Technologies x UNDP",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-11-05",
+   "end_date": "2026-12-14",
+   "deadline": "2026-12-14",
+   "stipend_or_prize": "$40 000 USD",
+   "eligibility": "",
+   "url": "https://zindi.africa/competitions/GenAI-for-Good-Challenge",
+   "source": "zindi",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
    "id": "626485b7bd70",
    "title": "Ghanex End-Of-Year Buildathon 2026",
    "organiser": "Ghanextech",
@@ -1326,6 +1210,48 @@
    "url": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
    "source": "unstop",
    "date_added": "2026-12-01",
+   "verified": true
+  },
+  {
+   "id": "d67e5872fbae",
+   "title": "HOTOSM African Highway Segmentation Challenge",
+   "organiser": "Zindi",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-11-17",
+   "end_date": "2026-12-14",
+   "deadline": "2026-12-14",
+   "stipend_or_prize": "$2 500 USD",
+   "eligibility": "",
+   "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+   "source": "zindi",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "0b28bdc1f816",
+   "title": "Quantum Computing for Beginners: Concepts, Qiskit & Careers – Live Webinar",
+   "organiser": "RaiseTech",
+   "type": "webinar",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Hyderabad, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-14",
+   "deadline": "2026-12-14",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/quantum-computing-for-beginners-concepts-qiskit-careers-live-webinar-raisetech-1843523",
+   "source": "unstop",
+   "date_added": "2026-12-05",
    "verified": true
   },
   {
@@ -1350,6 +1276,27 @@
    "verified": true
   },
   {
+   "id": "185d99e73212",
+   "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+   "organiser": "Zindi",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-10-16",
+   "end_date": "2026-12-14",
+   "deadline": "2026-12-14",
+   "stipend_or_prize": "$5 000 USD",
+   "eligibility": "",
+   "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+   "source": "zindi",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
    "id": "5b2bb04ecb53",
    "title": "BUILDFEST 2026 – National Student Hackathon",
    "organiser": "Learnix Labs",
@@ -1368,27 +1315,6 @@
    "url": "https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814",
    "source": "unstop",
    "date_added": "2026-11-23",
-   "verified": true
-  },
-  {
-   "id": "ef3a5b19ca98",
-   "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
-   "organiser": "GRAB THE TECH",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Dehradun, Uttarakhand, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-15",
-   "deadline": "2026-12-15",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
-   "source": "unstop",
-   "date_added": "2026-12-04",
    "verified": true
   },
   {
@@ -1473,6 +1399,27 @@
    "url": "https://unstop.com/hackathons/singularity-20-kc-college-of-engineering-and-management-studies-and-research-1755564",
    "source": "unstop",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "1d7750bf0ee9",
+   "title": "TechFiesta'27",
+   "organiser": "Pune Institute Of Computer Technology (PICT) Pune",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-02-21",
+   "deadline": "2026-12-15",
+   "stipend_or_prize": "₹350,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
+   "source": "unstop",
+   "date_added": "2026-12-05",
    "verified": true
   },
   {
@@ -1774,6 +1721,28 @@
    "verified": true
   },
   {
+   "id": "5008ab0b91c0",
+   "title": "ETHChiangmai & Longevity Hackathon 2026",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
+   "region": "International",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-27",
+   "deadline": "2026-12-19",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–4",
+   "url": "https://chiangmai.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
    "id": "9c6fdf6d7aed",
    "title": "Data Science and ML Internship",
    "organiser": "Seemons Technologies",
@@ -1834,27 +1803,6 @@
    "url": "https://unstop.com/workshops-webinars/python-for-data-analysts-master-pandas-statistics-eda-gradient-learnings-1839495",
    "source": "unstop",
    "date_added": "2026-12-03",
-   "verified": true
-  },
-  {
-   "id": "cd2d37ea3bf7",
-   "title": "Data Analytics Internship",
-   "organiser": "Capital Engineering",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Bangalore, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "₹21,000–₹23,000/month stipend",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/internships/data-analytics-internship-capital-engineering-1831065",
-   "source": "unstop",
-   "date_added": "2026-12-04",
    "verified": true
   },
   {
@@ -2531,6 +2479,27 @@
    "verified": true
   },
   {
+   "id": "ef3a5b19ca98",
+   "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
+   "organiser": "GRAB THE TECH",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Dehradun, Uttarakhand, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-13",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
+   "source": "unstop",
+   "date_added": "2026-12-04",
+   "verified": true
+  },
+  {
    "id": "1a4b42f8e17a",
    "title": "Protothon 2k26",
    "organiser": "Hindustan Institute of Technology and Science (HITS), Chennai",
@@ -3061,6 +3030,27 @@
    "verified": true
   },
   {
+   "id": "c70aafe3033c",
+   "title": "McHacks 14",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Montreal, Quebec",
+   "region": "International",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-18",
+   "deadline": "2027-01-16",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://mchacks.ca/",
+   "source": "mlh",
+   "date_added": "2026-12-05",
+   "verified": true
+  },
+  {
    "id": "84c64e7af5e2",
    "title": "nwHacks",
    "organiser": "MLH member event",
@@ -3344,8 +3334,8 @@
    "verified": true
   },
   {
-   "id": "7c5fd5402da5",
-   "title": "The Algo of Delhi 2026 – National Hackathon by Al Glory Thm",
+   "id": "abe4a595352e",
+   "title": "The Algo of Delhi 2026 – National Hackathon by AlGloryThm",
    "organiser": "AlGloryThm",
    "type": "hackathon",
    "fields": [
@@ -3361,7 +3351,7 @@
    "eligibility": "All",
    "url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
    "source": "unstop",
-   "date_added": "2026-12-02",
+   "date_added": "2026-12-05",
    "verified": true
   },
   {
@@ -4124,27 +4114,6 @@
    "notes": "Cost: Charge"
   },
   {
-   "id": "6fdffe3174b0",
-   "title": "Hack@Brown 2027",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Providence, RI",
-   "region": "International",
-   "start_date": "2027-02-05",
-   "end_date": "2027-02-08",
-   "deadline": "2027-02-05",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://hackatbrown.org/",
-   "source": "mlh",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "4a4eafea029c",
    "title": "AI Agents for RAN Challenge",
    "organiser": "ITU",
@@ -4845,6 +4814,27 @@
    "verified": true
   },
   {
+   "id": "c472aa519408",
+   "title": "Hackathon - March 2027 (Cambridge, UK)",
+   "organiser": "nf-core community",
+   "type": "hackathon",
+   "fields": [
+    "bioinformatics"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-03-15",
+   "end_date": null,
+   "deadline": "2027-03-15",
+   "stipend_or_prize": "",
+   "eligibility": "Open to everyone",
+   "url": "https://nf-co.re/events/2027/hackathon-march-2027/cambridge-uk/",
+   "source": "nfcore",
+   "date_added": "2026-12-05",
+   "verified": true
+  },
+  {
    "id": "2041ab012080",
    "title": "Hackathon - March 2027 (Okinawa)",
    "organiser": "nf-core community",
@@ -5357,7 +5347,7 @@
    "source": "embl",
    "date_added": "2026-11-20",
    "verified": true,
-   "notes": "Speakers: Daria Fijalkowska, Jeroen Krijgsveld, Lennard Martens, Raffaele Calogero, Vladimir Benes"
+   "notes": "Speakers: Vladimir Benes, Raffaele Calogero, Daria Fijalkowska, Jeroen Krijgsveld, Lennard Martens"
   },
   {
    "id": "1914b294dd69",
@@ -5752,7 +5742,7 @@
    "source": "embl",
    "date_added": "2026-11-20",
    "verified": true,
-   "notes": "Speakers: Ana Rita Gomes, Ashley Vaughan, Danny Wilson, Nisha Philip"
+   "notes": "Speakers: Ana Rita Gomes, Nisha Philip, Ashley Vaughan, Danny Wilson"
   },
   {
    "id": "21415b8c930b",
@@ -6566,7 +6556,7 @@
    "source": "embl",
    "date_added": "2026-11-20",
    "verified": true,
-   "notes": "Speakers: Christian Schudoma, Deborah Udoh, Francesco Tabaro, Lisanna Paladin, Renato Alves"
+   "notes": "Speakers: Renato Alves, Lisanna Paladin, Christian Schudoma, Francesco Tabaro, Deborah Udoh"
   },
   {
    "id": "317bb9d6dad3",
@@ -6747,7 +6737,7 @@
    "source": "embl",
    "date_added": "2026-11-20",
    "verified": true,
-   "notes": "Speakers: Ami Bhatt, Manimozhiyan Arumugam, Maria Zimmermann-Kogadeeva, Nicola Segata"
+   "notes": "Speakers: Manimozhiyan Arumugam, Ami Bhatt, Nicola Segata, Maria Zimmermann-Kogadeeva"
   },
   {
    "id": "918e013daf8a",
@@ -7001,7 +6991,7 @@
    "source": "embl",
    "date_added": "2026-11-20",
    "verified": true,
-   "notes": "Speakers: Anders Ståhlberg, Emma Tham, Martin Dallin"
+   "notes": "Speakers: Martin Dallin, Anders Ståhlberg, Emma Tham"
   },
   {
    "id": "d4c0e8daeaa8",
@@ -7406,7 +7396,7 @@
    "source": "embl",
    "date_added": "2026-11-20",
    "verified": true,
-   "notes": "Speakers: Adam Rutherford, Ewan Birney, Nicola Perrin, Nuria Lopez-Bigas"
+   "notes": "Speakers: Ewan Birney, Nuria Lopez-Bigas, Nicola Perrin, Adam Rutherford"
   },
   {
    "id": "6fdf52e49ca1",
@@ -7692,6 +7682,28 @@
    "verified": true,
    "notes": "Call usually opens 1 Dec and closes 31 Jan; the 2026 call closed 11 Jan 2026",
    "expected": true
+  },
+  {
+   "id": "fefb3e549634",
+   "title": "WHO Launches Together for Science and Health: A Global Movement Inviting Organizations to Strengthen Trust in Science and Improve Health for All",
+   "organiser": "",
+   "type": "conference",
+   "fields": [
+    "healthcare-ai"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": null,
+   "end_date": null,
+   "deadline": null,
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://opportunitiesforyouth.org/2026/11/14/who-launches-together-for-science-and-health-a-global-movement-inviting-organizations-to-strengthen-trust-in-science-and-improve-health-for-all/",
+   "source": "ofy",
+   "date_added": "2026-12-05",
+   "verified": false,
+   "notes": "Posted 2026-11-14 on Opportunities For Youth"
   }
  ]
 }
