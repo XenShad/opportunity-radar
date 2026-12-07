@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-06T20:35:26+00:00",
-  "total": 349,
+  "last_updated": "2026-12-07T08:18:34+00:00",
+  "total": 346,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 101
+    "count": 98
    },
    "hackerearth": {
     "status": "ok",
@@ -35,7 +35,7 @@
    },
    "tess": {
     "status": "ok",
-    "count": 133
+    "count": 134
    },
    "galaxy": {
     "status": "ok",
@@ -190,69 +190,6 @@
    "verified": false
   },
   {
-   "id": "253408807ae9",
-   "title": "Data Analytics with AI: Build Industry-Ready Data Analyst Skills | Free Webinar",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-07",
-   "deadline": "2026-12-07",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-build-industry-ready-data-analyst-skills-free-webinar-quality-thought-info-sys-1845010",
-   "source": "unstop",
-   "date_added": "2026-12-06",
-   "verified": true
-  },
-  {
-   "id": "a041875d29a6",
-   "title": "Data Science Webinar: Explore Python, Machine Learning, AI & Real-Time Projects",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-07",
-   "deadline": "2026-12-07",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-science-webinar-explore-python-machine-learning-ai-real-time-projects-quality-thought-info-syste-1845025",
-   "source": "unstop",
-   "date_added": "2026-12-06",
-   "verified": true
-  },
-  {
-   "id": "2ca88cb599b3",
-   "title": "Data Science with AI: Career Roadmap from a Working Industry Professional – Free Live Webinar",
-   "organiser": "RaiseTech",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-10",
-   "deadline": "2026-12-07",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-science-with-ai-career-roadmap-from-a-working-industry-professional-free-live-webinar-raisetech-1836094",
-   "source": "unstop",
-   "date_added": "2026-12-01",
-   "verified": true
-  },
-  {
    "id": "2586e33458ec",
    "title": "Dynamic Modeling in Systems Biology (2026)",
    "organiser": "",
@@ -273,27 +210,6 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
-  },
-  {
-   "id": "9856b5cb22f5",
-   "title": "Full Stack Python with Generative AI: Live Demo & Hands-on Technology Workshop",
-   "organiser": "Quality Thought Info Systems",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-07",
-   "deadline": "2026-12-07",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/full-stack-python-with-generative-ai-live-demo-hands-on-technology-workshop-quality-thought-info-syst-1843288",
-   "source": "unstop",
-   "date_added": "2026-12-05",
-   "verified": true
   },
   {
    "id": "f189230f7588",
@@ -810,6 +726,27 @@
    "url": "https://galaxyproject.org/events/2026-12-11-tool-wrapping-hackathon/",
    "source": "galaxy",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "625f25972114",
+   "title": "Learning Experience Design Internship",
+   "organiser": "Paytm",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Noida, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-11",
+   "deadline": "2026-12-11",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/learning-experience-design-internship-paytm-1831068",
+   "source": "unstop",
+   "date_added": "2026-12-07",
    "verified": true
   },
   {
@@ -2310,27 +2247,6 @@
    "verified": true
   },
   {
-   "id": "b80173c20c6b",
-   "title": "Craft N Code (Haryana)",
-   "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Bhilai, Chhattisgarh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-06",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
-   "source": "unstop",
-   "date_added": "2026-12-05",
-   "verified": true
-  },
-  {
    "id": "408cebe29370",
    "title": "Craft N Code (Jharkhand)",
    "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -2487,7 +2403,7 @@
     "ml-ai"
    ],
    "mode": "offline",
-   "location": "New Delhi, Delhi, India",
+   "location": "Gurgaon, Haryana, India",
    "region": "India",
    "start_date": null,
    "end_date": "2027-01-31",
@@ -7483,6 +7399,27 @@
    "date_added": "2026-11-20",
    "verified": true,
    "notes": "Speakers: Ewan Birney, Nuria Lopez-Bigas, Nicola Perrin, Adam Rutherford"
+  },
+  {
+   "id": "710d892c8da8",
+   "title": "CODEX Buildathon 2026",
+   "organiser": "XEROX",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-12-01",
+   "deadline": "2027-12-01",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, School Students, Fresher, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978",
+   "source": "unstop",
+   "date_added": "2026-12-07",
+   "verified": true
   },
   {
    "id": "6fdf52e49ca1",
