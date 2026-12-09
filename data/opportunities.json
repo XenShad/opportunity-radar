@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-08T18:32:29+00:00",
+  "last_updated": "2026-12-09T11:29:10+00:00",
   "total": 358,
   "sources": {
    "mlh": {
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 108
+    "count": 107
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 22
+    "count": 23
    },
    "kaggle": {
     "status": "skipped",
@@ -57,7 +57,7 @@
     "status": "blocked",
     "count": 0,
     "kept_from_last_run": 1,
-    "message": "HTTP 429 from opportunitiesforyouth.org"
+    "message": "HTTP 403 from opportunitiesforyouth.org"
    },
    "opportunitydesk": {
     "status": "ok",
@@ -170,27 +170,6 @@
  },
  "items": [
   {
-   "id": "a082a8146730",
-   "title": "Comminent presents Hacker Town",
-   "organiser": "BMSCE IEEE Student Branch",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Bangalore, Karnataka, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-13",
-   "deadline": "2026-12-09",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747",
-   "source": "unstop",
-   "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
    "id": "6b0515fa278c",
    "title": "Free Live Webinar on Cyber Security with AI | 10 December 2026 | Quality Thought",
    "organiser": "Quality Thought Info Systems",
@@ -212,45 +191,24 @@
    "verified": true
   },
   {
-   "id": "9fbd3b68424f",
-   "title": "Promptwar hack2skill",
-   "organiser": "Lovely Professional University (LPU), Punjab",
+   "id": "cabc9527b22c",
+   "title": "promptwaves",
+   "organiser": "",
    "type": "hackathon",
    "fields": [
-    "ml-ai"
+    "general"
    ],
    "mode": "online",
    "location": "Online",
    "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-09",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-10",
    "deadline": "2026-12-09",
    "stipend_or_prize": "",
-   "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
-   "source": "unstop",
-   "date_added": "2026-12-08",
-   "verified": true
-  },
-  {
-   "id": "2a92c6152153",
-   "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
-   "organiser": "Karma Enterprises",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-09",
-   "stipend_or_prize": "₹3,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639",
-   "source": "unstop",
-   "date_added": "2026-11-20",
+   "eligibility": "Teams of 1–5",
+   "url": "https://promptwaves.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -274,6 +232,27 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "a082a8146730",
+   "title": "Comminent presents Hacker Town",
+   "organiser": "BMSCE IEEE Student Branch",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Bangalore, Karnataka, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-13",
+   "deadline": "2026-12-10",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747",
+   "source": "unstop",
+   "date_added": "2026-12-09",
+   "verified": true
   },
   {
    "id": "bf9c2ad34623",
@@ -319,27 +298,6 @@
    "verified": false
   },
   {
-   "id": "a7926b0f9ec1",
-   "title": "hackodisha-6.0",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-13",
-   "deadline": "2026-12-10",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 1–5",
-   "url": "https://hackodisha-6a.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "82a0331a0688",
    "title": "Introduction to Spatial Transcriptomics Data Analysis",
    "organiser": "SIB Swiss Institute of Bioinformatics",
@@ -381,6 +339,27 @@
    "url": "https://thunder-code-season.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-08",
+   "verified": true
+  },
+  {
+   "id": "74aa44e5543d",
+   "title": "VYTRON'26 Hackathon",
+   "organiser": "Droidecks",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-10",
+   "deadline": "2026-12-10",
+   "stipend_or_prize": "₹200,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+   "source": "unstop",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -557,6 +536,27 @@
    "url": "https://galaxyproject.org/events/2026-12-11-tool-wrapping-hackathon/",
    "source": "galaxy",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "7620cf36759e",
+   "title": "hackodisha-6.0",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
+   "deadline": "2026-12-11",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–5",
+   "url": "https://hackodisha-6a.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -1023,27 +1023,6 @@
    "verified": true
   },
   {
-   "id": "8b713ebaf8de",
-   "title": "INR 10.5 Lakh Odisha Energy Innovation Hackathon 2027 | Govt of Odisha × PanIIT",
-   "organiser": "PanIIT Alumni India",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-03",
-   "deadline": "2026-12-15",
-   "stipend_or_prize": "₹175,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
-   "source": "unstop",
-   "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
    "id": "1d7750bf0ee9",
    "title": "TechFiesta'27",
    "organiser": "Pune Institute Of Computer Technology (PICT) Pune",
@@ -1433,6 +1412,27 @@
    "verified": true
   },
   {
+   "id": "33d691d4437e",
+   "title": "Hackwise: The Hackathon Event | IRIS'27",
+   "organiser": "Indian Institute of Management (IIM), Indore",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Indore, Madhya Pradesh, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-19",
+   "deadline": "2026-12-19",
+   "stipend_or_prize": "₹60,000 in prizes",
+   "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+   "source": "unstop",
+   "date_added": "2026-12-09",
+   "verified": true
+  },
+  {
    "id": "6bca23a1808c",
    "title": "Insight Edge: The Economics Competition",
    "organiser": "Indian Institute of Management (IIM), Indore",
@@ -1535,6 +1535,27 @@
    "url": "https://unstop.com/internships/data-science-and-ml-internship-seemons-technologies-1820705",
    "source": "unstop",
    "date_added": "2026-11-24",
+   "verified": true
+  },
+  {
+   "id": "3ba6288b9fe2",
+   "title": "Road Safety Hackathon 2027",
+   "organiser": "Indian Institute of Technology (IIT), Madras",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-20",
+   "deadline": "2026-12-20",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+   "source": "unstop",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -1706,6 +1727,48 @@
    "verified": true
   },
   {
+   "id": "ee3d2596f821",
+   "title": "Hackathon/Codechallenges",
+   "organiser": "Axis Institute of Technology and Management",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-23",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+   "source": "unstop",
+   "date_added": "2026-12-09",
+   "verified": true
+  },
+  {
+   "id": "3e257cf87a83",
+   "title": "HackCrypt 2.0: Beyond the Red Line",
+   "organiser": "Thakur Ramnarayan College of Arts and Commerce",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-22",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+   "source": "unstop",
+   "date_added": "2026-12-09",
+   "verified": true
+  },
+  {
    "id": "ed373b295902",
    "title": "WCE Hackathon 2027",
    "organiser": "Walchand College of Engineering",
@@ -1853,24 +1916,45 @@
    "verified": true
   },
   {
-   "id": "3ad446386404",
-   "title": "BeachHack Season 8",
-   "organiser": "Christ College of Engineering, Irinjalakuda",
+   "id": "b5dfb73a25d9",
+   "title": "Bypass CTF",
+   "organiser": "Army Institute of Technology (AIT), Pune",
    "type": "hackathon",
    "fields": [
     "general"
    ],
    "mode": "offline",
-   "location": "Thrissur, Kerala, India",
+   "location": "Pune, Maharashtra, India",
    "region": "India",
    "start_date": null,
-   "end_date": "2027-02-07",
+   "end_date": "2026-12-25",
    "deadline": "2026-12-25",
-   "stipend_or_prize": "₹900,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/beachhack-season-8-christ-college-of-engineering-irinjalakuda-1759192",
+   "stipend_or_prize": "₹250,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
    "source": "unstop",
-   "date_added": "2026-12-03",
+   "date_added": "2026-12-09",
+   "verified": true
+  },
+  {
+   "id": "0f4fc24a7ab6",
+   "title": "JustCodeIt Hackathon",
+   "organiser": "JustCode",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-31",
+   "deadline": "2026-12-25",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+   "source": "unstop",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -1916,8 +2000,8 @@
    "verified": true
   },
   {
-   "id": "f62243f7b855",
-   "title": "VishwaNova 2.0",
+   "id": "9a22fceae7d3",
+   "title": "VishwaNova 2.0 - National Level Project Hackathon",
    "organiser": "MIT World Peace University, Pune, Maharashtra",
    "type": "hackathon",
    "fields": [
@@ -1927,13 +2011,13 @@
    "location": "Pune, Maharashtra, India",
    "region": "India",
    "start_date": null,
-   "end_date": "2026-12-25",
+   "end_date": "2027-01-30",
    "deadline": "2026-12-25",
    "stipend_or_prize": "₹300,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
    "source": "unstop",
-   "date_added": "2026-12-08",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -2105,27 +2189,6 @@
    "verified": true
   },
   {
-   "id": "d93889225600",
-   "title": "SKYVEX'26",
-   "organiser": "Technocrats Institute of Technology",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Bhopal, Madhya Pradesh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-10",
-   "deadline": "2026-12-29",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
-   "source": "unstop",
-   "date_added": "2026-12-03",
-   "verified": true
-  },
-  {
    "id": "89436c58f321",
    "title": "AI Is Changing Software Engineering: Are You Ready for What the Industry Expects?",
    "organiser": "TechBairn Research",
@@ -2252,27 +2315,6 @@
    "verified": true
   },
   {
-   "id": "6fac836ddc92",
-   "title": "Craft N Code (Andhra Pradesh)",
-   "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Bhubaneswar, Odisha, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-06",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
-   "source": "unstop",
-   "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
    "id": "dc295e9e823d",
    "title": "Craft N Code (Bihar)",
    "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -2289,27 +2331,6 @@
    "stipend_or_prize": "₹50,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
-   "source": "unstop",
-   "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
-   "id": "408cebe29370",
-   "title": "Craft N Code (Jharkhand)",
-   "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Bhubaneswar, Odisha, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-06",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
    "source": "unstop",
    "date_added": "2026-12-09",
    "verified": true
@@ -3468,27 +3489,6 @@
    "verified": true
   },
   {
-   "id": "e214d0075e8b",
-   "title": "BRAIN BRAWL: THE QUIZ COMPETITION",
-   "organiser": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research,…",
-   "type": "competition",
-   "fields": [
-    "neuroscience"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-11",
-   "deadline": "2027-01-20",
-   "stipend_or_prize": "₹45,000 in prizes",
-   "eligibility": "Postgraduate, Undergraduate, Management",
-   "url": "https://unstop.com/quiz/brain-brawl-the-quiz-competition-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-rese-1849605",
-   "source": "unstop",
-   "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
    "id": "0b2cfb0e4948",
    "title": "HACK2027",
    "organiser": "",
@@ -3616,27 +3616,6 @@
    "url": "https://boilermake.org/",
    "source": "mlh",
    "date_added": "2026-12-04",
-   "verified": true
-  },
-  {
-   "id": "c24fb8d85b23",
-   "title": "Hackville 2027",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Oakville, Ontario",
-   "region": "International",
-   "start_date": "2027-01-23",
-   "end_date": "2027-01-25",
-   "deadline": "2027-01-23",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://hackville.io/",
-   "source": "mlh",
-   "date_added": "2026-11-20",
    "verified": true
   },
   {
@@ -3889,7 +3868,7 @@
     "general"
    ],
    "mode": "offline",
-   "location": "Toronto, Ontario",
+   "location": "North York, Ontario",
    "region": "International",
    "start_date": "2027-01-30",
    "end_date": "2027-02-01",
@@ -4310,6 +4289,27 @@
    "url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
    "source": "zindi",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "d1c00e6cea93",
+   "title": "BeachHack Season 8",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Thrissur, Kerala",
+   "region": "India",
+   "start_date": "2027-02-06",
+   "end_date": "2027-02-07",
+   "deadline": "2027-02-06",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://www.beachhack.in/",
+   "source": "mlh",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
