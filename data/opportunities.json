@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-12T09:39:14+00:00",
-  "total": 358,
+  "last_updated": "2026-12-13T04:31:20+00:00",
+  "total": 359,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 108
+    "count": 110
    },
    "hackerearth": {
     "status": "ok",
@@ -210,24 +210,24 @@
    "verified": true
   },
   {
-   "id": "74aa44e5543d",
-   "title": "VYTRON'26 Hackathon",
-   "organiser": "Droidecks",
+   "id": "ca62c6c42a25",
+   "title": "HackNorth: Polar Edition",
+   "organiser": "",
    "type": "hackathon",
    "fields": [
-    "general"
+    "ml-ai"
    ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-13",
+   "mode": "offline",
+   "location": "VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-18",
    "deadline": "2026-12-13",
-   "stipend_or_prize": "₹200,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management",
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "source": "unstop",
-   "date_added": "2026-12-09",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–5",
+   "url": "https://hacknorth.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-08",
    "verified": true
   },
   {
@@ -399,27 +399,6 @@
    "verified": true
   },
   {
-   "id": "ca62c6c42a25",
-   "title": "HackNorth: Polar Edition",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": "2026-12-17",
-   "end_date": "2026-12-18",
-   "deadline": "2026-12-14",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 1–5",
-   "url": "https://hacknorth.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-12-08",
-   "verified": true
-  },
-  {
    "id": "d67e5872fbae",
    "title": "HOTOSM African Highway Segmentation Challenge",
    "organiser": "Zindi",
@@ -522,6 +501,27 @@
    "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
    "source": "zindi",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "74aa44e5543d",
+   "title": "VYTRON'26 Hackathon",
+   "organiser": "Droidecks",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-14",
+   "deadline": "2026-12-14",
+   "stipend_or_prize": "₹200,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management",
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+   "source": "unstop",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -648,6 +648,27 @@
    "url": "https://unstop.com/internships/ai-automation-internship-harpy-media-1839974",
    "source": "unstop",
    "date_added": "2026-12-03",
+   "verified": true
+  },
+  {
+   "id": "3d08d53bbac6",
+   "title": "Cyber Security with AI: Live Industry Insights from a Working Professional",
+   "organiser": "Quality Thought Info Systems",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Hyderabad, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-16",
+   "deadline": "2026-12-16",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Fresher",
+   "url": "https://unstop.com/workshops-webinars/cyber-security-with-ai-live-industry-insights-from-a-working-professional-quality-thought-info-system-1858626",
+   "source": "unstop",
+   "date_added": "2026-12-13",
    "verified": true
   },
   {
@@ -955,6 +976,27 @@
    "verified": true
   },
   {
+   "id": "54469b944bcd",
+   "title": "ABHINAVA - 2K26",
+   "organiser": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Bhimavaram, Andhra Pradesh, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-31",
+   "deadline": "2026-12-19",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Undergraduate",
+   "url": "https://unstop.com/hackathons/abhinava-2k26-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1832324",
+   "source": "unstop",
+   "date_added": "2026-12-13",
+   "verified": true
+  },
+  {
    "id": "9c453eddc46f",
    "title": "AI Research Engineer Internship",
    "organiser": "NxtGenSec Private Limited",
@@ -1009,34 +1051,13 @@
    "location": "Indore, Madhya Pradesh, India",
    "region": "India",
    "start_date": null,
-   "end_date": "2026-12-19",
+   "end_date": "2027-01-24",
    "deadline": "2026-12-19",
    "stipend_or_prize": "₹60,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
    "source": "unstop",
    "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
-   "id": "6bca23a1808c",
-   "title": "Insight Edge: The Economics Competition",
-   "organiser": "Indian Institute of Management (IIM), Indore",
-   "type": "competition",
-   "fields": [
-    "drug-discovery"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-24",
-   "deadline": "2026-12-19",
-   "stipend_or_prize": "₹75,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/competitions/insight-edge-the-economics-competition-iris-2027-iim-indores-flagship-fest-iim-indore-1825373",
-   "source": "unstop",
-   "date_added": "2026-11-24",
    "verified": true
   },
   {
@@ -1058,6 +1079,27 @@
    "url": "https://unstop.com/competitions/vishleshan-the-data-analytics-competition-iris-2027-iim-indores-flagship-fest-iim-indore-1844811",
    "source": "unstop",
    "date_added": "2026-12-08",
+   "verified": true
+  },
+  {
+   "id": "3ebf97b0bca5",
+   "title": "Collzap College Fest'26 (Hackathon)",
+   "organiser": "Collzap",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-20",
+   "deadline": "2026-12-20",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-college-fest26-collzap-1821495",
+   "source": "unstop",
+   "date_added": "2026-12-13",
    "verified": true
   },
   {
@@ -1269,27 +1311,6 @@
    "url": "https://unstop.com/internships/power-sector-renewable-energy-research-internship-szvex-grid-1848535",
    "source": "unstop",
    "date_added": "2026-12-08",
-   "verified": true
-  },
-  {
-   "id": "b60f5b72914e",
-   "title": "Realms 2.0 – National XR Hackathon",
-   "organiser": "KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Mumbai, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-18",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "₹150,000 in prizes",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
-   "source": "unstop",
-   "date_added": "2026-12-06",
    "verified": true
   },
   {
@@ -1693,24 +1714,24 @@
    "verified": true
   },
   {
-   "id": "1e866754911b",
-   "title": "CodeOfDuty Hackathon",
-   "organiser": "WeCodeCoders",
+   "id": "a0bb937030cb",
+   "title": "Baloon National Hackathon 2.0",
+   "organiser": "Baloon",
    "type": "hackathon",
    "fields": [
-    "ml-ai"
+    "general"
    ],
    "mode": "online",
    "location": "Online",
    "region": "Online",
    "start_date": null,
-   "end_date": "2027-01-06",
+   "end_date": "2026-12-28",
    "deadline": "2026-12-26",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+   "stipend_or_prize": "₹15,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
    "source": "unstop",
-   "date_added": "2026-12-06",
+   "date_added": "2026-12-13",
    "verified": true
   },
   {
@@ -1753,27 +1774,6 @@
    "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
    "source": "unstop",
    "date_added": "2026-12-12",
-   "verified": true
-  },
-  {
-   "id": "7c2c7c1e0bfe",
-   "title": "Codesummit 3.0 – National Level Coding Competition",
-   "organiser": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Navi Mumbai, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-02",
-   "deadline": "2026-12-27",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
-   "source": "unstop",
-   "date_added": "2026-12-06",
    "verified": true
   },
   {
@@ -2008,6 +2008,27 @@
    "verified": true
   },
   {
+   "id": "85b449ed3269",
+   "title": "EnCode 2027: Code To Innovate",
+   "organiser": "Indian Institute of Technology (IIT), Guwahati",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Guwahati, Assam, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-23",
+   "deadline": "2026-12-31",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368",
+   "source": "unstop",
+   "date_added": "2026-12-13",
+   "verified": true
+  },
+  {
    "id": "904412713e69",
    "title": "GOA BUILDATHON 27",
    "organiser": "",
@@ -2156,29 +2177,8 @@
    "verified": true
   },
   {
-   "id": "5ddd1e3d3997",
-   "title": "HackNITR 8.0",
-   "organiser": "National Institute of Technology (NIT), Rourkela",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Rourkela, Odisha, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-01",
-   "deadline": "2027-01-01",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
-   "source": "unstop",
-   "date_added": "2026-12-12",
-   "verified": true
-  },
-  {
-   "id": "baabb5f69fb9",
-   "title": "CodeSpark India 2027 – National-Level Hackathon",
+   "id": "9063d4902fab",
+   "title": "CodeSpark India 2027 – National-Level Hackathon + 3 LAPTOPS & 3 Lakhs Cash Awards",
    "organiser": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
    "type": "hackathon",
    "fields": [
@@ -2194,7 +2194,7 @@
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
    "source": "unstop",
-   "date_added": "2026-12-11",
+   "date_added": "2026-12-13",
    "verified": true
   },
   {
@@ -2216,6 +2216,27 @@
    "url": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
    "source": "unstop",
    "date_added": "2026-12-11",
+   "verified": true
+  },
+  {
+   "id": "803ddfb58d00",
+   "title": "ASIA Hackathon 2027",
+   "organiser": "DevHarbour",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-03",
+   "deadline": "2027-01-03",
+   "stipend_or_prize": "₹13,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+   "source": "unstop",
+   "date_added": "2026-12-13",
    "verified": true
   },
   {
@@ -2681,6 +2702,27 @@
    "stipend_or_prize": "Certificates",
    "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+   "source": "unstop",
+   "date_added": "2026-12-12",
+   "verified": true
+  },
+  {
+   "id": "5ddd1e3d3997",
+   "title": "HackNITR 8.0",
+   "organiser": "National Institute of Technology (NIT), Rourkela",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Rourkela, Odisha, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-14",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
    "source": "unstop",
    "date_added": "2026-12-12",
    "verified": true
@@ -3224,6 +3266,27 @@
    "verified": true
   },
   {
+   "id": "e214d0075e8b",
+   "title": "BRAIN BRAWL: THE QUIZ COMPETITION",
+   "organiser": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research,…",
+   "type": "competition",
+   "fields": [
+    "neuroscience"
+   ],
+   "mode": "offline",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-11",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "₹45,000 in prizes",
+   "eligibility": "Postgraduate, Undergraduate, Management",
+   "url": "https://unstop.com/quiz/brain-brawl-the-quiz-competition-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-rese-1849605",
+   "source": "unstop",
+   "date_added": "2026-12-13",
+   "verified": true
+  },
+  {
    "id": "0b2cfb0e4948",
    "title": "HACK2027",
    "organiser": "",
@@ -3438,6 +3501,30 @@
    "source": "tess",
    "date_added": "2026-12-01",
    "verified": false
+  },
+  {
+   "id": "8593a228f652",
+   "title": "Foundations of Bioinformatics: Linux Command Line, R Programming, and AI Integration",
+   "organiser": "Sequentia Biotech SL",
+   "type": "workshop",
+   "fields": [
+    "bioinformatics",
+    "biotech",
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Barcelona, Spain",
+   "region": "Online",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-29",
+   "deadline": "2027-01-25",
+   "stipend_or_prize": "",
+   "eligibility": "Phd students, Research scientists, Biologists, Molecular biologists",
+   "url": "https://www.sequentiabiotech.com/new-and-event/foundations-of-bioinformatics-linux-command-line-r-programming-and-ai-integration/",
+   "source": "tess",
+   "date_added": "2026-12-13",
+   "verified": false,
+   "notes": "Cost: Charge"
   },
   {
    "id": "e3da70c4a4d8",
@@ -3826,27 +3913,6 @@
    "verified": true
   },
   {
-   "id": "5ea8a75079de",
-   "title": "Beyond Limits 2027",
-   "organiser": "Beunwrapd",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-04-24",
-   "deadline": "2027-02-01",
-   "stipend_or_prize": "₹450,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080",
-   "source": "unstop",
-   "date_added": "2026-12-06",
-   "verified": true
-  },
-  {
    "id": "1da7c0b3b0e2",
    "title": "Introduction to Statistics with R",
    "organiser": "SIB Swiss Institute of Bioinformatics",
@@ -3913,27 +3979,6 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
-  },
-  {
-   "id": "199016af60bb",
-   "title": "Winter of Code Social 2026",
-   "organiser": "Code Social",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-01",
-   "deadline": "2027-02-01",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1841253",
-   "source": "unstop",
-   "date_added": "2026-12-03",
-   "verified": true
   },
   {
    "id": "f5a85d8acd7d",
@@ -4483,27 +4528,6 @@
    "source": "unstop",
    "date_added": "2026-12-11",
    "verified": true
-  },
-  {
-   "id": "8f1c8eb000d0",
-   "title": "Introduction to High-performance Computing (sciCORE Cluster)",
-   "organiser": "SIB Swiss Institute of Bioinformatics",
-   "type": "webinar",
-   "fields": [
-    "biotech"
-   ],
-   "mode": "online",
-   "location": "Streamed, Switzerland",
-   "region": "Online",
-   "start_date": "2027-02-22",
-   "end_date": "2027-02-22",
-   "deadline": "2027-02-22",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://www.sib.swiss/training/course/20270222_INHPC",
-   "source": "tess",
-   "date_added": "2026-12-12",
-   "verified": false
   },
   {
    "id": "d306a1186cbf",
