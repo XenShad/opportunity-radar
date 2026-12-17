@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-16T21:07:25+00:00",
+  "last_updated": "2026-12-17T05:56:22+00:00",
   "total": 371,
   "sources": {
    "mlh": {
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 118
+    "count": 117
    },
    "hackerearth": {
     "status": "ok",
@@ -35,7 +35,7 @@
    },
    "tess": {
     "status": "ok",
-    "count": 151
+    "count": 152
    },
    "galaxy": {
     "status": "ok",
@@ -54,10 +54,8 @@
     "count": 59
    },
    "ofy": {
-    "status": "blocked",
-    "count": 0,
-    "kept_from_last_run": 0,
-    "message": "HTTP 403 from opportunitiesforyouth.org"
+    "status": "ok",
+    "count": 1
    },
    "opportunitydesk": {
     "status": "ok",
@@ -170,27 +168,6 @@
  },
  "items": [
   {
-   "id": "2377fd95906c",
-   "title": "Code Craft",
-   "organiser": "Anurag University",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-17",
-   "deadline": "2026-12-17",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/code-craft-anurag-university-1866404",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
    "id": "a477550c08dd",
    "title": "Game Jam",
    "organiser": "Indian Institute of Technology (IIT), Hyderabad",
@@ -295,27 +272,6 @@
    "url": "https://unstop.com/workshops-webinars/how-modern-cancer-drugs-are-actually-made-inside-oncology-rd-clinical-trials-macks-lifesciences-1847986",
    "source": "unstop",
    "date_added": "2026-12-08",
-   "verified": true
-  },
-  {
-   "id": "5de038d502aa",
-   "title": "SuperKreatives Buildathon",
-   "organiser": "superkreatives",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-18",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
-   "source": "unstop",
-   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -619,6 +575,27 @@
    "verified": true
   },
   {
+   "id": "5de038d502aa",
+   "title": "SuperKreatives Buildathon",
+   "organiser": "superkreatives",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-20",
+   "deadline": "2026-12-20",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
+   "source": "unstop",
+   "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
    "id": "df8c657c2b53",
    "title": "TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon",
    "organiser": "St Peters Engineering College",
@@ -868,27 +845,6 @@
    "url": "https://unstop.com/workshops-webinars/it-skills-for-2027-automate-your-daily-work-with-ai-agents-live-session-raisetech-1867182",
    "source": "unstop",
    "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
-   "id": "cec4389d5882",
-   "title": "National Level Project Hackathon",
-   "organiser": "MIT World Peace University, Pune, Maharashtra",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Pune, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-11",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "₹300,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
-   "source": "unstop",
-   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -1671,27 +1627,6 @@
    "verified": true
   },
   {
-   "id": "85b449ed3269",
-   "title": "EnCode 2027: Code To Innovate",
-   "organiser": "Indian Institute of Technology (IIT), Guwahati",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Guwahati, Assam, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-23",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368",
-   "source": "unstop",
-   "date_added": "2026-12-13",
-   "verified": true
-  },
-  {
    "id": "904412713e69",
    "title": "GOA BUILDATHON 27",
    "organiser": "",
@@ -1774,6 +1709,27 @@
    "url": "https://unstop.com/competitions/ideathon-2026-competition-national-institute-of-securities-markets-nism-1828032",
    "source": "unstop",
    "date_added": "2026-12-09",
+   "verified": true
+  },
+  {
+   "id": "e17f5c3f695c",
+   "title": "Innovators Hub Hackathon 2K27",
+   "organiser": "Code Crate",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Bhopal, Madhya Pradesh, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-10",
+   "deadline": "2026-12-31",
+   "stipend_or_prize": "₹20,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
+   "source": "unstop",
+   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -2352,27 +2308,6 @@
    "verified": true
   },
   {
-   "id": "f9bc78593511",
-   "title": "Singularity",
-   "organiser": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Pitampura, Delhi, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-13",
-   "deadline": "2027-01-09",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
-   "source": "unstop",
-   "date_added": "2026-12-12",
-   "verified": true
-  },
-  {
    "id": "d1cf297b24ee",
    "title": "Data Blitz 2026",
    "organiser": "Indian Institute of Information Technology (IIIT), Allahabad",
@@ -2754,6 +2689,27 @@
    "verified": true
   },
   {
+   "id": "4237776ab857",
+   "title": "Cruzhacks",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Santa Cruz, California",
+   "region": "International",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-18",
+   "deadline": "2027-01-16",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://cruzhacks.com",
+   "source": "mlh",
+   "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
    "id": "058bc3595458",
    "title": "DataHacks",
    "organiser": "MLH member event",
@@ -3029,32 +2985,6 @@
    "verified": false
   },
   {
-   "id": "56aec2ab757b",
-   "title": "AlphaFold in practice: research use cases",
-   "organiser": "European Bioinformatics Institute (EBI)",
-   "type": "workshop",
-   "fields": [
-    "genomics",
-    "transcriptomics",
-    "protein",
-    "drug-discovery",
-    "biotech",
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-10-07",
-   "end_date": "2027-01-19",
-   "deadline": null,
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://www.ebi.ac.uk/training/events/alphafold-practice-research-use-cases",
-   "source": "embl_ebi",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "b7cc809ac632",
    "title": "Hinxton Predoc Primers 2027",
    "organiser": "European Bioinformatics Institute (EBI)",
@@ -3205,6 +3135,28 @@
    "source": "unstop",
    "date_added": "2026-12-16",
    "verified": true
+  },
+  {
+   "id": "1744912b2fba",
+   "title": "Exploring Claude for everyday productivity",
+   "organiser": "VIB",
+   "type": "webinar",
+   "fields": [
+    "biotech",
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2027-01-20",
+   "end_date": "2027-01-20",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://training.vib.be/all-trainings/exploring-claude-everyday-productivity",
+   "source": "tess",
+   "date_added": "2026-12-17",
+   "verified": false
   },
   {
    "id": "d60a541880b1",
@@ -3811,27 +3763,6 @@
    "verified": true
   },
   {
-   "id": "407cc85f1f88",
-   "title": "LeedsHack 2027",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Leeds, West Yorkshire",
-   "region": "International",
-   "start_date": "2027-01-30",
-   "end_date": "2027-02-01",
-   "deadline": "2027-01-30",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://leedshack.com/",
-   "source": "mlh",
-   "date_added": "2026-12-02",
-   "verified": true
-  },
-  {
    "id": "a8c878acf871",
    "title": "Makeathon 9.0",
    "organiser": "MLH member event",
@@ -3983,6 +3914,28 @@
    "date_added": "2026-12-14",
    "verified": false,
    "notes": "Cost: Free"
+  },
+  {
+   "id": "d77a39465fe7",
+   "title": "Global Climate and Environmental Research Fellowship 2027–2028: Earn Up to $6,000 Monthly to Conduct International Climate Research in India",
+   "organiser": "",
+   "type": "fellowship",
+   "fields": [
+    "healthcare-ai"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "India",
+   "start_date": null,
+   "end_date": null,
+   "deadline": "2027-02-01",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/global-climate-and-environmental-research-fellowship-2027-2028-earn-up-to-6000-monthly-to-conduct-international-climate-research-in-india/",
+   "source": "ofy",
+   "date_added": "2026-12-17",
+   "verified": false,
+   "notes": "Posted 2026-12-16 on Opportunities For Youth"
   },
   {
    "id": "1da7c0b3b0e2",
@@ -4508,6 +4461,27 @@
    "date_added": "2026-12-16",
    "verified": false,
    "notes": "Cost: Charge"
+  },
+  {
+   "id": "b5f5348e2ffa",
+   "title": "Build Your Bharat Hackathon",
+   "organiser": "Next Bharat Ventures",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-03-24",
+   "deadline": "2027-02-17",
+   "stipend_or_prize": "₹500,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486",
+   "source": "unstop",
+   "date_added": "2026-12-17",
+   "verified": true
   },
   {
    "id": "70e77f1ac963",
@@ -5299,6 +5273,32 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "56aec2ab757b",
+   "title": "AlphaFold in practice: research use cases",
+   "organiser": "European Bioinformatics Institute (EBI)",
+   "type": "workshop",
+   "fields": [
+    "genomics",
+    "transcriptomics",
+    "protein",
+    "drug-discovery",
+    "biotech",
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-10-07",
+   "end_date": "2027-03-18",
+   "deadline": null,
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.ebi.ac.uk/training/events/alphafold-practice-research-use-cases",
+   "source": "embl_ebi",
+   "date_added": "2026-11-20",
+   "verified": true
   },
   {
    "id": "58bd5181e31e",
@@ -6617,12 +6617,13 @@
    "notes": "Speakers: Pasha Baranov, Sebastian Leidel, Jan Medenbach, Ayala Shiber, Elisabeth Zielonka"
   },
   {
-   "id": "6d91efe86c08",
-   "title": "(2027) Analyse par séquençage de l'ARN (Enseigné en français) Montréal, QC",
+   "id": "5e3f426c1eac",
+   "title": "(2027) Analyse de RNA-seq (Enseigné en français) Montréal, QC",
    "organiser": "CBW",
    "type": "workshop",
    "fields": [
-    "bioinformatics"
+    "bioinformatics",
+    "transcriptomics"
    ],
    "mode": "offline",
    "location": "Montreal, QC, Canada",
@@ -6634,7 +6635,7 @@
    "eligibility": "Cette formation s’adresse aux étudiants de premier cycle avancés, aux étudiants des cycles supérieurs, aux chercheurs postdoctoraux et aux chercheurs principaux (pis) qui travaillent avec des…",
    "url": "https://hub.bioinformatics.ca/en/workshops/cbw/rna-seq-analysis-2027",
    "source": "tess",
-   "date_added": "2026-11-20",
+   "date_added": "2026-12-17",
    "verified": false
   },
   {
