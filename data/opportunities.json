@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-18T12:50:53+00:00",
-  "total": 378,
+  "last_updated": "2026-12-18T22:03:27+00:00",
+  "total": 384,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -13,11 +13,11 @@
    },
    "hackerearth": {
     "status": "ok",
-    "count": 1
+    "count": 5
    },
    "devfolio": {
     "status": "ok",
-    "count": 26
+    "count": 28
    },
    "kaggle": {
     "status": "skipped",
@@ -58,8 +58,10 @@
     "count": 2
    },
    "opportunitydesk": {
-    "status": "ok",
-    "count": 1
+    "status": "failed",
+    "count": 0,
+    "kept_from_last_run": 1,
+    "message": "HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=25)"
    },
    "zindi": {
     "status": "ok",
@@ -167,6 +169,27 @@
   ]
  },
  "items": [
+  {
+   "id": "92b51538ccb4",
+   "title": "Chain Forge",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-19",
+   "deadline": "2026-12-19",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–4",
+   "url": "https://chain-forge.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
   {
    "id": "5008ab0b91c0",
    "title": "ETHChiangmai & Longevity Hackathon 2026",
@@ -990,6 +1013,27 @@
    "verified": true
   },
   {
+   "id": "5edce6dc9993",
+   "title": "JoyStix Winter Game Jam",
+   "organiser": "Delhi Technological University (DTU), New Delhi",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-03",
+   "deadline": "2026-12-26",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+   "source": "unstop",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
    "id": "ed10f7d4b38e",
    "title": "Machine Learning Internship",
    "organiser": "Vortizo AI",
@@ -1242,6 +1286,27 @@
    "verified": true
   },
   {
+   "id": "b78dfd72e376",
+   "title": "Patram Innovision Hackathon by BharatGen",
+   "organiser": "HackerEarth",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-28",
+   "deadline": "2026-12-28",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
+   "source": "hackerearth",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
    "id": "88efcdae61e0",
    "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge",
    "organiser": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
@@ -1260,27 +1325,6 @@
    "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "c39ba97fb775",
-   "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
-   "organiser": "Produck",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-06",
-   "deadline": "2026-12-29",
-   "stipend_or_prize": "₹68,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -1495,6 +1539,48 @@
    "verified": true
   },
   {
+   "id": "bed2190d24cb",
+   "title": "Developer Specialist (Front-End)",
+   "organiser": "HackerEarth",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-31",
+   "deadline": "2026-12-31",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+   "source": "hackerearth",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "3f7c7082ff66",
+   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+   "organiser": "HackerEarth",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-31",
+   "deadline": "2026-12-31",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+   "source": "hackerearth",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
    "id": "904412713e69",
    "title": "GOA BUILDATHON 27",
    "organiser": "",
@@ -1683,6 +1769,27 @@
    "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "bb97e1aad828",
+   "title": "Inner Circle Hack '26",
+   "organiser": "Jaypee Institute of Information Technology (JIIT), Noida",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-01",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -1917,6 +2024,27 @@
    "verified": true
   },
   {
+   "id": "eb11bdfce0d3",
+   "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+   "organiser": "WEFARO",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-10",
+   "deadline": "2027-01-04",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+   "source": "unstop",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
    "id": "97a9d86e3afa",
    "title": "HACK KRMU 6.0",
    "organiser": "K.R. Mangalam University",
@@ -1951,7 +2079,7 @@
    "start_date": null,
    "end_date": "2027-01-31",
    "deadline": "2027-01-06",
-   "stipend_or_prize": "",
+   "stipend_or_prize": "₹80,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
    "source": "unstop",
@@ -2065,27 +2193,6 @@
    "url": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
    "source": "unstop",
    "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "77626fe54299",
-   "title": "Code Guerra 2026",
-   "organiser": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-08",
-   "deadline": "2027-01-08",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -2449,27 +2556,6 @@
    "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "36c066e8d224",
-   "title": "SPICE 01",
-   "organiser": "Pepper Build",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-10",
-   "deadline": "2027-01-10",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
-   "source": "unstop",
-   "date_added": "2026-12-12",
    "verified": true
   },
   {
@@ -3842,27 +3928,6 @@
    "verified": true
   },
   {
-   "id": "2b03174795db",
-   "title": "HackBU",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Vestal, NY",
-   "region": "International",
-   "start_date": "2027-01-30",
-   "end_date": "2027-02-01",
-   "deadline": "2027-01-30",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://hackbu.org/",
-   "source": "mlh",
-   "date_added": "2026-11-24",
-   "verified": true
-  },
-  {
    "id": "99da2ae892ee",
    "title": "HackHive",
    "organiser": "MLH member event",
@@ -3903,6 +3968,27 @@
    "url": "https://makeathon9.mlsctiet.com/",
    "source": "mlh",
    "date_added": "2026-12-03",
+   "verified": true
+  },
+  {
+   "id": "eba174f7d293",
+   "title": "PolyHacks 2027",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Montreal, Quebec",
+   "region": "International",
+   "start_date": "2027-01-30",
+   "end_date": "2027-02-01",
+   "deadline": "2027-01-30",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://polyhacks.io",
+   "source": "mlh",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -3966,6 +4052,27 @@
    "url": "https://th27.tamuhack.org/",
    "source": "mlh",
    "date_added": "2026-12-10",
+   "verified": true
+  },
+  {
+   "id": "6e8a984003d4",
+   "title": "DotSlash 10.0 – Beyond the Binary",
+   "organiser": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Surat, Gujarat, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-21",
+   "deadline": "2027-01-31",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -4387,24 +4494,46 @@
    "verified": true
   },
   {
-   "id": "88ca7298d481",
-   "title": "Green Rising Methane Innovation Challenge",
-   "organiser": "Zindi",
-   "type": "competition",
+   "id": "13c6f8e1536f",
+   "title": "FORGE 2027",
+   "organiser": "HackerEarth",
+   "type": "hackathon",
    "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-14",
+   "end_date": "2027-02-14",
+   "deadline": "2027-02-14",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
+   "source": "hackerearth",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "2c75d38b55cc",
+   "title": "MedTech Innovators Challenge",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
     "ml-ai"
    ],
    "mode": "online",
    "location": "Online",
    "region": "Online",
-   "start_date": "2026-12-18",
-   "end_date": "2027-02-14",
+   "start_date": "2027-02-15",
+   "end_date": "2027-02-17",
    "deadline": "2027-02-14",
-   "stipend_or_prize": "$10 000 USD",
-   "eligibility": "",
-   "url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
-   "source": "zindi",
-   "date_added": "2026-12-10",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–4",
+   "url": "https://medtech-innovators-challenge.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -5692,6 +5821,27 @@
    "verified": false
   },
   {
+   "id": "bdaebbf500a5",
+   "title": "Green Rising Methane Innovation Challenge",
+   "organiser": "Zindi",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2027-01-15",
+   "end_date": "2027-04-18",
+   "deadline": "2027-04-18",
+   "stipend_or_prize": "$10 000 USD",
+   "eligibility": "",
+   "url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
+   "source": "zindi",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
    "id": "1ca120a09c0d",
    "title": "Single Cell RNAseq Data Analysis",
    "organiser": "",
@@ -5809,27 +5959,6 @@
    "date_added": "2026-11-20",
    "verified": true,
    "notes": "Speakers: Vladimir Benes, Raffaele Calogero, Daria Fijalkowska, Jeroen Krijgsveld, Lennard Martens"
-  },
-  {
-   "id": "12044f522a86",
-   "title": "𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]",
-   "organiser": "Swastik Community",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "New Delhi, Delhi, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-05-15",
-   "deadline": "2027-04-25",
-   "stipend_or_prize": "₹200,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/-swastik-community-1863433",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
   },
   {
    "id": "1914b294dd69",
