@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-18T05:28:14+00:00",
-  "total": 375,
+  "last_updated": "2026-12-18T12:50:53+00:00",
+  "total": 378,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 118
+    "count": 120
    },
    "hackerearth": {
     "status": "ok",
@@ -43,7 +43,7 @@
    },
    "nfcore": {
     "status": "ok",
-    "count": 7
+    "count": 9
    },
    "ncbi": {
     "status": "ok",
@@ -54,10 +54,8 @@
     "count": 58
    },
    "ofy": {
-    "status": "blocked",
-    "count": 0,
-    "kept_from_last_run": 3,
-    "message": "HTTP 403 from opportunitiesforyouth.org"
+    "status": "ok",
+    "count": 2
    },
    "opportunitydesk": {
     "status": "ok",
@@ -424,6 +422,27 @@
    "verified": true
   },
   {
+   "id": "5de038d502aa",
+   "title": "SuperKreatives Buildathon",
+   "organiser": "superkreatives",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-20",
+   "deadline": "2026-12-20",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
+   "source": "unstop",
+   "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
    "id": "df8c657c2b53",
    "title": "TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon",
    "organiser": "St Peters Engineering College",
@@ -697,6 +716,27 @@
    "verified": true
   },
   {
+   "id": "1f492f44e89a",
+   "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
+   "organiser": "Sipna College of Engineering and Technology (SCET), Amravati",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Amravati, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-24",
+   "deadline": "2026-12-21",
+   "stipend_or_prize": "₹50,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
+   "source": "unstop",
+   "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
    "id": "17c1b7244c99",
    "title": "Vision Based Rover Autonomy Workshop",
    "organiser": "Indian Institute of Space Science and Technology (IIST), Kerala",
@@ -736,6 +776,27 @@
    "url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683",
    "source": "unstop",
    "date_added": "2026-12-16",
+   "verified": true
+  },
+  {
+   "id": "927c9b8d0f61",
+   "title": "MCA - Coding Assessment",
+   "organiser": "Aditya University",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-22",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
+   "source": "unstop",
+   "date_added": "2026-12-18",
    "verified": true
   },
   {
@@ -842,27 +903,6 @@
    "url": "https://unstop.com/workshops-webinars/advanced-computing-for-the-future-supercomputing-artificial-intelligence-and-data-science-httpsmitmys-1791395",
    "source": "unstop",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "bcf74b14f2e9",
-   "title": "AI Agent Innovation Challenge 2026",
-   "organiser": "Hp Tech Board",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-25",
-   "deadline": "2026-12-25",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
-   "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -1178,27 +1218,6 @@
    "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
    "source": "unstop",
    "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
-   "id": "524861f69788",
-   "title": "Hacknova - National Level Innovation and Technology Hackathon",
-   "organiser": "Bharat Academix",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-12",
-   "deadline": "2026-12-28",
-   "stipend_or_prize": "₹83,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -1646,6 +1665,27 @@
    "verified": true
   },
   {
+   "id": "95a8f638d50b",
+   "title": "Data Science and Machine Learning Internship",
+   "organiser": "Bharat Academix",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Bangalore, Chennai, Delhi, Hyderabad, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-09",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "₹35,000/month stipend",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
+   "source": "unstop",
+   "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
    "id": "c0c4c6e78d06",
    "title": "ORIGINATE 2.0",
    "organiser": "St. Peter's Engineering College (SPEC), Hyderabad, Telangana",
@@ -1664,27 +1704,6 @@
    "url": "https://unstop.com/hackathons/originate-20-st-peters-engineering-college-spec-hyderabad-telangana-1835583",
    "source": "unstop",
    "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
-   "id": "0d77c506ebf9",
-   "title": "CodeSpark India 2027 – 3 Lakh Cash Awards + 3 Laptops",
-   "organiser": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Vijayawada, Andhra Pradesh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-02",
-   "deadline": "2027-01-02",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
-   "source": "unstop",
-   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -1898,6 +1917,27 @@
    "verified": true
   },
   {
+   "id": "97a9d86e3afa",
+   "title": "HACK KRMU 6.0",
+   "organiser": "K.R. Mangalam University",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Gurgaon, Haryana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-27",
+   "deadline": "2027-01-05",
+   "stipend_or_prize": "₹250,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
+   "source": "unstop",
+   "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
    "id": "9a9f6f859759",
    "title": "BUILD&BREAK || E-Summit '27",
    "organiser": "Indian Institute of Technology Roorkee",
@@ -1958,27 +1998,6 @@
    "url": "https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824",
    "source": "unstop",
    "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
-   "id": "b3e4b91045a2",
-   "title": "HackForTomorrow Hackathon",
-   "organiser": "JustCode",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-12",
-   "deadline": "2027-01-07",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
-   "source": "unstop",
-   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -2326,27 +2345,6 @@
    "verified": true
   },
   {
-   "id": "97a9d86e3afa",
-   "title": "HACK KRMU 6.0",
-   "organiser": "K.R. Mangalam University",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Gurgaon, Haryana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-27",
-   "deadline": "2027-01-10",
-   "stipend_or_prize": "₹250,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
-   "source": "unstop",
-   "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
    "id": "609234021b3a",
    "title": "Hackpulse : The heist",
    "organiser": "",
@@ -2433,6 +2431,27 @@
    "verified": true
   },
   {
+   "id": "6fe856d339de",
+   "title": "SharkHack 2027",
+   "organiser": "Impulse",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Delhi, Delhi, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-23",
+   "deadline": "2027-01-10",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
+   "source": "unstop",
+   "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
    "id": "36c066e8d224",
    "title": "SPICE 01",
    "organiser": "Pepper Build",
@@ -2472,6 +2491,48 @@
    "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
    "source": "unstop",
    "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
+   "id": "15c667148ad7",
+   "title": "Bytesize: nf-diff 1.0.0",
+   "organiser": "nf-core community",
+   "type": "webinar",
+   "fields": [
+    "bioinformatics"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2027-01-12",
+   "end_date": null,
+   "deadline": "2027-01-12",
+   "stipend_or_prize": "",
+   "eligibility": "Open to everyone",
+   "url": "https://nf-co.re/events/2027/bytesize_nf-diff/",
+   "source": "nfcore",
+   "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "20a9b59cfcb4",
+   "title": "CodeDreamer Hackathon",
+   "organiser": "JustCode",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-20",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+   "source": "unstop",
+   "date_added": "2026-12-18",
    "verified": true
   },
   {
@@ -2933,6 +2994,27 @@
    "stipend_or_prize": "",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
+   "source": "unstop",
+   "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
+   "id": "b3e4b91045a2",
+   "title": "HackForTomorrow Hackathon",
+   "organiser": "JustCode",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-23",
+   "deadline": "2027-01-17",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
    "source": "unstop",
    "date_added": "2026-12-17",
    "verified": true
@@ -3409,27 +3491,6 @@
    "url": "https://boilermake.org/",
    "source": "mlh",
    "date_added": "2026-12-04",
-   "verified": true
-  },
-  {
-   "id": "b662d3e2ee31",
-   "title": "Hack Devengers 3.0",
-   "organiser": "Devengers",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-24",
-   "deadline": "2027-01-23",
-   "stipend_or_prize": "₹70,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -3974,28 +4035,6 @@
    "date_added": "2026-12-14",
    "verified": false,
    "notes": "Cost: Free"
-  },
-  {
-   "id": "d77a39465fe7",
-   "title": "Global Climate and Environmental Research Fellowship 2027–2028: Earn Up to $6,000 Monthly to Conduct International Climate Research in India",
-   "organiser": "",
-   "type": "fellowship",
-   "fields": [
-    "healthcare-ai"
-   ],
-   "mode": "offline",
-   "location": "",
-   "region": "India",
-   "start_date": null,
-   "end_date": null,
-   "deadline": "2027-02-01",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://opportunitiesforyouth.org/2026/12/16/global-climate-and-environmental-research-fellowship-2027-2028-earn-up-to-6000-monthly-to-conduct-international-climate-research-in-india/",
-   "source": "ofy",
-   "date_added": "2026-12-17",
-   "verified": false,
-   "notes": "Posted 2026-12-16 on Opportunities For Youth"
   },
   {
    "id": "1da7c0b3b0e2",
@@ -5134,6 +5173,27 @@
    "url": "https://nf-co.re/events/2027/hackathon-march-2027/okinawa/",
    "source": "nfcore",
    "date_added": "2026-11-25",
+   "verified": true
+  },
+  {
+   "id": "1eb31d3e1bbb",
+   "title": "Hackathon - March 2027 (Seoul)",
+   "organiser": "nf-core community",
+   "type": "hackathon",
+   "fields": [
+    "bioinformatics"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-03-15",
+   "end_date": null,
+   "deadline": "2027-03-15",
+   "stipend_or_prize": "",
+   "eligibility": "Open to everyone",
+   "url": "https://nf-co.re/events/2027/hackathon-march-2027/seoul/",
+   "source": "nfcore",
+   "date_added": "2026-12-18",
    "verified": true
   },
   {
