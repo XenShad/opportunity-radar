@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-19T17:10:00+00:00",
-  "total": 387,
+  "last_updated": "2026-12-19T21:22:57+00:00",
+  "total": 388,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 124
+    "count": 125
    },
    "hackerearth": {
     "status": "ok",
@@ -168,48 +168,6 @@
  },
  "items": [
   {
-   "id": "15fae342c9a4",
-   "title": "IITM FedEx SMART Center Hackathon",
-   "organiser": "Indian Institute of Technology (IIT), Madras",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-06",
-   "deadline": "2026-12-19",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
-   "source": "unstop",
-   "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "527254574ccc",
-   "title": "Vishleshan: The Data Analytics Competition",
-   "organiser": "Indian Institute of Management (IIM), Indore",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Indore, Madhya Pradesh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-24",
-   "deadline": "2026-12-19",
-   "stipend_or_prize": "₹75,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/competitions/vishleshan-the-data-analytics-competition-iris-2027-iim-indores-flagship-fest-iim-indore-1844811",
-   "source": "unstop",
-   "date_added": "2026-12-08",
-   "verified": true
-  },
-  {
    "id": "90d4f8e28eaf",
    "title": "AI Agents for Business & Data Analysts: Automate Reports, Dashboards and Repetitive Work",
    "organiser": "Quality Thought Info Systems",
@@ -358,27 +316,6 @@
    "verified": true
   },
   {
-   "id": "089be502787c",
-   "title": "Singularity 2.0",
-   "organiser": "KC College of Engineering and Management Studies and Research",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Thane, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-17",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "Engineering Students, Undergraduate",
-   "url": "https://unstop.com/hackathons/singularity-20-kc-college-of-engineering-and-management-studies-and-research-1755564",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "5de038d502aa",
    "title": "SuperKreatives Buildathon",
    "organiser": "superkreatives",
@@ -397,27 +334,6 @@
    "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "df8c657c2b53",
-   "title": "TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon",
-   "organiser": "St Peters Engineering College",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/hackathons/tekzithon-2027-national-level-36-hour-hardware-hackathon-st-peters-engineering-college-1829233",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -778,6 +694,27 @@
    "verified": true
   },
   {
+   "id": "089be502787c",
+   "title": "Singularity 2.0",
+   "organiser": "KC College of Engineering and Management Studies and Research",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Thane, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-17",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "₹50,000 in prizes",
+   "eligibility": "Engineering Students, Undergraduate",
+   "url": "https://unstop.com/hackathons/singularity-20-kc-college-of-engineering-and-management-studies-and-research-1755564",
+   "source": "unstop",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
    "id": "32e8ca1147f2",
    "title": "DSA CHALLENGE 2026",
    "organiser": "Sri Venkateswara College of Engineering",
@@ -924,6 +861,27 @@
    "url": "https://unstop.com/workshops-webinars/advanced-computing-for-the-future-supercomputing-artificial-intelligence-and-data-science-httpsmitmys-1791395",
    "source": "unstop",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "96848fe8e16f",
+   "title": "Designathon - A Five-Track, Code & Report Design Challenge",
+   "organiser": "Shri Mata Vaishno Devi University (SMVDU), Katra",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Katra, Jammu and Kashmir, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "deadline": "2026-12-25",
+   "stipend_or_prize": "₹10,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/competitions/designathon-a-five-track-code-report-design-challenge-shri-mata-vaishno-devi-university-smvdu-katra-1773427",
+   "source": "unstop",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
@@ -2103,6 +2061,27 @@
    "url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
    "source": "unstop",
    "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
+   "id": "568e5e209534",
+   "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+   "organiser": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-09",
+   "deadline": "2027-01-06",
+   "stipend_or_prize": "₹30,000 in prizes",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher",
+   "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+   "source": "unstop",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
@@ -3534,6 +3513,27 @@
    "verified": true
   },
   {
+   "id": "292110a55d6e",
+   "title": "HackTheThrone Hackathon",
+   "organiser": "HackWithPune",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-22",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+   "source": "unstop",
+   "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
    "id": "cb46e463904d",
    "title": "Maharashtra Student Innovation Hackathon 2027",
    "organiser": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha",
@@ -3685,27 +3685,6 @@
    "verified": true
   },
   {
-   "id": "86cc3675c974",
-   "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
-   "organiser": "INNOVATION & DIY CLUB (MITS - DU, Gwalior)",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Gwalior, Madhya Pradesh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-23",
-   "deadline": "2027-01-23",
-   "stipend_or_prize": "₹25,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
    "id": "e0d422802038",
    "title": "TechNova",
    "organiser": "MLH member event",
@@ -3817,6 +3796,27 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "ed0ef78ee1be",
+   "title": "Hack&Chill 4.0",
+   "organiser": "GDGC ADGIPS",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Delhi, Delhi, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-25",
+   "deadline": "2027-01-25",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966",
+   "source": "unstop",
+   "date_added": "2026-12-20",
+   "verified": true
   },
   {
    "id": "6275b29571d1",
@@ -3946,6 +3946,27 @@
    "url": "https://hackcelerate27.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-14",
+   "verified": true
+  },
+  {
+   "id": "1a729c2ab93b",
+   "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
+   "organiser": "Hirext Intelligence Private Limited",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-28",
+   "deadline": "2027-01-28",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
+   "source": "unstop",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
