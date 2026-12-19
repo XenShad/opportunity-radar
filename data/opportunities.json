@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-18T22:03:27+00:00",
+  "last_updated": "2026-12-19T05:18:51+00:00",
   "total": 384,
   "sources": {
    "mlh": {
@@ -58,10 +58,8 @@
     "count": 2
    },
    "opportunitydesk": {
-    "status": "failed",
-    "count": 0,
-    "kept_from_last_run": 1,
-    "message": "HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=25)"
+    "status": "ok",
+    "count": 1
    },
    "zindi": {
     "status": "ok",
@@ -1013,8 +1011,8 @@
    "verified": true
   },
   {
-   "id": "5edce6dc9993",
-   "title": "JoyStix Winter Game Jam",
+   "id": "1aa3784b3a68",
+   "title": "JoyStix DTU Winter 2026 Game Jam",
    "organiser": "Delhi Technological University (DTU), New Delhi",
    "type": "hackathon",
    "fields": [
@@ -1024,7 +1022,7 @@
    "location": "Online",
    "region": "Online",
    "start_date": null,
-   "end_date": "2027-01-03",
+   "end_date": "2027-01-05",
    "deadline": "2026-12-26",
    "stipend_or_prize": "₹5,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
