@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-19T05:18:51+00:00",
+  "last_updated": "2026-12-19T12:14:10+00:00",
   "total": 384,
   "sources": {
    "mlh": {
@@ -189,28 +189,6 @@
    "verified": true
   },
   {
-   "id": "5008ab0b91c0",
-   "title": "ETHChiangmai & Longevity Hackathon 2026",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "healthcare-ai",
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
-   "region": "International",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
-   "deadline": "2026-12-19",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 1–4",
-   "url": "https://chiangmai.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "15fae342c9a4",
    "title": "IITM FedEx SMART Center Hackathon",
    "organiser": "Indian Institute of Technology (IIT), Madras",
@@ -227,27 +205,6 @@
    "stipend_or_prize": "₹100,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
-   "source": "unstop",
-   "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "476981f3ed7b",
-   "title": "ShipFast",
-   "organiser": "ACM Student Chapter, XIM University",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-19",
-   "stipend_or_prize": "₹1,497 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
    "source": "unstop",
    "date_added": "2026-12-17",
    "verified": true
@@ -821,6 +778,28 @@
    "verified": true
   },
   {
+   "id": "5008ab0b91c0",
+   "title": "ETHChiangmai & Longevity Hackathon 2026",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
+   "region": "International",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-27",
+   "deadline": "2026-12-23",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–4",
+   "url": "https://chiangmai.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
    "id": "527754bce5a5",
    "title": "INVENTRA 2026 – National Innovation Hackathon",
    "organiser": "AltairX Tech",
@@ -1008,27 +987,6 @@
    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
    "source": "unstop",
    "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "1aa3784b3a68",
-   "title": "JoyStix DTU Winter 2026 Game Jam",
-   "organiser": "Delhi Technological University (DTU), New Delhi",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-05",
-   "deadline": "2026-12-26",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-   "source": "unstop",
-   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -1323,6 +1281,27 @@
    "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "c39ba97fb775",
+   "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
+   "organiser": "Produck",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-06",
+   "deadline": "2026-12-29",
+   "stipend_or_prize": "₹68,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -1682,6 +1661,27 @@
    "url": "https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
    "source": "unstop",
    "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
+   "id": "1aa3784b3a68",
+   "title": "JoyStix DTU Winter 2026 Game Jam",
+   "organiser": "Delhi Technological University (DTU), New Delhi",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-05",
+   "deadline": "2026-12-31",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -2392,6 +2392,7 @@
    "organiser": "",
    "type": "hackathon",
    "fields": [
+    "healthcare-ai",
     "ml-ai"
    ],
    "mode": "online",
