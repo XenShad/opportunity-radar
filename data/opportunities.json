@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-19T12:14:10+00:00",
-  "total": 384,
+  "last_updated": "2026-12-19T17:10:00+00:00",
+  "total": 387,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 120
+    "count": 124
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 28
+    "count": 27
    },
    "kaggle": {
     "status": "skipped",
@@ -167,27 +167,6 @@
   ]
  },
  "items": [
-  {
-   "id": "92b51538ccb4",
-   "title": "Chain Forge",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-19",
-   "deadline": "2026-12-19",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 1–4",
-   "url": "https://chain-forge.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-12-19",
-   "verified": true
-  },
   {
    "id": "15fae342c9a4",
    "title": "IITM FedEx SMART Center Hackathon",
@@ -631,6 +610,27 @@
    "verified": true
   },
   {
+   "id": "da13f9559dd4",
+   "title": "FREE Live Webinar – Playwright with AI Agents | End-to-End Test Automation",
+   "organiser": "Quality Thought Info Systems",
+   "type": "webinar",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-21",
+   "deadline": "2026-12-21",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Fresher",
+   "url": "https://unstop.com/workshops-webinars/free-live-webinar-playwright-with-ai-agents-end-to-end-test-automation-quality-thought-info-systems-1873896",
+   "source": "unstop",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
    "id": "a687ab1b49d9",
    "title": "Innov-AI-thon",
    "organiser": "Indian Institute of Technology (IIT), Hyderabad",
@@ -775,6 +775,27 @@
    "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "32e8ca1147f2",
+   "title": "DSA CHALLENGE 2026",
+   "organiser": "Sri Venkateswara College of Engineering",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-23",
+   "deadline": "2026-12-23",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students",
+   "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -948,27 +969,6 @@
    "verified": true
   },
   {
-   "id": "a2f541e59f04",
-   "title": "Mind & Machine: National AI & Logic Sprint 2026",
-   "organiser": "Gyan Setu",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-27",
-   "deadline": "2026-12-25",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "All",
-   "url": "https://unstop.com/quiz/mind-machine-national-ai-logic-sprint-2026-gyan-setu-1825055",
-   "source": "unstop",
-   "date_added": "2026-12-02",
-   "verified": true
-  },
-  {
    "id": "224c6ac43632",
    "title": "Coding in Christmas",
    "organiser": "Unstop Igniters Club SRM AP",
@@ -1008,6 +1008,27 @@
    "url": "https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "5929c7b843e2",
+   "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+   "organiser": "Pravin Patil College of engineering and Technology Mira Bhayandar",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-30",
+   "deadline": "2026-12-26",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+   "source": "unstop",
+   "date_added": "2026-12-16",
    "verified": true
   },
   {
@@ -1158,6 +1179,27 @@
    "verified": true
   },
   {
+   "id": "a2f541e59f04",
+   "title": "Mind & Machine: National AI & Logic Sprint 2026",
+   "organiser": "Gyan Setu",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-27",
+   "deadline": "2026-12-27",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "All",
+   "url": "https://unstop.com/quiz/mind-machine-national-ai-logic-sprint-2026-gyan-setu-1825055",
+   "source": "unstop",
+   "date_added": "2026-12-02",
+   "verified": true
+  },
+  {
    "id": "151170e8097a",
    "title": "Data Science Internship",
    "organiser": "Zenotalent",
@@ -1284,27 +1326,6 @@
    "verified": true
   },
   {
-   "id": "c39ba97fb775",
-   "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
-   "organiser": "Produck",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-06",
-   "deadline": "2026-12-29",
-   "stipend_or_prize": "₹68,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
-   "source": "unstop",
-   "date_added": "2026-12-19",
-   "verified": true
-  },
-  {
    "id": "567fcffdd945",
    "title": "AI Engineer Internship",
    "organiser": "Prexora Media",
@@ -1407,27 +1428,6 @@
    "url": "https://innerve-11.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "5929c7b843e2",
-   "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
-   "organiser": "Pravin Patil College of engineering and Technology Mira Bhayandar",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-30",
-   "deadline": "2026-12-30",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
-   "source": "unstop",
-   "date_added": "2026-12-16",
    "verified": true
   },
   {
@@ -2064,6 +2064,27 @@
    "verified": true
   },
   {
+   "id": "7382c35ea950",
+   "title": "Showdownn",
+   "organiser": "National Institute of Technology (NIT), Durgapur",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Durgapur, West Bengal, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-15",
+   "deadline": "2027-01-05",
+   "stipend_or_prize": "₹20,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347",
+   "source": "unstop",
+   "date_added": "2026-12-16",
+   "verified": true
+  },
+  {
    "id": "9a9f6f859759",
    "title": "BUILD&BREAK || E-Summit '27",
    "organiser": "Indian Institute of Technology Roorkee",
@@ -2124,6 +2145,28 @@
    "url": "https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824",
    "source": "unstop",
    "date_added": "2026-12-15",
+   "verified": true
+  },
+  {
+   "id": "2c755db39120",
+   "title": "HACKMoR 2027",
+   "organiser": "Manav Rachna University (MRU), Faridabad",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Faridabad, Haryana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-07",
+   "deadline": "2027-01-07",
+   "stipend_or_prize": "₹45,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -2555,6 +2598,69 @@
    "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "89887cba0d62",
+   "title": "2027 and Beyond: Are Your Skills Ready for the Future of Tech",
+   "organiser": "TechBairn Research",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-11",
+   "deadline": "2027-01-11",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/workshops-webinars/2027-and-beyond-are-your-skills-ready-for-the-future-of-tech-techbairn-research-1874074",
+   "source": "unstop",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "b009e747d8cf",
+   "title": "Build the Intelligent Assistants of Tomorrow",
+   "organiser": "TechBairn Research",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-11",
+   "deadline": "2027-01-11",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/workshops-webinars/build-the-intelligent-assistants-of-tomorrow-techbairn-research-1874072",
+   "source": "unstop",
+   "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "5888d6d5de73",
+   "title": "Can AI Understand You? Discover the Technology Behind Intelligent Conversations!",
+   "organiser": "TechBairn Research",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-11",
+   "deadline": "2027-01-11",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+   "url": "https://unstop.com/workshops-webinars/can-ai-understand-you-discover-the-technology-behind-intelligent-conversations-techbairn-research-1874070",
+   "source": "unstop",
+   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -3516,27 +3622,6 @@
    "verified": true
   },
   {
-   "id": "7382c35ea950",
-   "title": "Showdownn",
-   "organiser": "National Institute of Technology (NIT), Durgapur",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Durgapur, West Bengal, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-21",
-   "deadline": "2027-01-21",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
    "id": "7842a929abf8",
    "title": "High performance computing on the Vlaamse Supercomputer",
    "organiser": "VIB",
@@ -3639,27 +3724,6 @@
    "url": "https://itstechnova.org/",
    "source": "mlh",
    "date_added": "2026-12-02",
-   "verified": true
-  },
-  {
-   "id": "f7715e412b9b",
-   "title": "HackNovax'27",
-   "organiser": "SAVEETHA SCHOOL OF ENGINEERING",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-24",
-   "deadline": "2027-01-24",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
