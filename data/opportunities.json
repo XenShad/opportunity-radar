@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-20T12:22:42+00:00",
-  "total": 389,
+  "last_updated": "2026-12-20T21:40:17+00:00",
+  "total": 387,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 123
+    "count": 121
    },
    "hackerearth": {
     "status": "ok",
@@ -167,70 +167,6 @@
   ]
  },
  "items": [
-  {
-   "id": "6986ccd4e298",
-   "title": "Cosmothon Junior",
-   "organiser": "Cosmino",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "School Students",
-   "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
-   "source": "unstop",
-   "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "51a47d2ef082",
-   "title": "GE HealthCare ThinkAloud 2026",
-   "organiser": "GE HealthCare",
-   "type": "competition",
-   "fields": [
-    "healthcare-ai",
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-12",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "₹450,000 in prizes",
-   "eligibility": "Postgraduate, Management",
-   "url": "https://unstop.com/competitions/crp-ge-healthcare-thinkaloud-2026-ge-healthcare-1805203",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "a725402ee4a0",
-   "title": "The CodeSolstice",
-   "organiser": "Netaji Subhas University of Technology (NSUT), Delhi",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-30",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
   {
    "id": "5698488c623b",
    "title": "Azure Data Engineering Webinar | Azure Data Factory (ADF), Cloud Pipelines & AI Coding Agents",
@@ -463,48 +399,6 @@
    "verified": true
   },
   {
-   "id": "c95428824514",
-   "title": "Power Sector & Renewable Energy Research Internship",
-   "organiser": "SZVEX GRID",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Abrama, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Undergraduate",
-   "url": "https://unstop.com/internships/power-sector-renewable-energy-research-internship-szvex-grid-1848535",
-   "source": "unstop",
-   "date_added": "2026-12-08",
-   "verified": true
-  },
-  {
-   "id": "200c1a83caff",
-   "title": "Pulse Quest",
-   "organiser": "Indian Institute of Technology (IIT), Hyderabad",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-24",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "₹30,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
    "id": "1f492f44e89a",
    "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
    "organiser": "Sipna College of Engineering and Technology (SCET), Amravati",
@@ -526,27 +420,6 @@
    "verified": true
   },
   {
-   "id": "faae4414c21e",
-   "title": "XGEN AI",
-   "organiser": "XIARCH SOLUTIONS",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Gurgaon, Haryana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-31",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "₹70,000 in prizes",
-   "eligibility": "Experienced Professionals, Fresher",
-   "url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
    "id": "7201dde0528d",
    "title": "Data Analyst with AI – FREE Live Webinar | Quality Thought",
    "organiser": "Quality Thought Info Systems",
@@ -565,6 +438,27 @@
    "url": "https://unstop.com/workshops-webinars/data-analyst-with-ai-free-live-webinar-quality-thought-quality-thought-info-systems-1875541",
    "source": "unstop",
    "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
+   "id": "15fae342c9a4",
+   "title": "IITM FedEx SMART Center Hackathon",
+   "organiser": "Indian Institute of Technology (IIT), Madras",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-06",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
+   "source": "unstop",
+   "date_added": "2026-12-21",
    "verified": true
   },
   {
@@ -759,6 +653,27 @@
    "verified": true
   },
   {
+   "id": "ac4050b151bc",
+   "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+   "organiser": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-23",
+   "deadline": "2026-12-25",
+   "stipend_or_prize": "₹350,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+   "source": "unstop",
+   "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "96848fe8e16f",
    "title": "Designathon - A Five-Track, Code & Report Design Challenge",
    "organiser": "Shri Mata Vaishno Devi University (SMVDU), Katra",
@@ -777,6 +692,27 @@
    "url": "https://unstop.com/competitions/designathon-a-five-track-code-report-design-challenge-shri-mata-vaishno-devi-university-smvdu-katra-1773427",
    "source": "unstop",
    "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
+   "id": "3e257cf87a83",
+   "title": "HackCrypt 2.0: Beyond the Red Line",
+   "organiser": "Thakur Ramnarayan College of Arts and Commerce",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "deadline": "2026-12-25",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+   "source": "unstop",
+   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -1071,27 +1007,6 @@
    "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "3e257cf87a83",
-   "title": "HackCrypt 2.0: Beyond the Red Line",
-   "organiser": "Thakur Ramnarayan College of Arts and Commerce",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Mumbai, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-28",
-   "deadline": "2026-12-28",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
-   "source": "unstop",
-   "date_added": "2026-12-09",
    "verified": true
   },
   {
@@ -1896,6 +1811,27 @@
    "verified": true
   },
   {
+   "id": "e174c60fc1db",
+   "title": "Skillumni Medical Coding Assesment",
+   "organiser": "Skillumni",
+   "type": "competition",
+   "fields": [
+    "healthcare-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-04",
+   "deadline": "2027-01-04",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/quiz/skillumni-medical-coding-assesment-skillumni-1876112",
+   "source": "unstop",
+   "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "eb11bdfce0d3",
    "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
    "organiser": "WEFARO",
@@ -2276,7 +2212,7 @@
    "end_date": "2027-01-09",
    "deadline": "2027-01-09",
    "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "eligibility": "All",
    "url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
    "source": "unstop",
    "date_added": "2026-12-14",
@@ -2622,24 +2558,24 @@
    "verified": true
   },
   {
-   "id": "1c8c911e8334",
-   "title": "Competitive Programming",
-   "organiser": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
+   "id": "583fd8b94982",
+   "title": "TechNova 2027",
+   "organiser": "Xavier Institute of Engineering",
    "type": "hackathon",
    "fields": [
-    "general"
+    "ml-ai"
    ],
    "mode": "offline",
-   "location": "Patna, Bihar, India",
+   "location": "Mumbai, Maharashtra, India",
    "region": "India",
    "start_date": null,
-   "end_date": "2027-01-15",
+   "end_date": "2027-01-14",
    "deadline": "2027-01-14",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
    "source": "unstop",
-   "date_added": "2026-12-20",
+   "date_added": "2026-12-21",
    "verified": true
   },
   {
@@ -3312,7 +3248,7 @@
    "start_date": null,
    "end_date": "2027-02-19",
    "deadline": "2027-01-19",
-   "stipend_or_prize": "",
+   "stipend_or_prize": "₹35,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate",
    "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
    "source": "unstop",
@@ -3571,7 +3507,7 @@
    "end_date": "2027-02-01",
    "deadline": "2027-01-21",
    "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
    "source": "unstop",
    "date_added": "2026-12-20",
@@ -4339,6 +4275,27 @@
    "verified": false
   },
   {
+   "id": "d7823ee92f38",
+   "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
+   "organiser": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Bhagalpur, Bihar, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-20",
+   "deadline": "2027-02-02",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+   "source": "unstop",
+   "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "169ad45b8262",
    "title": "Analysing RNA structure-probing data with the rnastructurome nf-core pipeline",
    "organiser": "European Bioinformatics Institute (EBI)",
@@ -4550,7 +4507,7 @@
    "start_date": null,
    "end_date": "2027-02-21",
    "deadline": "2027-02-10",
-   "stipend_or_prize": "",
+   "stipend_or_prize": "₹52,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
    "source": "unstop",
