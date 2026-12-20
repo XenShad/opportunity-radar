@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-20T05:06:19+00:00",
-  "total": 388,
+  "last_updated": "2026-12-20T12:22:42+00:00",
+  "total": 389,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 124
+    "count": 123
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 28
+    "count": 29
    },
    "kaggle": {
     "status": "skipped",
@@ -54,10 +54,8 @@
     "count": 58
    },
    "ofy": {
-    "status": "blocked",
-    "count": 0,
-    "kept_from_last_run": 2,
-    "message": "HTTP 403 from opportunitiesforyouth.org"
+    "status": "ok",
+    "count": 3
    },
    "opportunitydesk": {
     "status": "ok",
@@ -170,27 +168,6 @@
  },
  "items": [
   {
-   "id": "90d4f8e28eaf",
-   "title": "AI Agents for Business & Data Analysts: Automate Reports, Dashboards and Repetitive Work",
-   "organiser": "Quality Thought Info Systems",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Fresher",
-   "url": "https://unstop.com/workshops-webinars/ai-agents-for-business-data-analysts-automate-reports-dashboards-and-repetitive-work-quality-thought--1864460",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
    "id": "6986ccd4e298",
    "title": "Cosmothon Junior",
    "organiser": "Cosmino",
@@ -209,90 +186,6 @@
    "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
    "source": "unstop",
    "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "02ac99323177",
-   "title": "Data Analyst + AI Agents | Automate Data Workflows & Stay Career-Ready",
-   "organiser": "Quality Thought",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
-   "id": "9c6fdf6d7aed",
-   "title": "Data Science and ML Internship",
-   "organiser": "Seemons Technologies",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-27",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "₹10,000–₹18,000/month stipend",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/internships/data-science-and-ml-internship-seemons-technologies-1820705",
-   "source": "unstop",
-   "date_added": "2026-11-24",
-   "verified": true
-  },
-  {
-   "id": "8c627426b166",
-   "title": "Data Scientists Automate Your End-to-End Workflow with Coding Agents | Live Course Demo",
-   "organiser": "Quality Thought",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280",
-   "source": "unstop",
-   "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "77785cda9408",
-   "title": "Free Live Webinar on Generative AI (Gen AI) | Quality Thought",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Fresher",
-   "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-generative-ai-gen-ai-quality-thought-quality-thought-info-systems-1856117",
-   "source": "unstop",
-   "date_added": "2026-12-11",
    "verified": true
   },
   {
@@ -402,6 +295,27 @@
    "verified": true
   },
   {
+   "id": "02ac99323177",
+   "title": "Data Analyst + AI Agents | Automate Data Workflows & Stay Career-Ready",
+   "organiser": "Quality Thought",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Hyderabad, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-21",
+   "deadline": "2026-12-21",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564",
+   "source": "unstop",
+   "date_added": "2026-12-16",
+   "verified": true
+  },
+  {
    "id": "cd2d37ea3bf7",
    "title": "Data Analytics Internship",
    "organiser": "Capital Engineering",
@@ -465,6 +379,27 @@
    "verified": true
   },
   {
+   "id": "8c627426b166",
+   "title": "Data Scientists Automate Your End-to-End Workflow with Coding Agents | Live Course Demo",
+   "organiser": "Quality Thought",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Hyderabad, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-21",
+   "deadline": "2026-12-21",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280",
+   "source": "unstop",
+   "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
    "id": "d5cd2d31c984",
    "title": "Explore Data Science & AI: Skills, Projects and Career Opportunities",
    "organiser": "Quality Thought Info Systems",
@@ -504,27 +439,6 @@
    "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-cyber-security-with-ai-quality-thought-info-systems-1867324",
    "source": "unstop",
    "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
-   "id": "da13f9559dd4",
-   "title": "FREE Live Webinar – Playwright with AI Agents | End-to-End Test Automation",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Fresher",
-   "url": "https://unstop.com/workshops-webinars/free-live-webinar-playwright-with-ai-agents-end-to-end-test-automation-quality-thought-info-systems-1873896",
-   "source": "unstop",
-   "date_added": "2026-12-19",
    "verified": true
   },
   {
@@ -630,6 +544,27 @@
    "url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683",
    "source": "unstop",
    "date_added": "2026-12-16",
+   "verified": true
+  },
+  {
+   "id": "7201dde0528d",
+   "title": "Data Analyst with AI – FREE Live Webinar | Quality Thought",
+   "organiser": "Quality Thought Info Systems",
+   "type": "webinar",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-22",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/data-analyst-with-ai-free-live-webinar-quality-thought-quality-thought-info-systems-1875541",
+   "source": "unstop",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
@@ -803,27 +738,6 @@
    "verified": true
   },
   {
-   "id": "9e660d0ea7f5",
-   "title": "ZŌKEI JAM - 造形",
-   "organiser": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-24",
-   "deadline": "2026-12-24",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
    "id": "3bb7eea0d19a",
    "title": "Advanced Computing for The Future: Supercomputing, Artificial Intelligence and Data Science",
    "organiser": "Maharaja Institute of Technology (MIT), Mysore",
@@ -947,27 +861,6 @@
    "url": "https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "5929c7b843e2",
-   "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
-   "organiser": "Pravin Patil College of engineering and Technology Mira Bhayandar",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-30",
-   "deadline": "2026-12-26",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
-   "source": "unstop",
-   "date_added": "2026-12-16",
    "verified": true
   },
   {
@@ -1262,6 +1155,27 @@
    "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "bae75c5dc26e",
+   "title": "hack-mas",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-30",
+   "deadline": "2026-12-29",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 2–3",
+   "url": "https://hack-mas.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
@@ -1898,6 +1812,27 @@
    "verified": true
   },
   {
+   "id": "0311f831df10",
+   "title": "Live Hands-On Tech Sprint: Build Industry-Grade AI/ML, Data Science & Web Projects (Get Certified)",
+   "organiser": "PrepLinc",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-03",
+   "deadline": "2027-01-03",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/live-hands-on-tech-sprint-build-industry-grade-aiml-data-science-web-projects-get-certified-preplinc-1875580",
+   "source": "unstop",
+   "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
    "id": "6049e7ed2928",
    "title": "Startup Sengal 2027",
    "organiser": "",
@@ -2056,7 +1991,7 @@
    "location": "Online",
    "region": "Online",
    "start_date": null,
-   "end_date": "2027-01-09",
+   "end_date": "2027-01-19",
    "deadline": "2027-01-06",
    "stipend_or_prize": "₹30,000 in prizes",
    "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher",
@@ -2684,6 +2619,27 @@
    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
    "source": "unstop",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "1c8c911e8334",
+   "title": "Competitive Programming",
+   "organiser": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Patna, Bihar, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-15",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
+   "source": "unstop",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
@@ -3343,6 +3299,27 @@
    "verified": true
   },
   {
+   "id": "de23ec245053",
+   "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+   "organiser": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Bhagalpur, Bihar, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-19",
+   "deadline": "2027-01-19",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+   "source": "unstop",
+   "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
    "id": "22ae02ce1dc3",
    "title": "AlphaFold et au-delà : Modélisation de la structure 3D des protéines avec des outils d’IA - édition 2027/ AlphaFold & beyond: 3D Protein Structure Modeling with AI Tools - 2027 session",
    "organiser": "IFB - ELIXIR-FR",
@@ -3580,6 +3557,27 @@
    "notes": "Applications open 2026-12-20"
   },
   {
+   "id": "12f2c7f5699e",
+   "title": "HackWithUs India 2026 – National Hackathon",
+   "organiser": "WeCodeCoders",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-02-01",
+   "deadline": "2027-01-21",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+   "source": "unstop",
+   "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
    "id": "e1c4f78d02df",
    "title": "Introducing the new and customisable UniProt feature viewer, powered by ProtVista v5.0",
    "organiser": "European Bioinformatics Institute (EBI)",
@@ -3728,6 +3726,28 @@
    "source": "custom",
    "date_added": "2026-11-20",
    "verified": true
+  },
+  {
+   "id": "154763fe13c9",
+   "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
+   "organiser": "",
+   "type": "fellowship",
+   "fields": [
+    "biotech"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": null,
+   "end_date": null,
+   "deadline": "2027-01-25",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
+   "source": "ofy",
+   "date_added": "2026-12-20",
+   "verified": false,
+   "notes": "Posted 2026-12-20 on Opportunities For Youth"
   },
   {
    "id": "677614e6151a",
@@ -4141,27 +4161,6 @@
    "verified": true
   },
   {
-   "id": "6e8a984003d4",
-   "title": "DotSlash 10.0 – Beyond the Binary",
-   "organiser": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Surat, Gujarat, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-21",
-   "deadline": "2027-01-31",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
-   "source": "unstop",
-   "date_added": "2026-12-19",
-   "verified": true
-  },
-  {
    "id": "5dc2113792f6",
    "title": "Interactive Online Companionship - R formation Session 2027",
    "organiser": "",
@@ -4535,6 +4534,27 @@
    "url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
    "source": "unstop",
    "date_added": "2026-12-02",
+   "verified": true
+  },
+  {
+   "id": "272e9c14f3e2",
+   "title": "Codestorm | Enyugma '27-IIIT Bhagalpur",
+   "organiser": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Bhagalpur, Bihar, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-21",
+   "deadline": "2027-02-10",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
+   "source": "unstop",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
