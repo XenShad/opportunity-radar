@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-19T21:22:57+00:00",
+  "last_updated": "2026-12-20T05:06:19+00:00",
   "total": 388,
   "sources": {
    "mlh": {
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 125
+    "count": 124
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 27
+    "count": 28
    },
    "kaggle": {
     "status": "skipped",
@@ -54,8 +54,10 @@
     "count": 58
    },
    "ofy": {
-    "status": "ok",
-    "count": 2
+    "status": "blocked",
+    "count": 0,
+    "kept_from_last_run": 2,
+    "message": "HTTP 403 from opportunitiesforyouth.org"
    },
    "opportunitydesk": {
     "status": "ok",
@@ -313,27 +315,6 @@
    "url": "https://unstop.com/competitions/crp-ge-healthcare-thinkaloud-2026-ge-healthcare-1805203",
    "source": "unstop",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "5de038d502aa",
-   "title": "SuperKreatives Buildathon",
-   "organiser": "superkreatives",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-20",
-   "deadline": "2026-12-20",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
-   "source": "unstop",
-   "date_added": "2026-12-18",
    "verified": true
   },
   {
@@ -631,27 +612,6 @@
    "verified": true
   },
   {
-   "id": "17c1b7244c99",
-   "title": "Vision Based Rover Autonomy Workshop",
-   "organiser": "Indian Institute of Space Science and Technology (IIST), Kerala",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094",
-   "source": "unstop",
-   "date_added": "2026-12-14",
-   "verified": true
-  },
-  {
    "id": "faae4414c21e",
    "title": "XGEN AI",
    "organiser": "XIARCH SOLUTIONS",
@@ -712,6 +672,27 @@
    "url": "https://unstop.com/hackathons/singularity-20-kc-college-of-engineering-and-management-studies-and-research-1755564",
    "source": "unstop",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "17c1b7244c99",
+   "title": "Vision Based Rover Autonomy Workshop",
+   "organiser": "Indian Institute of Space Science and Technology (IIST), Kerala",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-22",
+   "deadline": "2026-12-22",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094",
+   "source": "unstop",
+   "date_added": "2026-12-14",
    "verified": true
   },
   {
@@ -2216,27 +2197,6 @@
    "verified": true
   },
   {
-   "id": "29d46cee2851",
-   "title": "Neural Network Workshop",
-   "organiser": "Indian Institute of Space Science and Technology (IIST), Kerala",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-08",
-   "deadline": "2027-01-08",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
-   "source": "unstop",
-   "date_added": "2026-12-14",
-   "verified": true
-  },
-  {
    "id": "9a754710ffb0",
    "title": "PAG 34 Plant and Animal Genome Conference",
    "organiser": "Galaxy Project community",
@@ -2364,6 +2324,27 @@
    "url": "https://hackcanada.org",
    "source": "mlh",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "29d46cee2851",
+   "title": "Neural Network Workshop",
+   "organiser": "Indian Institute of Space Science and Technology (IIST), Kerala",
+   "type": "workshop",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-09",
+   "deadline": "2027-01-09",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
+   "source": "unstop",
+   "date_added": "2026-12-14",
    "verified": true
   },
   {
@@ -3703,6 +3684,27 @@
    "url": "https://itstechnova.org/",
    "source": "mlh",
    "date_added": "2026-12-02",
+   "verified": true
+  },
+  {
+   "id": "ac06a989fc65",
+   "title": "Astrathon",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
+   "region": "India",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "deadline": "2027-01-24",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 2–4",
+   "url": "https://astrathon.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-20",
    "verified": true
   },
   {
