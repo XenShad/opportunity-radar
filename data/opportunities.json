@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-20T21:40:17+00:00",
-  "total": 387,
+  "last_updated": "2026-12-21T05:45:16+00:00",
+  "total": 382,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 121
+    "count": 116
    },
    "hackerearth": {
     "status": "ok",
@@ -168,90 +168,6 @@
  },
  "items": [
   {
-   "id": "5698488c623b",
-   "title": "Azure Data Engineering Webinar | Azure Data Factory (ADF), Cloud Pipelines & AI Coding Agents",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/azure-data-engineering-webinar-azure-data-factory-adf-cloud-pipelines-ai-coding-agents-quality-though-1864627",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
-   "id": "3305a8155073",
-   "title": "Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents",
-   "organiser": "Quality Thought Info Systems",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agents-quality-thought-info-systems-1864462",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
-   "id": "4643b78d7d44",
-   "title": "Build AI Agents to Automate GCP Data Engineering Workflows | GCP Cloud Data Engineer Master Course Demo",
-   "organiser": "Quality Thought Info Systems",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo-1864553",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
-   "id": "02ac99323177",
-   "title": "Data Analyst + AI Agents | Automate Data Workflows & Stay Career-Ready",
-   "organiser": "Quality Thought",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-analyst-ai-agents-automate-data-workflows-stay-career-ready-quality-thought-1865564",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
    "id": "cd2d37ea3bf7",
    "title": "Data Analytics Internship",
    "organiser": "Capital Engineering",
@@ -273,90 +189,6 @@
    "verified": true
   },
   {
-   "id": "853e0145f7e3",
-   "title": "Data Analytics with AI Agents: Automate Workflows & Explore Future-Ready Careers | Live Webinar",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-analytics-with-ai-agents-automate-workflows-explore-future-ready-careers-live-webinar-quality-th-1864326",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
-   "id": "6d5e777bb8b5",
-   "title": "Data Science with Python, Machine Learning & Generative AI – Free Career Guidance Webinar",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-science-with-python-machine-learning-generative-ai-free-career-guidance-webinar-quality-thought--1862310",
-   "source": "unstop",
-   "date_added": "2026-12-14",
-   "verified": true
-  },
-  {
-   "id": "8c627426b166",
-   "title": "Data Scientists Automate Your End-to-End Workflow with Coding Agents | Live Course Demo",
-   "organiser": "Quality Thought",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-quality-thought-1868280",
-   "source": "unstop",
-   "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "d5cd2d31c984",
-   "title": "Explore Data Science & AI: Skills, Projects and Career Opportunities",
-   "organiser": "Quality Thought Info Systems",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-21",
-   "deadline": "2026-12-21",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher",
-   "url": "https://unstop.com/workshops-webinars/explore-data-science-ai-skills-projects-and-career-opportunities-quality-thought-info-systems-1867217",
-   "source": "unstop",
-   "date_added": "2026-12-16",
-   "verified": true
-  },
-  {
    "id": "ff1f780868e0",
    "title": "FREE LIVE WEBINAR on Cyber Security with AI",
    "organiser": "Quality Thought Info Systems",
@@ -375,6 +207,27 @@
    "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-cyber-security-with-ai-quality-thought-info-systems-1867324",
    "source": "unstop",
    "date_added": "2026-12-16",
+   "verified": true
+  },
+  {
+   "id": "da13f9559dd4",
+   "title": "FREE Live Webinar – Playwright with AI Agents | End-to-End Test Automation",
+   "organiser": "Quality Thought Info Systems",
+   "type": "webinar",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-21",
+   "deadline": "2026-12-21",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Fresher",
+   "url": "https://unstop.com/workshops-webinars/free-live-webinar-playwright-with-ai-agents-end-to-end-test-automation-quality-thought-info-systems-1873896",
+   "source": "unstop",
+   "date_added": "2026-12-21",
    "verified": true
   },
   {
@@ -611,6 +464,27 @@
    "verified": true
   },
   {
+   "id": "c40bab6a36e2",
+   "title": "Free Live Webinar on Full Stack Python with Gen AI | 24 November 2026",
+   "organiser": "Quality Thought Info Systems",
+   "type": "webinar",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-24",
+   "deadline": "2026-12-24",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-full-stack-python-with-gen-ai-24-november-2026-quality-thought-info-systems-1817413",
+   "source": "unstop",
+   "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "a477550c08dd",
    "title": "Game Jam",
    "organiser": "Indian Institute of Technology (IIT), Hyderabad",
@@ -776,6 +650,28 @@
    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
    "source": "unstop",
    "date_added": "2026-12-17",
+   "verified": true
+  },
+  {
+   "id": "0f785e26557f",
+   "title": "Hridayam Pulse: AI x Healthcare Case Competition",
+   "organiser": "Indian Institute of Technology (IIT), Madras",
+   "type": "competition",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-05",
+   "deadline": "2026-12-26",
+   "stipend_or_prize": "₹30,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
+   "source": "unstop",
+   "date_added": "2026-12-21",
    "verified": true
   },
   {
@@ -3558,6 +3454,27 @@
    "verified": false
   },
   {
+   "id": "c4e10c8de71d",
+   "title": "LNMHacks 9.0",
+   "organiser": "MLH member event",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Jaipur, Rajasthan",
+   "region": "India",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-25",
+   "deadline": "2027-01-22",
+   "stipend_or_prize": "",
+   "eligibility": "Students (check the event site for age and school rules)",
+   "url": "https://lnmhacks.live",
+   "source": "mlh",
+   "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "679ec22656fc",
    "title": "Boilermake XIV",
    "organiser": "MLH member event",
@@ -3798,6 +3715,27 @@
    "verified": true
   },
   {
+   "id": "98e557099ee6",
+   "title": "Evolvers Hyderabad Season 2",
+   "organiser": "Evolvers Hyderabad",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Hyderabad, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-26",
+   "deadline": "2027-01-26",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
+   "source": "unstop",
+   "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "b7c8e941a1e9",
    "title": "Series: Moving Confidently from GraphPad Prism to R",
    "organiser": "Hub for Applied Bioinformatics",
@@ -3928,27 +3866,6 @@
    "verified": true
   },
   {
-   "id": "7c0dd5ee82ce",
-   "title": "CYBER CYPHER 6.0",
-   "organiser": "Mukesh Patel School of Technology Management & Engineering",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-28",
-   "deadline": "2027-01-29",
-   "stipend_or_prize": "₹200,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-school-of-technology-management-engineering-1860418",
-   "source": "unstop",
-   "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
    "id": "d8e72da59165",
    "title": "ElleHacks",
    "organiser": "MLH member event",
@@ -4010,27 +3927,6 @@
    "url": "https://makeathon9.mlsctiet.com/",
    "source": "mlh",
    "date_added": "2026-12-03",
-   "verified": true
-  },
-  {
-   "id": "eba174f7d293",
-   "title": "PolyHacks 2027",
-   "organiser": "MLH member event",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Montreal, Quebec",
-   "region": "International",
-   "start_date": "2027-01-30",
-   "end_date": "2027-02-01",
-   "deadline": "2027-01-30",
-   "stipend_or_prize": "",
-   "eligibility": "Students (check the event site for age and school rules)",
-   "url": "https://polyhacks.io",
-   "source": "mlh",
-   "date_added": "2026-12-19",
    "verified": true
   },
   {
