@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-22T14:08:23+00:00",
-  "total": 384,
+  "last_updated": "2026-12-22T23:13:03+00:00",
+  "total": 387,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 119
+    "count": 121
    },
    "hackerearth": {
     "status": "ok",
@@ -54,10 +54,8 @@
     "count": 58
    },
    "ofy": {
-    "status": "blocked",
-    "count": 0,
-    "kept_from_last_run": 1,
-    "message": "HTTP 403 from opportunitiesforyouth.org"
+    "status": "ok",
+    "count": 1
    },
    "opportunitydesk": {
     "status": "failed",
@@ -172,27 +170,6 @@
  },
  "items": [
   {
-   "id": "089be502787c",
-   "title": "Singularity 2.0",
-   "organiser": "KC College of Engineering and Management Studies and Research",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Thane, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-17",
-   "deadline": "2026-12-22",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "Engineering Students, Undergraduate",
-   "url": "https://unstop.com/hackathons/singularity-20-kc-college-of-engineering-and-management-studies-and-research-1755564",
-   "source": "unstop",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
    "id": "f7e6c2ad1031",
    "title": "Data Analyst Career Webinar: Python, SQL, Excel, Power BI & AI Skills",
    "organiser": "Quality Thought Info Systems",
@@ -254,27 +231,6 @@
    "url": "https://chiangmai.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "387a9f3a5663",
-   "title": "kode kurio",
-   "organiser": "Anil Neerukonda Institute of Technology and Sciences",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-06",
-   "deadline": "2026-12-23",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128",
-   "source": "unstop",
-   "date_added": "2026-12-22",
    "verified": true
   },
   {
@@ -360,6 +316,48 @@
    "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
    "source": "unstop",
    "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
+   "id": "4913106f6036",
+   "title": "DATAXSCAPE 2.0",
+   "organiser": "Panimalar Engineering College (PEC), Chennai",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Thiruvallur, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "deadline": "2026-12-25",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1882093",
+   "source": "unstop",
+   "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
+   "id": "3e257cf87a83",
+   "title": "HackCrypt 2.0: Beyond the Red Line",
+   "organiser": "Thakur Ramnarayan College of Arts and Commerce",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-25",
+   "deadline": "2026-12-25",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+   "source": "unstop",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -511,10 +509,10 @@
    "verified": true
   },
   {
-   "id": "15a147d14949",
-   "title": "AI Product Buildathon",
-   "organiser": "Product Space",
-   "type": "hackathon",
+   "id": "3d25b07e12a4",
+   "title": "AIML QUIZ COMPETITION",
+   "organiser": "Biforgence Private Limited",
+   "type": "competition",
    "fields": [
     "ml-ai"
    ],
@@ -522,13 +520,13 @@
    "location": "Online",
    "region": "Online",
    "start_date": null,
-   "end_date": "2026-12-27",
+   "end_date": "2026-12-30",
    "deadline": "2026-12-27",
-   "stipend_or_prize": "₹150,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+   "url": "https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101",
    "source": "unstop",
-   "date_added": "2026-12-16",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -1358,6 +1356,27 @@
    "verified": true
   },
   {
+   "id": "d390d4fd17ee",
+   "title": "AI Data Quality Analyst Internship",
+   "organiser": "Don Bosco Tech",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Tiruchirappalli, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-01",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/ai-data-quality-analyst-internship-don-bosco-tech-1871940",
+   "source": "unstop",
+   "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
    "id": "bb97e1aad828",
    "title": "Inner Circle Hack '26",
    "organiser": "Jaypee Institute of Information Technology (JIIT), Noida",
@@ -1379,8 +1398,8 @@
    "verified": true
   },
   {
-   "id": "c88513b9f5b8",
-   "title": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
+   "id": "857dec95398a",
+   "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
    "organiser": "YSecCyber Institute",
    "type": "hackathon",
    "fields": [
@@ -1393,10 +1412,10 @@
    "end_date": "2027-01-04",
    "deadline": "2027-01-02",
    "stipend_or_prize": "₹105,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+   "eligibility": "All",
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
    "source": "unstop",
-   "date_added": "2026-12-22",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -1589,6 +1608,27 @@
    "verified": true
   },
   {
+   "id": "fef5b50a000f",
+   "title": "Code Relay",
+   "organiser": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-05",
+   "deadline": "2027-01-05",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172",
+   "source": "unstop",
+   "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
    "id": "97a9d86e3afa",
    "title": "HACK KRMU 6.0",
    "organiser": "K.R. Mangalam University",
@@ -1737,9 +1777,9 @@
    "verified": true
   },
   {
-   "id": "bad77de01d97",
-   "title": "Cloudathon",
-   "organiser": "Sri Eshwar College of Engineering (SECE)",
+   "id": "16c36b4a9092",
+   "title": "VERTEX INNOVATE 2027",
+   "organiser": "JM VERTEX TECHNOLOGIES PVT LTD",
    "type": "hackathon",
    "fields": [
     "ml-ai"
@@ -1748,13 +1788,13 @@
    "location": "Coimbatore, Tamil Nadu, India",
    "region": "India",
    "start_date": null,
-   "end_date": "2027-01-28",
-   "deadline": "2027-01-08",
-   "stipend_or_prize": "₹35,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-   "url": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
+   "end_date": "2027-01-07",
+   "deadline": "2027-01-07",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
    "source": "unstop",
-   "date_added": "2026-12-17",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -4586,6 +4626,27 @@
    "verified": true
   },
   {
+   "id": "e87e384db06b",
+   "title": "Code Kaizen – AI-Driven Software Development Workshop-cum-Competition",
+   "organiser": "KPR Institute of Engineering and Technology (KPRIET), Coimbatore",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-26",
+   "deadline": "2027-02-15",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/workshops-webinars/code-kaizen-ai-driven-software-development-workshop-cum-competition-kpr-institute-of-engineering-and--1882387",
+   "source": "unstop",
+   "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
    "id": "d8308043196c",
    "title": "Introduction to GPU Programming for Life Sciences",
    "organiser": "SIB Swiss Institute of Bioinformatics",
@@ -4803,7 +4864,7 @@
    "end_date": "2027-02-25",
    "deadline": "2027-02-19",
    "stipend_or_prize": "Certificates",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "eligibility": "All",
    "url": "https://unstop.com/hackathons/hackrift-hoollow-1865420",
    "source": "unstop",
    "date_added": "2026-12-21",
