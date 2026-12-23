@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-22T23:13:03+00:00",
-  "total": 387,
+  "last_updated": "2026-12-23T06:06:59+00:00",
+  "total": 389,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 121
+    "count": 123
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 31
+    "count": 32
    },
    "kaggle": {
     "status": "skipped",
@@ -55,7 +55,7 @@
    },
    "ofy": {
     "status": "ok",
-    "count": 1
+    "count": 0
    },
    "opportunitydesk": {
     "status": "failed",
@@ -485,27 +485,6 @@
    "url": "https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "1ed831ccbd17",
-   "title": "Ai Agent Sprint Hackathon",
-   "organiser": "Product Space",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-27",
-   "deadline": "2026-12-27",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
-   "source": "unstop",
-   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -1629,6 +1608,27 @@
    "verified": true
   },
   {
+   "id": "27b5b3baaf0a",
+   "title": "Data Intelligence Internship",
+   "organiser": "LuxeCurio Private Limited",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-05",
+   "deadline": "2027-01-05",
+   "stipend_or_prize": "₹7,500/month stipend",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+   "url": "https://unstop.com/internships/data-intelligence-internship-luxecurio-private-limited-1882827",
+   "source": "unstop",
+   "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
    "id": "97a9d86e3afa",
    "title": "HACK KRMU 6.0",
    "organiser": "K.R. Mangalam University",
@@ -1710,6 +1710,27 @@
    "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
    "source": "unstop",
    "date_added": "2026-12-20",
+   "verified": true
+  },
+  {
+   "id": "a5c43f13e95e",
+   "title": "Humanoid AI Research Associate",
+   "organiser": "World Trade Factory",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-06",
+   "deadline": "2027-01-06",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+   "url": "https://unstop.com/internships/humanoid-ai-research-associate-world-trade-factory-1883034",
+   "source": "unstop",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -2263,6 +2284,27 @@
    "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
    "source": "unstop",
    "date_added": "2026-12-22",
+   "verified": true
+  },
+  {
+   "id": "ae2fa4ee85cf",
+   "title": "HACKWARTS – The Wizarding Hackathon",
+   "organiser": "Tech Fusion Club",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Vaghodia INA, Gujarat, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-20",
+   "deadline": "2027-01-11",
+   "stipend_or_prize": "₹35,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
+   "source": "unstop",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -3562,28 +3604,6 @@
    "verified": true
   },
   {
-   "id": "154763fe13c9",
-   "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
-   "organiser": "",
-   "type": "fellowship",
-   "fields": [
-    "biotech"
-   ],
-   "mode": "offline",
-   "location": "",
-   "region": "International",
-   "start_date": null,
-   "end_date": null,
-   "deadline": "2027-01-25",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
-   "source": "ofy",
-   "date_added": "2026-12-20",
-   "verified": false,
-   "notes": "Posted 2026-12-20 on Opportunities For Youth"
-  },
-  {
    "id": "677614e6151a",
    "title": "Evaluating computational methods with Omnibenchmark",
    "organiser": "SIB Swiss Institute of Bioinformatics",
@@ -4058,6 +4078,27 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "406dc9ad48e9",
+   "title": "RECKON 8.0",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-02-27",
+   "end_date": "2027-02-28",
+   "deadline": "2027-01-31",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 3–4",
+   "url": "https://reckon8.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-23",
+   "verified": true
   },
   {
    "id": "c0e9471d3f4b",
@@ -5179,7 +5220,7 @@
     "ml-ai"
    ],
    "mode": "offline",
-   "location": "Geneva, Switzerland",
+   "location": "Lausanne, Switzerland",
    "region": "International",
    "start_date": "2027-03-08",
    "end_date": "2027-03-09",
