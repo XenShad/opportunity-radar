@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-23T23:00:19+00:00",
-  "total": 391,
+  "last_updated": "2026-12-24T06:10:23+00:00",
+  "total": 388,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 126
+    "count": 124
    },
    "hackerearth": {
     "status": "ok",
@@ -31,11 +31,11 @@
    },
    "embl_ebi": {
     "status": "ok",
-    "count": 21
+    "count": 23
    },
    "tess": {
     "status": "ok",
-    "count": 152
+    "count": 153
    },
    "galaxy": {
     "status": "ok",
@@ -167,27 +167,6 @@
   ]
  },
  "items": [
-  {
-   "id": "c40bab6a36e2",
-   "title": "Free Live Webinar on Full Stack Python with Gen AI | 24 November 2026",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-24",
-   "deadline": "2026-12-24",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-full-stack-python-with-gen-ai-24-november-2026-quality-thought-info-systems-1817413",
-   "source": "unstop",
-   "date_added": "2026-12-21",
-   "verified": true
-  },
   {
    "id": "3bb7eea0d19a",
    "title": "Advanced Computing for The Future: Supercomputing, Artificial Intelligence and Data Science",
@@ -334,27 +313,6 @@
    "url": "https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "3d25b07e12a4",
-   "title": "AIML QUIZ COMPETITION",
-   "organiser": "Biforgence Private Limited",
-   "type": "competition",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-30",
-   "deadline": "2026-12-27",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101",
-   "source": "unstop",
-   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -670,6 +628,27 @@
    "url": "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093",
    "source": "unstop",
    "date_added": "2026-12-06",
+   "verified": true
+  },
+  {
+   "id": "3d25b07e12a4",
+   "title": "AIML QUIZ COMPETITION",
+   "organiser": "Biforgence Private Limited",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-30",
+   "deadline": "2026-12-30",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101",
+   "source": "unstop",
+   "date_added": "2026-12-23",
    "verified": true
   },
   {
@@ -1258,7 +1237,7 @@
    "location": "Online",
    "region": "Online",
    "start_date": null,
-   "end_date": "2027-02-18",
+   "end_date": "2027-03-31",
    "deadline": "2027-01-02",
    "stipend_or_prize": "",
    "eligibility": "All",
@@ -1559,6 +1538,27 @@
    "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
    "source": "unstop",
    "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "19f96ea57674",
+   "title": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
+   "organiser": "MIT World Peace University, Pune, Maharashtra",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Pune, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-05",
+   "deadline": "2027-01-05",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+   "source": "unstop",
+   "date_added": "2026-12-24",
    "verified": true
   },
   {
@@ -2241,27 +2241,6 @@
    "verified": true
   },
   {
-   "id": "ae2fa4ee85cf",
-   "title": "HACKWARTS – The Wizarding Hackathon",
-   "organiser": "Tech Fusion Club",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Vaghodia INA, Gujarat, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-20",
-   "deadline": "2027-01-11",
-   "stipend_or_prize": "₹35,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
-   "source": "unstop",
-   "date_added": "2026-12-23",
-   "verified": true
-  },
-  {
    "id": "15c667148ad7",
    "title": "Bytesize: nf-diff 1.0.0",
    "organiser": "nf-core community",
@@ -2279,27 +2258,6 @@
    "eligibility": "Open to everyone",
    "url": "https://nf-co.re/events/2027/bytesize_nf-diff/",
    "source": "nfcore",
-   "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "20a9b59cfcb4",
-   "title": "CodeDreamer Hackathon",
-   "organiser": "JustCode",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-20",
-   "deadline": "2027-01-14",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
-   "source": "unstop",
    "date_added": "2026-12-18",
    "verified": true
   },
@@ -4540,11 +4498,12 @@
    "verified": true
   },
   {
-   "id": "3e2c45ff3735",
+   "id": "b641f64fc7d8",
    "title": "Automatic annotation systems in UniProt",
-   "organiser": "EMBL",
+   "organiser": "European Bioinformatics Institute (EBI)",
    "type": "webinar",
    "fields": [
+    "protein",
     "biotech"
    ],
    "mode": "online",
@@ -4556,29 +4515,29 @@
    "stipend_or_prize": "",
    "eligibility": "",
    "url": "https://www.ebi.ac.uk/training/events/automatic-annotation-systems-uniprot-27",
-   "source": "embl",
+   "source": "embl_ebi",
    "date_added": "2026-12-24",
    "verified": true
   },
   {
-   "id": "78f3eb490955",
-   "title": "Storm & Star: The Live Crisis Room",
-   "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
-   "type": "competition",
+   "id": "14d9645885a8",
+   "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
+   "organiser": "KPR Institute of Engineering and Technology (KPRIET), Coimbatore",
+   "type": "hackathon",
    "fields": [
     "ml-ai"
    ],
    "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
+   "location": "Coimbatore, Tamil Nadu, India",
    "region": "India",
    "start_date": null,
-   "end_date": "2027-02-13",
-   "deadline": "2027-02-13",
-   "stipend_or_prize": "₹22,000 in prizes",
+   "end_date": "2027-02-26",
+   "deadline": "2027-02-12",
+   "stipend_or_prize": "₹30,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/competitions/storm-star-the-live-crisis-room-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenna-1843898",
+   "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
    "source": "unstop",
-   "date_added": "2026-12-05",
+   "date_added": "2026-12-24",
    "verified": true
   },
   {
@@ -4933,27 +4892,6 @@
    "verified": true
   },
   {
-   "id": "8f1c8eb000d0",
-   "title": "Introduction to High-performance Computing (sciCORE Cluster)",
-   "organiser": "SIB Swiss Institute of Bioinformatics",
-   "type": "webinar",
-   "fields": [
-    "biotech"
-   ],
-   "mode": "online",
-   "location": "Streamed, Switzerland",
-   "region": "Online",
-   "start_date": "2027-02-22",
-   "end_date": "2027-02-22",
-   "deadline": "2027-02-22",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://www.sib.swiss/training/course/20270222_INHPC",
-   "source": "tess",
-   "date_added": "2026-12-17",
-   "verified": false
-  },
-  {
    "id": "d306a1186cbf",
    "title": "Introduction to RNA-seq and functional interpretation",
    "organiser": "European Bioinformatics Institute (EBI)",
@@ -5161,12 +5099,13 @@
    "verified": true
   },
   {
-   "id": "edc74acea8a1",
+   "id": "3403143e4b90",
    "title": "Exploring experimental proteomics data in UniProt",
-   "organiser": "EMBL",
+   "organiser": "European Bioinformatics Institute (EBI)",
    "type": "webinar",
    "fields": [
-    "multi-omics"
+    "multi-omics",
+    "protein"
    ],
    "mode": "online",
    "location": "Online",
@@ -5177,7 +5116,7 @@
    "stipend_or_prize": "",
    "eligibility": "",
    "url": "https://www.ebi.ac.uk/training/events/exploring-experimental-proteomics-data-uniprot",
-   "source": "embl",
+   "source": "embl_ebi",
    "date_added": "2026-12-24",
    "verified": true
   },
@@ -5696,6 +5635,28 @@
    "stipend_or_prize": "",
    "eligibility": "",
    "url": "https://www.ebi.ac.uk/training/events/alphafold-practice-research-use-cases",
+   "source": "embl_ebi",
+   "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "00ec0a223444",
+   "title": "UniProt",
+   "organiser": "European Bioinformatics Institute (EBI)",
+   "type": "workshop",
+   "fields": [
+    "multi-omics",
+    "protein"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": "2026-10-01",
+   "end_date": "2027-03-18",
+   "deadline": null,
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.ebi.ac.uk/training/events/uniprot-2026-2027",
    "source": "embl_ebi",
    "date_added": "2026-11-20",
    "verified": true
@@ -6685,28 +6646,6 @@
    "date_added": "2026-11-20",
    "verified": true,
    "notes": "Speakers: Marianne Bronner, Michael Dorrity, Jordi van Gestel, Berta Verd, Hanh Vu"
-  },
-  {
-   "id": "00ec0a223444",
-   "title": "UniProt",
-   "organiser": "European Bioinformatics Institute (EBI)",
-   "type": "workshop",
-   "fields": [
-    "multi-omics",
-    "protein"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": "2026-10-01",
-   "end_date": "2027-05-31",
-   "deadline": null,
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://www.ebi.ac.uk/training/events/uniprot-2026-2027",
-   "source": "embl_ebi",
-   "date_added": "2026-11-20",
-   "verified": true
   },
   {
    "id": "f54bb0936162",
