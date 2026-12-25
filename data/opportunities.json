@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-24T22:59:37+00:00",
-  "total": 387,
+  "last_updated": "2026-12-25T06:05:04+00:00",
+  "total": 389,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 121
+    "count": 122
    },
    "hackerearth": {
     "status": "ok",
@@ -1499,6 +1499,27 @@
    "verified": true
   },
   {
+   "id": "e4c039971eec",
+   "title": "Data Science Intern ( Fresher)",
+   "organiser": "InLighnX Global Pvt. Ltd.",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-06",
+   "deadline": "2027-01-06",
+   "stipend_or_prize": "₹22,000–₹28,000/month stipend",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/data-science-internship-inlighnx-global-pvt-ltd-1884996",
+   "source": "unstop",
+   "date_added": "2026-12-25",
+   "verified": true
+  },
+  {
    "id": "52ca31937a8a",
    "title": "Flat Hack",
    "organiser": "",
@@ -2254,7 +2275,7 @@
    "end_date": "2027-01-15",
    "deadline": "2027-01-15",
    "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "eligibility": "All",
    "url": "https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554",
    "source": "unstop",
    "date_added": "2026-12-24",
@@ -2965,7 +2986,7 @@
    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
    "type": "hackathon",
    "fields": [
-    "general"
+    "ml-ai"
    ],
    "mode": "offline",
    "location": "Chennai, Tamil Nadu, India",
@@ -4474,6 +4495,27 @@
    "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
    "source": "unstop",
    "date_added": "2026-12-24",
+   "verified": true
+  },
+  {
+   "id": "78f3eb490955",
+   "title": "Storm & Star: The Live Crisis Room",
+   "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-02-13",
+   "deadline": "2027-02-13",
+   "stipend_or_prize": "₹22,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/competitions/storm-star-the-live-crisis-room-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenna-1843898",
+   "source": "unstop",
+   "date_added": "2026-12-25",
    "verified": true
   },
   {
