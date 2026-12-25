@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-25T13:52:24+00:00",
-  "total": 388,
+  "last_updated": "2026-12-25T22:59:27+00:00",
+  "total": 390,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 121
+    "count": 122
    },
    "hackerearth": {
     "status": "ok",
@@ -208,27 +208,6 @@
    "url": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
    "source": "unstop",
    "date_added": "2026-12-21",
-   "verified": true
-  },
-  {
-   "id": "ed10f7d4b38e",
-   "title": "Machine Learning Internship",
-   "organiser": "Vortizo AI",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-26",
-   "deadline": "2026-12-26",
-   "stipend_or_prize": "₹35,000/month stipend",
-   "eligibility": "All",
-   "url": "https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856",
-   "source": "unstop",
-   "date_added": "2026-12-18",
    "verified": true
   },
   {
@@ -442,6 +421,27 @@
    "verified": true
   },
   {
+   "id": "3e257cf87a83",
+   "title": "HackCrypt 2.0: Beyond the Red Line",
+   "organiser": "Thakur Ramnarayan College of Arts and Commerce",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2026-12-28",
+   "deadline": "2026-12-28",
+   "stipend_or_prize": "₹100,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+   "source": "unstop",
+   "date_added": "2026-12-26",
+   "verified": true
+  },
+  {
    "id": "5cf4a1f9c00a",
    "title": "Hacksprint 3.0",
    "organiser": "",
@@ -460,6 +460,27 @@
    "url": "https://hacksprint-3.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-20",
+   "verified": true
+  },
+  {
+   "id": "b451bd9d8b32",
+   "title": "Machine Learning Internship",
+   "organiser": "Sclaria",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-28",
+   "deadline": "2026-12-28",
+   "stipend_or_prize": "₹23,000/month stipend",
+   "eligibility": "Fresher",
+   "url": "https://unstop.com/internships/machine-learning-internship-sclaria-1862387",
+   "source": "unstop",
+   "date_added": "2026-12-26",
    "verified": true
   },
   {
@@ -1105,7 +1126,7 @@
    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
    "type": "hackathon",
    "fields": [
-    "ml-ai"
+    "general"
    ],
    "mode": "offline",
    "location": "Chennai, Tamil Nadu, India",
@@ -1118,6 +1139,29 @@
    "url": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
    "source": "unstop",
    "date_added": "2026-12-25",
+   "verified": true
+  },
+  {
+   "id": "b06202d3a2d8",
+   "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+   "organiser": "VNIT Ventures Vault Foundation (V3F)",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "biotech",
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Nagpur, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-01",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
+   "source": "unstop",
+   "date_added": "2026-12-26",
    "verified": true
   },
   {
@@ -1660,7 +1704,7 @@
    "end_date": "2027-01-21",
    "deadline": "2027-01-06",
    "stipend_or_prize": "",
-   "eligibility": "All",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
    "source": "unstop",
    "date_added": "2026-12-22",
@@ -2114,27 +2158,6 @@
    "verified": true
   },
   {
-   "id": "e3b9447d8f75",
-   "title": "NIRMAAN Hackathon",
-   "organiser": "G.H. Raisoni College of Engineering and Management, Pune",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Pune, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-23",
-   "deadline": "2027-01-10",
-   "stipend_or_prize": "₹20,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095",
-   "source": "unstop",
-   "date_added": "2026-12-21",
-   "verified": true
-  },
-  {
    "id": "c8d8fb6fa73a",
    "title": "PeakHacks 2027",
    "organiser": "",
@@ -2279,6 +2302,27 @@
    "url": "https://nf-co.re/events/2027/bytesize_nf-diff/",
    "source": "nfcore",
    "date_added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "57d3e9deeab2",
+   "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
+   "organiser": "RANKUP",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-17",
+   "deadline": "2027-01-13",
+   "stipend_or_prize": "Certificates",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876",
+   "source": "unstop",
+   "date_added": "2026-12-26",
    "verified": true
   },
   {
@@ -3952,27 +3996,6 @@
    "verified": true
   },
   {
-   "id": "58c1849ed069",
-   "title": "DotSlash 10.0 – Beyond the Binary",
-   "organiser": "ACM NIT Surat",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Surat, Gujarat, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-21",
-   "deadline": "2027-01-31",
-   "stipend_or_prize": "₹125,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
-   "source": "unstop",
-   "date_added": "2026-12-21",
-   "verified": true
-  },
-  {
    "id": "65f1ffb1444e",
    "title": "Hackpulse : The heist",
    "organiser": "",
@@ -4867,6 +4890,27 @@
    "url": "https://unstop.com/hackathons/hackrift-hoollow-1865420",
    "source": "unstop",
    "date_added": "2026-12-21",
+   "verified": true
+  },
+  {
+   "id": "abd6f55d7287",
+   "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+   "organiser": "SSOJET",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-02-28",
+   "deadline": "2027-02-21",
+   "stipend_or_prize": "₹105,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
+   "source": "unstop",
+   "date_added": "2026-12-26",
    "verified": true
   },
   {
