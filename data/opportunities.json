@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-25T06:05:04+00:00",
-  "total": 389,
+  "last_updated": "2026-12-25T13:52:24+00:00",
+  "total": 388,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 122
+    "count": 121
    },
    "hackerearth": {
     "status": "ok",
@@ -168,10 +168,10 @@
  },
  "items": [
   {
-   "id": "f44d10f5e3d4",
-   "title": "Live Webinar on AI & ML with Data Science | 26th November 2026",
-   "organiser": "Quality Thought Info Systems",
-   "type": "webinar",
+   "id": "8ec5ce1d225e",
+   "title": "AI Beyond the Obvious | Track 01 – FinTech & Data Centers",
+   "organiser": "Manathanshala Pvt. Ltd.",
+   "type": "workshop",
    "fields": [
     "ml-ai"
    ],
@@ -179,13 +179,13 @@
    "location": "Online",
    "region": "Online",
    "start_date": null,
-   "end_date": "2026-12-25",
-   "deadline": "2026-12-25",
+   "end_date": "2026-12-26",
+   "deadline": "2026-12-26",
    "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/live-webinar-on-ai-ml-with-data-science-26th-november-2026-quality-thought-info-systems-1818997",
+   "eligibility": "All",
+   "url": "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-01-fintech-data-centers-manathanshala-pvt-ltd-1865414",
    "source": "unstop",
-   "date_added": "2026-11-20",
+   "date_added": "2026-12-25",
    "verified": true
   },
   {
@@ -1016,6 +1016,48 @@
    "verified": true
   },
   {
+   "id": "da48f8c94940",
+   "title": "0xTi 2.0",
+   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-31",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "₹300,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+   "source": "unstop",
+   "date_added": "2026-12-25",
+   "verified": true
+  },
+  {
+   "id": "2f76be44c3fd",
+   "title": "CHEM-HACK ’27",
+   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-07",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Undergraduate",
+   "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+   "source": "unstop",
+   "date_added": "2026-12-25",
+   "verified": true
+  },
+  {
    "id": "0eca5f331b03",
    "title": "IRIS 2027- International Research Conference on Computer Vision",
    "organiser": "Indian Institute of Technology (IIT), Madras",
@@ -1055,6 +1097,27 @@
    "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
    "source": "unstop",
    "date_added": "2026-12-24",
+   "verified": true
+  },
+  {
+   "id": "39b93edcdc73",
+   "title": "Ti Forge 2.0",
+   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-31",
+   "deadline": "2027-01-01",
+   "stipend_or_prize": "₹300,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
+   "source": "unstop",
+   "date_added": "2026-12-25",
    "verified": true
   },
   {
@@ -1604,48 +1667,6 @@
    "verified": true
   },
   {
-   "id": "da48f8c94940",
-   "title": "0xTi 2.0",
-   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-31",
-   "deadline": "2027-01-07",
-   "stipend_or_prize": "₹300,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
-   "source": "unstop",
-   "date_added": "2026-12-25",
-   "verified": true
-  },
-  {
-   "id": "2f76be44c3fd",
-   "title": "CHEM-HACK ’27",
-   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-07",
-   "deadline": "2027-01-07",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Undergraduate",
-   "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
-   "source": "unstop",
-   "date_added": "2026-12-25",
-   "verified": true
-  },
-  {
    "id": "f883a5d7d3b2",
    "title": "HACK-A-THON 7.0",
    "organiser": "Indian Institute of Management (IIM), Sambalpur",
@@ -1706,6 +1727,27 @@
    "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
    "source": "unstop",
    "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
+   "id": "fc32ec5efc68",
+   "title": "BitHunt 5.0",
+   "organiser": "Indian Institute of Technology (IIT), Dharwad",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-10",
+   "deadline": "2027-01-08",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781",
+   "source": "unstop",
+   "date_added": "2026-12-25",
    "verified": true
   },
   {
@@ -2832,27 +2874,6 @@
    "verified": true
   },
   {
-   "id": "3a506a727191",
-   "title": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation – Build and Measure AI Agents",
-   "organiser": "Ofpeople Foundation",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-27",
-   "deadline": "2027-01-18",
-   "stipend_or_prize": "₹25,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-   "source": "unstop",
-   "date_added": "2026-12-14",
-   "verified": true
-  },
-  {
    "id": "9c15ca08a51a",
    "title": "(2027) CBW/CS-DCC Microbiome Analysis: Edmonton, AB",
    "organiser": "Canadian Bioinformatics Workshops (CBW)",
@@ -2978,27 +2999,6 @@
    "url": "https://www.ebi.ac.uk/training/events/metagenomic-discovery-novel-antimicrobial-enzymes-earths-extremes",
    "source": "embl_ebi",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "39b93edcdc73",
-   "title": "Ti Forge 2.0",
-   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-31",
-   "deadline": "2027-01-19",
-   "stipend_or_prize": "₹300,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
-   "source": "unstop",
-   "date_added": "2026-12-25",
    "verified": true
   },
   {
@@ -3669,27 +3669,6 @@
    "verified": true
   },
   {
-   "id": "98e557099ee6",
-   "title": "Evolvers Hyderabad Season 2",
-   "organiser": "Evolvers Hyderabad",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-26",
-   "deadline": "2027-01-26",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
-   "source": "unstop",
-   "date_added": "2026-12-21",
-   "verified": true
-  },
-  {
    "id": "b7c8e941a1e9",
    "title": "Series: Moving Confidently from GraphPad Prism to R",
    "organiser": "Hub for Applied Bioinformatics",
@@ -3949,6 +3928,27 @@
    "url": "https://unstop.com/competitions/build-the-lab-vibe-code-your-science-sri-venkateswara-college-svc-du-delhi-1879417",
    "source": "unstop",
    "date_added": "2026-12-22",
+   "verified": true
+  },
+  {
+   "id": "070b1f7bc65c",
+   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
+   "organiser": "MatruCare AI",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-31",
+   "deadline": "2027-01-31",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+   "source": "unstop",
+   "date_added": "2026-12-24",
    "verified": true
   },
   {
@@ -5006,27 +5006,6 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
-  },
-  {
-   "id": "070b1f7bc65c",
-   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
-   "organiser": "MatruCare AI",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-25",
-   "deadline": "2027-02-25",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
-   "source": "unstop",
-   "date_added": "2026-12-24",
-   "verified": true
   },
   {
    "id": "0b06e3689551",
