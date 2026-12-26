@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-25T22:59:27+00:00",
-  "total": 390,
+  "last_updated": "2026-12-26T05:57:20+00:00",
+  "total": 391,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 122
+    "count": 121
    },
    "hackerearth": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 33
+    "count": 34
    },
    "kaggle": {
     "status": "skipped",
@@ -716,31 +716,6 @@
    "verified": true
   },
   {
-   "id": "45e382bf9579",
-   "title": "Bioinformatics in Cancer Research: Genomics, Data Analysis, and Precision Medicine and uses",
-   "organiser": "Indian Institute of Technology (IIT), Hyderabad",
-   "type": "workshop",
-   "fields": [
-    "bioinformatics",
-    "genomics",
-    "drug-discovery",
-    "healthcare-ai",
-    "biotech"
-   ],
-   "mode": "offline",
-   "location": "Sangareddi, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-10",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-and-uses-iit-hyderaba-1868992",
-   "source": "unstop",
-   "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
    "id": "dba99d295c12",
    "title": "Brand Rebrand 2026",
    "organiser": "Indian Institute of Information Technology (IIIT), Allahabad",
@@ -884,28 +859,6 @@
    "eligibility": "Teams of 1–4",
    "url": "https://hack-with-gdg-s4.devfolio.co/",
    "source": "devfolio",
-   "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "e3b3ab0159b4",
-   "title": "Hacknexus",
-   "organiser": "Mastermind Research Technologies",
-   "type": "hackathon",
-   "fields": [
-    "healthcare-ai",
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-31",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/hacknexus-mastermind-research-technologies-1746846",
-   "source": "unstop",
    "date_added": "2026-11-20",
    "verified": true
   },
@@ -1354,6 +1307,27 @@
    "verified": true
   },
   {
+   "id": "a3b6351c139e",
+   "title": "Incursion of Coders -Hackathon (8 Hour)",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "School Of Engineering And Technology, Samrat Vikramaditya Vishwavidyalaya Ujjain, Dewas Rd, opp. Petrol Pump University Campus, Vikram University, Ujjain, Madhya Pradesh, India",
+   "region": "India",
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-04",
+   "deadline": "2027-01-03",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–3",
+   "url": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-26",
+   "verified": true
+  },
+  {
    "id": "0311f831df10",
    "title": "Live Hands-On Tech Sprint: Build Industry-Grade AI/ML, Data Science & Web Projects (Get Certified)",
    "organiser": "PrepLinc",
@@ -1690,6 +1664,27 @@
    "verified": true
   },
   {
+   "id": "3fc61d34205a",
+   "title": "Machine Learning Intern ( Fresher)",
+   "organiser": "InLighnX Global Pvt. Ltd.",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-06",
+   "deadline": "2027-01-06",
+   "stipend_or_prize": "₹20,000–₹28,000/month stipend",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/machine-learning-internship-inlighnx-global-pvt-ltd-1885003",
+   "source": "unstop",
+   "date_added": "2026-12-26",
+   "verified": true
+  },
+  {
    "id": "9f34240086ee",
    "title": "OpenGrid 1.0",
    "organiser": "HackHire",
@@ -1771,6 +1766,31 @@
    "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
    "source": "unstop",
    "date_added": "2026-12-23",
+   "verified": true
+  },
+  {
+   "id": "45e382bf9579",
+   "title": "Bioinformatics in Cancer Research: Genomics, Data Analysis, and Precision Medicine and uses",
+   "organiser": "Indian Institute of Technology (IIT), Hyderabad",
+   "type": "workshop",
+   "fields": [
+    "bioinformatics",
+    "genomics",
+    "drug-discovery",
+    "healthcare-ai",
+    "biotech"
+   ],
+   "mode": "offline",
+   "location": "Sangareddi, Telangana, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-10",
+   "deadline": "2027-01-08",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-and-uses-iit-hyderaba-1868992",
+   "source": "unstop",
+   "date_added": "2026-12-17",
    "verified": true
   },
   {
@@ -2263,27 +2283,6 @@
    "verified": true
   },
   {
-   "id": "c7c8fe3deb55",
-   "title": "Data Analytics Internship",
-   "organiser": "Naismith Innovations",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-20",
-   "deadline": "2027-01-11",
-   "stipend_or_prize": "₹12,000/month stipend",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
-   "source": "unstop",
-   "date_added": "2026-12-25",
-   "verified": true
-  },
-  {
    "id": "15c667148ad7",
    "title": "Bytesize: nf-diff 1.0.0",
    "organiser": "nf-core community",
@@ -2470,6 +2469,28 @@
    "url": "https://electrothon-9.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-15",
+   "verified": true
+  },
+  {
+   "id": "e3b3ab0159b4",
+   "title": "Hacknexus",
+   "organiser": "Mastermind Research Technologies",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-15",
+   "deadline": "2027-01-15",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/hacknexus-mastermind-research-technologies-1746846",
+   "source": "unstop",
+   "date_added": "2026-11-20",
    "verified": true
   },
   {
