@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-26T21:53:58+00:00",
-  "total": 391,
+  "last_updated": "2026-12-27T05:50:30+00:00",
+  "total": 392,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -312,27 +312,6 @@
    "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
    "source": "unstop",
    "date_added": "2026-12-18",
-   "verified": true
-  },
-  {
-   "id": "151170e8097a",
-   "title": "Data Science Internship",
-   "organiser": "ZenoTalent",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2026-12-28",
-   "deadline": "2026-12-28",
-   "stipend_or_prize": "₹35,000/month stipend",
-   "eligibility": "All",
-   "url": "https://unstop.com/internships/data-science-internship-zenotalent-1863488",
-   "source": "unstop",
-   "date_added": "2026-12-15",
    "verified": true
   },
   {
@@ -1730,6 +1709,27 @@
    "verified": true
   },
   {
+   "id": "c9000619b702",
+   "title": "Data Science Internship",
+   "organiser": "Codeatrix",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-08",
+   "deadline": "2027-01-08",
+   "stipend_or_prize": "₹15,000–₹20,000/month stipend",
+   "eligibility": "Experienced Professionals, Fresher",
+   "url": "https://unstop.com/internships/data-science-internship-codeatrix-1849404",
+   "source": "unstop",
+   "date_added": "2026-12-27",
+   "verified": true
+  },
+  {
    "id": "9a754710ffb0",
    "title": "PAG 34 Plant and Animal Genome Conference",
    "organiser": "Galaxy Project community",
@@ -2218,6 +2218,27 @@
    "url": "https://unstop.com/workshops-webinars/2027-and-beyond-are-your-skills-ready-for-the-future-of-tech-techbairn-research-1874074",
    "source": "unstop",
    "date_added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "ed48ca234afe",
+   "title": "Build a Bot 4.0",
+   "organiser": "Indian Institute of Technology (IIT), Dharwad",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Dharwad, Karnataka, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-30",
+   "deadline": "2027-01-11",
+   "stipend_or_prize": "₹45,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443",
+   "source": "unstop",
+   "date_added": "2026-12-27",
    "verified": true
   },
   {
@@ -3623,6 +3644,48 @@
    "verified": true
   },
   {
+   "id": "85af524f8f3e",
+   "title": "AI & Data Internship | Faculty-Verified · Remote · Open Worldwide",
+   "organiser": "OfPeople Foundation",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-25",
+   "deadline": "2027-01-25",
+   "stipend_or_prize": "",
+   "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/internships/ai-internship-ofpeople-foundation-1892272",
+   "source": "unstop",
+   "date_added": "2026-12-27",
+   "verified": true
+  },
+  {
+   "id": "070b1f7bc65c",
+   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
+   "organiser": "MatruCare AI",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-25",
+   "deadline": "2027-01-25",
+   "stipend_or_prize": "₹5,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+   "source": "unstop",
+   "date_added": "2026-12-24",
+   "verified": true
+  },
+  {
    "id": "adf6c5c17404",
    "title": "DAY ZERO 2027",
    "organiser": "",
@@ -3934,27 +3997,6 @@
    "verified": true
   },
   {
-   "id": "54956448f81d",
-   "title": "CodeQuest",
-   "organiser": "Anil Neerukonda Institute of Technology and Sciences",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-30",
-   "deadline": "2027-01-30",
-   "stipend_or_prize": "₹1,500 in prizes",
-   "eligibility": "Engineering Students, Undergraduate",
-   "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
-   "source": "unstop",
-   "date_added": "2026-12-27",
-   "verified": true
-  },
-  {
    "id": "d8e72da59165",
    "title": "ElleHacks",
    "organiser": "MLH member event",
@@ -4057,27 +4099,6 @@
    "url": "https://unstop.com/competitions/build-the-lab-vibe-code-your-science-sri-venkateswara-college-svc-du-delhi-1879417",
    "source": "unstop",
    "date_added": "2026-12-22",
-   "verified": true
-  },
-  {
-   "id": "070b1f7bc65c",
-   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
-   "organiser": "MatruCare AI",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-31",
-   "deadline": "2027-01-31",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
-   "source": "unstop",
-   "date_added": "2026-12-24",
    "verified": true
   },
   {
