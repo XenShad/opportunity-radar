@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-27T22:20:10+00:00",
-  "total": 387,
+  "last_updated": "2026-12-28T06:41:48+00:00",
+  "total": 385,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -9,7 +9,7 @@
    },
    "unstop": {
     "status": "ok",
-    "count": 115
+    "count": 114
    },
    "hackerearth": {
     "status": "ok",
@@ -35,7 +35,7 @@
    },
    "tess": {
     "status": "ok",
-    "count": 153
+    "count": 152
    },
    "galaxy": {
     "status": "ok",
@@ -168,48 +168,6 @@
  },
  "items": [
   {
-   "id": "05ccfe57d5d8",
-   "title": "Data Science Training in Hyderabad | Online & Offline | Quality Thought",
-   "organiser": "Quality Thought",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-28",
-   "deadline": "2026-12-28",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-science-training-in-hyderabad-online-offline-quality-thought-quality-thought-1892310",
-   "source": "unstop",
-   "date_added": "2026-12-26",
-   "verified": true
-  },
-  {
-   "id": "3bb17c2f50d3",
-   "title": "Data Science with Python, Machine Learning & Generative AI",
-   "organiser": "Quality Thought Info Systems",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-28",
-   "deadline": "2026-12-28",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/workshops-webinars/data-science-with-python-machine-learning-generative-ai-quality-thought-info-systems-1877332",
-   "source": "unstop",
-   "date_added": "2026-12-21",
-   "verified": true
-  },
-  {
    "id": "5cf4a1f9c00a",
    "title": "Hacksprint 3.0",
    "organiser": "",
@@ -228,27 +186,6 @@
    "url": "https://hacksprint-3.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "4f6ae03e3c45",
-   "title": "The best Career for Freshers: Data Science with AI Be strong Python, Data Analyst& Data Science",
-   "organiser": "RaiseTech",
-   "type": "workshop",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Hyderabad, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2026-12-28",
-   "deadline": "2026-12-28",
-   "stipend_or_prize": "",
-   "eligibility": "Experienced Professionals, Fresher",
-   "url": "https://unstop.com/workshops-webinars/the-best-career-for-freshers-data-science-with-ai-be-strong-python-data-analyst-data-science-raisetec-1873998",
-   "source": "unstop",
-   "date_added": "2026-12-21",
    "verified": true
   },
   {
@@ -312,6 +249,27 @@
    "url": "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093",
    "source": "unstop",
    "date_added": "2026-12-06",
+   "verified": true
+  },
+  {
+   "id": "3d25b07e12a4",
+   "title": "AIML QUIZ COMPETITION",
+   "organiser": "Biforgence Private Limited",
+   "type": "competition",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-31",
+   "deadline": "2026-12-30",
+   "stipend_or_prize": "",
+   "eligibility": "All",
+   "url": "https://unstop.com/quiz/aiml-quiz-competition-biforgence-private-limited-1882101",
+   "source": "unstop",
+   "date_added": "2026-12-28",
    "verified": true
   },
   {
@@ -628,27 +586,6 @@
    "url": "https://hack-nexus.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-09",
-   "verified": true
-  },
-  {
-   "id": "1265981ab9e6",
-   "title": "HACK WITH GDG S4",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India",
-   "region": "India",
-   "start_date": "2027-01-22",
-   "end_date": "2027-01-24",
-   "deadline": "2026-12-31",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 1–4",
-   "url": "https://hack-with-gdg-s4.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2026-11-20",
    "verified": true
   },
   {
@@ -1329,7 +1266,7 @@
   {
    "id": "e4c039971eec",
    "title": "Data Science Intern ( Fresher)",
-   "organiser": "InLighnX Global Pvt. Ltd.",
+   "organiser": "InlighnX Global Tech",
    "type": "internship",
    "fields": [
     "ml-ai"
@@ -1434,7 +1371,7 @@
   {
    "id": "3fc61d34205a",
    "title": "Machine Learning Intern ( Fresher)",
-   "organiser": "InLighnX Global Pvt. Ltd.",
+   "organiser": "InlighnX Global Tech",
    "type": "internship",
    "fields": [
     "ml-ai"
@@ -2032,6 +1969,27 @@
    "verified": true
   },
   {
+   "id": "cb246bc0d4a9",
+   "title": "Virtual Internship: Web Development, AI/ML, Data Science & more (Free)",
+   "organiser": "Vertexworth",
+   "type": "internship",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-10",
+   "deadline": "2027-01-10",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/internships/it-project-management-internship-vertexworth-1895153",
+   "source": "unstop",
+   "date_added": "2026-12-28",
+   "verified": true
+  },
+  {
    "id": "89887cba0d62",
    "title": "2027 and Beyond: Are Your Skills Ready for the Future of Tech",
    "organiser": "TechBairn Research",
@@ -2258,6 +2216,48 @@
    "stipend_or_prize": "Certificates",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+   "source": "unstop",
+   "date_added": "2026-12-24",
+   "verified": true
+  },
+  {
+   "id": "8f373f5649bd",
+   "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+   "organiser": "Zetheta Algorithms Pvt. Ltd",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-14",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "₹500,000 in prizes",
+   "eligibility": "All",
+   "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+   "source": "unstop",
+   "date_added": "2026-12-28",
+   "verified": true
+  },
+  {
+   "id": "fd956f705577",
+   "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+   "organiser": "Zetheta Algorithms Pvt. Ltd",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-02-17",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "₹500,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
    "source": "unstop",
    "date_added": "2026-12-24",
    "verified": true
@@ -3005,28 +3005,6 @@
    "verified": true
   },
   {
-   "id": "22ae02ce1dc3",
-   "title": "AlphaFold et au-delà : Modélisation de la structure 3D des protéines avec des outils d’IA - édition 2027/ AlphaFold & beyond: 3D Protein Structure Modeling with AI Tools - 2027 session",
-   "organiser": "IFB - ELIXIR-FR",
-   "type": "workshop",
-   "fields": [
-    "protein",
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "ORSAY CEDEX, France",
-   "region": "International",
-   "start_date": "2027-01-20",
-   "end_date": "2027-01-22",
-   "deadline": "2027-01-20",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://moodle.france-bioinformatique.fr/course/view.php?id=53",
-   "source": "tess",
-   "date_added": "2026-11-20",
-   "verified": false
-  },
-  {
    "id": "9ee71a7c60e8",
    "title": "An introduction to EMBL-EBI resources",
    "organiser": "European Bioinformatics Institute (EBI)",
@@ -3216,27 +3194,6 @@
    "stipend_or_prize": "",
    "eligibility": "All",
    "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
-   "source": "unstop",
-   "date_added": "2026-12-23",
-   "verified": true
-  },
-  {
-   "id": "370cc65c40fb",
-   "title": "Coding Cascade",
-   "organiser": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Jaipur, Rajasthan, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-21",
-   "deadline": "2027-01-21",
-   "stipend_or_prize": "₹5,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
    "source": "unstop",
    "date_added": "2026-12-23",
    "verified": true
@@ -3671,6 +3628,27 @@
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
+  },
+  {
+   "id": "05b6f8e3f150",
+   "title": "HACK WITH GDG S4",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India",
+   "region": "India",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-15",
+   "deadline": "2027-01-25",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 1–4",
+   "url": "https://hack-with-gdg-s4.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2026-12-28",
+   "verified": true
   },
   {
    "id": "b7c8e941a1e9",
@@ -4524,27 +4502,6 @@
    "verified": true
   },
   {
-   "id": "fd956f705577",
-   "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
-   "organiser": "Zetheta Algorithms Pvt. Ltd",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-02-17",
-   "deadline": "2027-02-14",
-   "stipend_or_prize": "₹500,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
-   "source": "unstop",
-   "date_added": "2026-12-24",
-   "verified": true
-  },
-  {
    "id": "27e5e67c89a0",
    "title": "Agentic Software development with Claude Code",
    "organiser": "VIB",
@@ -4851,6 +4808,27 @@
    "source": "unstop",
    "date_added": "2026-12-24",
    "verified": true
+  },
+  {
+   "id": "8f1c8eb000d0",
+   "title": "Introduction to High-performance Computing (sciCORE Cluster)",
+   "organiser": "SIB Swiss Institute of Bioinformatics",
+   "type": "webinar",
+   "fields": [
+    "biotech"
+   ],
+   "mode": "online",
+   "location": "Streamed, Switzerland",
+   "region": "Online",
+   "start_date": "2027-02-22",
+   "end_date": "2027-02-22",
+   "deadline": "2027-02-22",
+   "stipend_or_prize": "",
+   "eligibility": "",
+   "url": "https://www.sib.swiss/training/course/20270222_INHPC",
+   "source": "tess",
+   "date_added": "2026-12-28",
+   "verified": false
   },
   {
    "id": "d306a1186cbf",
@@ -7836,32 +7814,6 @@
    "stipend_or_prize": "",
    "eligibility": "",
    "url": "https://www.sib.swiss/training/course/20271007_FSWRR",
-   "source": "tess",
-   "date_added": "2026-11-20",
-   "verified": false
-  },
-  {
-   "id": "9b768a48804d",
-   "title": "Introduction to Sequencing Data Analysis",
-   "organiser": "SIB Swiss Institute of Bioinformatics",
-   "type": "workshop",
-   "fields": [
-    "genomics",
-    "transcriptomics",
-    "multi-omics",
-    "drug-discovery",
-    "healthcare-ai",
-    "biotech"
-   ],
-   "mode": "online",
-   "location": "Streamed, Switzerland",
-   "region": "Online",
-   "start_date": "2027-10-11",
-   "end_date": "2027-10-13",
-   "deadline": "2027-10-11",
-   "stipend_or_prize": "",
-   "eligibility": "",
-   "url": "https://www.sib.swiss/training/course/20271011_ISEDA",
    "source": "tess",
    "date_added": "2026-11-20",
    "verified": false
