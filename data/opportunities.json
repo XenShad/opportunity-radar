@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-28T22:31:40+00:00",
-  "total": 385,
+  "last_updated": "2026-12-29T07:12:44+00:00",
+  "total": 387,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -43,7 +43,7 @@
    },
    "nfcore": {
     "status": "ok",
-    "count": 9
+    "count": 11
    },
    "ncbi": {
     "status": "ok",
@@ -291,6 +291,27 @@
    "url": "https://unstop.com/workshops-webinars/beyond-ai-tools-what-does-it-take-to-become-an-industry-ready-software-engineer-techbairn-research-1845102",
    "source": "unstop",
    "date_added": "2026-12-06",
+   "verified": true
+  },
+  {
+   "id": "6badae373689",
+   "title": "Code Club Online Assessment (FY)",
+   "organiser": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2026-12-30",
+   "deadline": "2026-12-30",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+   "source": "unstop",
+   "date_added": "2026-12-29",
    "verified": true
   },
   {
@@ -2137,8 +2158,8 @@
    "verified": true
   },
   {
-   "id": "9d1fec5b0a7c",
-   "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "id": "2419ffff3bca",
+   "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
    "organiser": "Zetheta Algorithms Pvt. Ltd",
    "type": "hackathon",
    "fields": [
@@ -2179,8 +2200,8 @@
    "verified": true
   },
   {
-   "id": "1b493f59860c",
-   "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "id": "81bd3f158636",
+   "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
    "organiser": "Zetheta Algorithms Pvt. Ltd",
    "type": "hackathon",
    "fields": [
@@ -2200,8 +2221,8 @@
    "verified": true
   },
   {
-   "id": "f7ccd94eff0f",
-   "title": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "id": "e5d1a0ce2e93",
+   "title": "HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
    "organiser": "Zetheta Algorithms Pvt. Ltd",
    "type": "hackathon",
    "fields": [
@@ -2222,8 +2243,8 @@
    "verified": true
   },
   {
-   "id": "8f373f5649bd",
-   "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+   "id": "a929721d6f98",
+   "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends",
    "organiser": "Zetheta Algorithms Pvt. Ltd",
    "type": "hackathon",
    "fields": [
@@ -2239,12 +2260,12 @@
    "eligibility": "All",
    "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
    "source": "unstop",
-   "date_added": "2026-12-28",
+   "date_added": "2026-12-29",
    "verified": true
   },
   {
-   "id": "335b0175a0c9",
-   "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "id": "264ed4226016",
+   "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
    "organiser": "Zetheta Algorithms Pvt. Ltd",
    "type": "hackathon",
    "fields": [
@@ -2366,27 +2387,6 @@
    "url": "https://electrothon-9.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-15",
-   "verified": true
-  },
-  {
-   "id": "44a2605cc663",
-   "title": "Hack Your Path 8.0",
-   "organiser": "Hyderabad Institute of Technology and Management (HITM), Hyderabad",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Medchal, Telangana, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-15",
-   "deadline": "2027-01-15",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Undergraduate, Fresher",
-   "url": "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191",
-   "source": "unstop",
-   "date_added": "2026-12-29",
    "verified": true
   },
   {
@@ -2878,6 +2878,27 @@
    "verified": true
   },
   {
+   "id": "c433d3848fe8",
+   "title": "DEVWARS",
+   "organiser": "Google Developer Groups - SUI",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Indore, Madhya Pradesh, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-18",
+   "deadline": "2027-01-18",
+   "stipend_or_prize": "₹35,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284",
+   "source": "unstop",
+   "date_added": "2026-12-29",
+   "verified": true
+  },
+  {
    "id": "3197a55eb92a",
    "title": "HackTU 8.0",
    "organiser": "",
@@ -3262,27 +3283,6 @@
    "url": "https://www.ebi.ac.uk/training/events/introducing-new-and-customisable-uniprot-feature-viewer-powered-protvista-v50",
    "source": "embl_ebi",
    "date_added": "2026-11-28",
-   "verified": true
-  },
-  {
-   "id": "1a30e9041c62",
-   "title": "KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge",
-   "organiser": "Kalinga University, Raipur",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Raipur, Chhattisgarh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-21",
-   "deadline": "2027-01-21",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358",
-   "source": "unstop",
-   "date_added": "2026-12-22",
    "verified": true
   },
   {
@@ -5356,6 +5356,27 @@
    "verified": true
   },
   {
+   "id": "b6bef2924d47",
+   "title": "Hackathon - March 2027 (Natal)",
+   "organiser": "nf-core community",
+   "type": "hackathon",
+   "fields": [
+    "bioinformatics"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-03-15",
+   "end_date": null,
+   "deadline": "2027-03-15",
+   "stipend_or_prize": "",
+   "eligibility": "Open to everyone",
+   "url": "https://nf-co.re/events/2027/hackathon-march-2027/ufrn/",
+   "source": "nfcore",
+   "date_added": "2026-12-29",
+   "verified": true
+  },
+  {
    "id": "2041ab012080",
    "title": "Hackathon - March 2027 (Okinawa)",
    "organiser": "nf-core community",
@@ -5437,6 +5458,27 @@
    "url": "https://nf-co.re/events/2027/hackathon-march-2027/stockholm/",
    "source": "nfcore",
    "date_added": "2026-11-24",
+   "verified": true
+  },
+  {
+   "id": "383f8131556e",
+   "title": "Hackathon - March 2027 NLFDP (Riyadh, Saudi Arabia)",
+   "organiser": "nf-core community",
+   "type": "hackathon",
+   "fields": [
+    "bioinformatics"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-03-15",
+   "end_date": null,
+   "deadline": "2027-03-15",
+   "stipend_or_prize": "",
+   "eligibility": "Open to everyone",
+   "url": "https://nf-co.re/events/2027/hackathon-march-2027/riyadh/",
+   "source": "nfcore",
+   "date_added": "2026-12-29",
    "verified": true
   },
   {
