@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_updated": "2026-12-30T23:46:25+00:00",
+  "last_updated": "2026-12-31T06:27:42+00:00",
   "total": 381,
   "sources": {
    "mlh": {
@@ -378,29 +378,6 @@
    "verified": true
   },
   {
-   "id": "b06202d3a2d8",
-   "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
-   "organiser": "VNIT Ventures Vault Foundation (V3F)",
-   "type": "hackathon",
-   "fields": [
-    "healthcare-ai",
-    "biotech",
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Nagpur, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-01",
-   "deadline": "2027-01-01",
-   "stipend_or_prize": "",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
-   "source": "unstop",
-   "date_added": "2026-12-30",
-   "verified": true
-  },
-  {
    "id": "ee3620ac50c0",
    "title": "Electroverse",
    "organiser": "IIT Dharwad",
@@ -692,6 +669,28 @@
    "url": "https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963",
    "source": "unstop",
    "date_added": "2026-12-28",
+   "verified": true
+  },
+  {
+   "id": "6fd32fd6049a",
+   "title": "Bharat Edge Builders 2027",
+   "organiser": "IITI Drishti CPS Foundation (IIT Indore)",
+   "type": "hackathon",
+   "fields": [
+    "healthcare-ai",
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-04",
+   "deadline": "2027-01-04",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
+   "source": "unstop",
+   "date_added": "2026-12-31",
    "verified": true
   },
   {
@@ -1052,27 +1051,6 @@
    "verified": true
   },
   {
-   "id": "da48f8c94940",
-   "title": "0xTi 2.0",
-   "organiser": "Rajalakshmi Engineering College (REC), Chennai",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-31",
-   "deadline": "2027-01-07",
-   "stipend_or_prize": "₹300,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
-   "source": "unstop",
-   "date_added": "2026-12-31",
-   "verified": true
-  },
-  {
    "id": "f9519a2d8587",
    "title": "Lab Technician",
    "organiser": "Nilachal Healthcare Industries",
@@ -1089,6 +1067,48 @@
    "stipend_or_prize": "₹9,000/month stipend",
    "eligibility": "Experienced Professionals, Fresher",
    "url": "https://unstop.com/internships/lab-technician-nilachal-healthcare-industries-1904481",
+   "source": "unstop",
+   "date_added": "2026-12-31",
+   "verified": true
+  },
+  {
+   "id": "8bf33fbe0024",
+   "title": "Project Expo",
+   "organiser": "Career Point (CP) University, Kota",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Kota, Rajasthan, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-07",
+   "deadline": "2027-01-07",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593",
+   "source": "unstop",
+   "date_added": "2026-12-31",
+   "verified": true
+  },
+  {
+   "id": "179d232deeda",
+   "title": "Robotic Innovation Challenge",
+   "organiser": "Career Point (CP) University, Kota",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Kota, Rajasthan, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-07",
+   "deadline": "2027-01-07",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626",
    "source": "unstop",
    "date_added": "2026-12-31",
    "verified": true
@@ -1137,27 +1157,6 @@
    "url": "https://unstop.com/workshops-webinars/bioinformatics-in-cancer-research-genomics-data-analysis-and-precision-medicine-and-uses-iit-hyderaba-1868992",
    "source": "unstop",
    "date_added": "2026-12-17",
-   "verified": true
-  },
-  {
-   "id": "fc32ec5efc68",
-   "title": "BitHunt 5.0",
-   "organiser": "Indian Institute of Technology (IIT), Dharwad",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-29",
-   "deadline": "2027-01-08",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781",
-   "source": "unstop",
-   "date_added": "2026-12-30",
    "verified": true
   },
   {
@@ -1483,27 +1482,6 @@
    "verified": true
   },
   {
-   "id": "df4adb3f9083",
-   "title": "CTF – Capture The Flag",
-   "organiser": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-10",
-   "deadline": "2027-01-10",
-   "stipend_or_prize": "₹3,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
-   "source": "unstop",
-   "date_added": "2026-12-31",
-   "verified": true
-  },
-  {
    "id": "d1cf297b24ee",
    "title": "Data Blitz 2026",
    "organiser": "Indian Institute of Information Technology (IIIT), Allahabad",
@@ -1546,8 +1524,8 @@
    "verified": true
   },
   {
-   "id": "0380df9aeb1b",
-   "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+   "id": "a1cddf2564d1",
+   "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cell",
    "organiser": "E-Cell, IIT Bombay",
    "type": "hackathon",
    "fields": [
@@ -1563,7 +1541,7 @@
    "eligibility": "All",
    "url": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
    "source": "unstop",
-   "date_added": "2026-12-27",
+   "date_added": "2026-12-31",
    "verified": true
   },
   {
@@ -1966,6 +1944,27 @@
    "verified": true
   },
   {
+   "id": "c91ac284ebac",
+   "title": "Zenith",
+   "organiser": "Army Institute of Technology (AIT), Pune",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Khadki, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-13",
+   "deadline": "2027-01-13",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076",
+   "source": "unstop",
+   "date_added": "2026-12-31",
+   "verified": true
+  },
+  {
    "id": "2419ffff3bca",
    "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
    "organiser": "Zetheta Algorithms Pvt. Ltd",
@@ -2069,6 +2068,27 @@
    "url": "https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053",
    "source": "unstop",
    "date_added": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "e49340086188",
+   "title": "Parallax - Quantitative Trading Challenge",
+   "organiser": "Netaji Subhas University of Technology (NSUT), Delhi",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "New Delhi, Delhi, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-31",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319",
+   "source": "unstop",
+   "date_added": "2026-12-31",
    "verified": true
   },
   {
@@ -2900,6 +2920,27 @@
    "verified": true
   },
   {
+   "id": "25e2b4cfaafb",
+   "title": "ANVAY : IGNITE THE IMPOSSIBLE",
+   "organiser": "Pimpri Chinchwad College Of Engineering & Research (PCCOE &R), Pimpri-Chinchwad, Pune",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "Pune, Maharashtra, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-20",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "₹15,000 in prizes",
+   "eligibility": "Engineering Students, Undergraduate",
+   "url": "https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393",
+   "source": "unstop",
+   "date_added": "2026-12-31",
+   "verified": true
+  },
+  {
    "id": "e214d0075e8b",
    "title": "BRAIN BRAWL: THE QUIZ COMPETITION",
    "organiser": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research,…",
@@ -3259,27 +3300,6 @@
    "url": "https://astrathon.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-20",
-   "verified": true
-  },
-  {
-   "id": "f465aa2200f8",
-   "title": "CodeOrCope Hackathon",
-   "organiser": "JustCode",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-30",
-   "deadline": "2027-01-24",
-   "stipend_or_prize": "Certificates",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116",
-   "source": "unstop",
-   "date_added": "2026-12-31",
    "verified": true
   },
   {
@@ -4327,27 +4347,6 @@
    "eligibility": "",
    "url": "https://www.ebi.ac.uk/training/events/automatic-annotation-systems-uniprot-27",
    "source": "embl_ebi",
-   "date_added": "2026-12-24",
-   "verified": true
-  },
-  {
-   "id": "14d9645885a8",
-   "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
-   "organiser": "KPR Institute of Engineering and Technology (KPRIET), Coimbatore",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Coimbatore, Tamil Nadu, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-02-26",
-   "deadline": "2027-02-12",
-   "stipend_or_prize": "₹30,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
-   "source": "unstop",
    "date_added": "2026-12-24",
    "verified": true
   },
