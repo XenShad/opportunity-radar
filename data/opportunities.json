@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-12-31T19:54:10+00:00",
-  "total": 381,
+  "last_updated": "2027-01-01T06:59:11+00:00",
+  "total": 382,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -17,7 +17,7 @@
    },
    "devfolio": {
     "status": "ok",
-    "count": 31
+    "count": 32
    },
    "kaggle": {
     "status": "skipped",
@@ -1861,6 +1861,27 @@
    "verified": true
   },
   {
+   "id": "58aced345c11",
+   "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+   "organiser": "Mockagent",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-14",
+   "deadline": "2027-01-14",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
+   "source": "unstop",
+   "date_added": "2027-01-01",
+   "verified": true
+  },
+  {
    "id": "1fe70dad2ef4",
    "title": "The Flutter Protocol",
    "organiser": "Hackers Cult",
@@ -1900,6 +1921,27 @@
    "url": "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231",
    "source": "unstop",
    "date_added": "2026-12-30",
+   "verified": true
+  },
+  {
+   "id": "5638bc3ea080",
+   "title": "CODERAVE 2.0",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-14",
+   "deadline": "2027-01-15",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 3–6",
+   "url": "https://coderave-2.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2027-01-01",
    "verified": true
   },
   {
@@ -2072,6 +2114,27 @@
    "verified": true
   },
   {
+   "id": "a5bdec54d387",
+   "title": "InnovateNSUT'27",
+   "organiser": "Netaji Subhas University of Technology (NSUT), Delhi",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "New Delhi, Delhi, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-24",
+   "deadline": "2027-01-15",
+   "stipend_or_prize": "₹200,000 in prizes",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124",
+   "source": "unstop",
+   "date_added": "2027-01-01",
+   "verified": true
+  },
+  {
    "id": "0362796f5c49",
    "title": "Minefesto 2K27",
    "organiser": "",
@@ -2175,27 +2238,6 @@
    "url": "https://techacks.tech",
    "source": "mlh",
    "date_added": "2026-11-24",
-   "verified": true
-  },
-  {
-   "id": "9b2817dc6b7b",
-   "title": "BYTEBLITZ – INSTRONOVA 2K27",
-   "organiser": "Jadavpur University (JU), Kolkata",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Kolkata, West Bengal, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-16",
-   "deadline": "2027-01-16",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Undergraduate",
-   "url": "https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640",
-   "source": "unstop",
-   "date_added": "2026-12-27",
    "verified": true
   },
   {
@@ -2323,27 +2365,6 @@
    "url": "https://nwhacks.io/",
    "source": "mlh",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "81133f19ac76",
-   "title": "QUESTCON CTF 27",
-   "organiser": "OWASP Student Chapter PCCoE",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Pune, Maharashtra, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-16",
-   "deadline": "2027-01-16",
-   "stipend_or_prize": "₹45,000 in prizes",
-   "eligibility": "All",
-   "url": "https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484",
-   "source": "unstop",
-   "date_added": "2026-12-27",
    "verified": true
   },
   {
@@ -3481,27 +3502,6 @@
    "notes": "Cost: Charge"
   },
   {
-   "id": "75b65f133bd8",
-   "title": "Capture The Flag",
-   "organiser": "Netaji Subhas University of Technology (NSUT), Delhi",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "New Delhi, Delhi, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-27",
-   "deadline": "2027-01-27",
-   "stipend_or_prize": "₹100,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/capture-the-flag-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665",
-   "source": "unstop",
-   "date_added": "2026-12-27",
-   "verified": true
-  },
-  {
    "id": "a1378605b4aa",
    "title": "First Steps with Python in Life Sciences",
    "organiser": "SIB Swiss Institute of Bioinformatics",
@@ -3607,6 +3607,27 @@
    "url": "https://hackcelerate27.devfolio.co/",
    "source": "devfolio",
    "date_added": "2026-12-14",
+   "verified": true
+  },
+  {
+   "id": "ab116b977ee6",
+   "title": "QuillCTF January 2027",
+   "organiser": "QuillAudits",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-01-28",
+   "deadline": "2027-01-28",
+   "stipend_or_prize": "",
+   "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017",
+   "source": "unstop",
+   "date_added": "2027-01-01",
    "verified": true
   },
   {
@@ -3739,27 +3760,6 @@
    "url": "https://www.hackhive.ca/",
    "source": "mlh",
    "date_added": "2026-12-04",
-   "verified": true
-  },
-  {
-   "id": "e926dfdd7fa2",
-   "title": "HACKWARTS: THE 24-HOUR HACKATHON",
-   "organiser": "Inderprastha Engineering College, Ghaziabad",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "Ghaziabad, Uttar Pradesh, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-30",
-   "deadline": "2027-01-30",
-   "stipend_or_prize": "₹50,000 in prizes",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531",
-   "source": "unstop",
-   "date_added": "2026-12-27",
    "verified": true
   },
   {
@@ -4840,6 +4840,27 @@
    "date_added": "2026-11-20",
    "verified": false,
    "notes": "Cost: Charge"
+  },
+  {
+   "id": "7f6664ca23c3",
+   "title": "Navonmesh 27",
+   "organiser": "MES Institute of Management & Career Courses (IMCC), Pune",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "online",
+   "location": "Online",
+   "region": "Online",
+   "start_date": null,
+   "end_date": "2027-02-27",
+   "deadline": "2027-02-27",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+   "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+   "source": "unstop",
+   "date_added": "2027-01-01",
+   "verified": true
   },
   {
    "id": "f48666778450",
