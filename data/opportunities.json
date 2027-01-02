@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2027-01-01T19:56:01+00:00",
-  "total": 386,
+  "last_updated": "2027-01-02T06:23:45+00:00",
+  "total": 385,
   "sources": {
    "mlh": {
     "status": "ok",
@@ -186,6 +186,27 @@
    "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
    "source": "unstop",
    "date_added": "2026-12-30",
+   "verified": true
+  },
+  {
+   "id": "5638bc3ea080",
+   "title": "CODERAVE 2.0",
+   "organiser": "",
+   "type": "hackathon",
+   "fields": [
+    "general"
+   ],
+   "mode": "offline",
+   "location": "",
+   "region": "International",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-14",
+   "deadline": "2027-01-03",
+   "stipend_or_prize": "",
+   "eligibility": "Teams of 3–6",
+   "url": "https://coderave-2.devfolio.co/",
+   "source": "devfolio",
+   "date_added": "2027-01-01",
    "verified": true
   },
   {
@@ -1243,7 +1264,7 @@
    "start_date": null,
    "end_date": "2027-01-21",
    "deadline": "2027-01-10",
-   "stipend_or_prize": "₹2,025,000 in prizes",
+   "stipend_or_prize": "₹3,062,000 in prizes",
    "eligibility": "All",
    "url": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
    "source": "unstop",
@@ -1440,27 +1461,6 @@
    "verified": true
   },
   {
-   "id": "80b01ba585cc",
-   "title": "Singularity 2.0",
-   "organiser": "IIT Dharwad",
-   "type": "hackathon",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "offline",
-   "location": "Dharwad, Karnataka, India",
-   "region": "India",
-   "start_date": null,
-   "end_date": "2027-01-30",
-   "deadline": "2027-01-11",
-   "stipend_or_prize": "",
-   "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801",
-   "source": "unstop",
-   "date_added": "2026-12-27",
-   "verified": true
-  },
-  {
    "id": "18a2405f6f3e",
    "title": "Tesseract-2027",
    "organiser": "IIT Dharwad",
@@ -1579,7 +1579,7 @@
    "start_date": null,
    "end_date": "2027-01-12",
    "deadline": "2027-01-12",
-   "stipend_or_prize": "",
+   "stipend_or_prize": "₹350,000 in prizes",
    "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
    "url": "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294",
    "source": "unstop",
@@ -1858,27 +1858,6 @@
    "url": "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231",
    "source": "unstop",
    "date_added": "2026-12-30",
-   "verified": true
-  },
-  {
-   "id": "5638bc3ea080",
-   "title": "CODERAVE 2.0",
-   "organiser": "",
-   "type": "hackathon",
-   "fields": [
-    "general"
-   ],
-   "mode": "offline",
-   "location": "",
-   "region": "International",
-   "start_date": "2027-02-13",
-   "end_date": "2027-02-14",
-   "deadline": "2027-01-15",
-   "stipend_or_prize": "",
-   "eligibility": "Teams of 3–6",
-   "url": "https://coderave-2.devfolio.co/",
-   "source": "devfolio",
-   "date_added": "2027-01-01",
    "verified": true
   },
   {
@@ -2985,6 +2964,27 @@
    "verified": true
   },
   {
+   "id": "686bdb520957",
+   "title": "Turbo Horizon 1.0",
+   "organiser": "KPR Institute of Engineering and Technology Coimbatore",
+   "type": "hackathon",
+   "fields": [
+    "ml-ai"
+   ],
+   "mode": "offline",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "region": "India",
+   "start_date": null,
+   "end_date": "2027-01-20",
+   "deadline": "2027-01-20",
+   "stipend_or_prize": "",
+   "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+   "url": "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
+   "source": "unstop",
+   "date_added": "2027-01-02",
+   "verified": true
+  },
+  {
    "id": "custom-weizmann-kupcinet-getz-2027",
    "title": "Weizmann Kupcinet-Getz International Summer Program 2027",
    "organiser": "Weizmann Institute of Science",
@@ -3136,8 +3136,8 @@
    "verified": true
   },
   {
-   "id": "812eb29dcbec",
-   "title": "Navonmesh 2027",
+   "id": "3e579c7330c9",
+   "title": "Navonmesh 2027 National Level 24 Hours Hackathon",
    "organiser": "MES Institute of Management & Career Courses (IMCC), Pune",
    "type": "hackathon",
    "fields": [
@@ -3302,27 +3302,6 @@
    "url": "https://www.hzdr.de/summerstudents",
    "source": "custom",
    "date_added": "2026-11-20",
-   "verified": true
-  },
-  {
-   "id": "85af524f8f3e",
-   "title": "AI & Data Internship | Faculty-Verified · Remote · Open Worldwide",
-   "organiser": "OfPeople Foundation",
-   "type": "internship",
-   "fields": [
-    "ml-ai"
-   ],
-   "mode": "online",
-   "location": "Online",
-   "region": "Online",
-   "start_date": null,
-   "end_date": "2027-01-25",
-   "deadline": "2027-01-25",
-   "stipend_or_prize": "",
-   "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-   "url": "https://unstop.com/internships/ai-internship-ofpeople-foundation-1892272",
-   "source": "unstop",
-   "date_added": "2027-01-01",
    "verified": true
   },
   {
